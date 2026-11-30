@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-26T10:38:15.047229+08:00",
-  "count": 173,
+  "exportedAt": "2026-11-30T17:09:25.054801+08:00",
+  "count": 207,
   "driveHostedImages": 63,
   "products": [
     {
@@ -8,7 +8,7 @@
       "name": "BFF Perfume Custom Kiosk",
       "category": "Kiosks",
       "price": "",
-      "material": "Solid Plywood + Block Board",
+      "material": "Solid Plywood + Block Board with Black Matte HPL + Black & Gold branding",
       "dimensions": "1220mm W × 600mm D × 850mm H",
       "colour": "Black & Gold",
       "status": "Active",
@@ -46,7 +46,8 @@
       "imageUrl": "images/products/BR-091.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1xYjdxoXoFHzqOcRzQoj1qeKVOZK37swh"
+      "driveFileId": "1xYjdxoXoFHzqOcRzQoj1qeKVOZK37swh",
+      "hidden": true
     },
     {
       "id": "BR-092",
@@ -65,7 +66,7 @@
     },
     {
       "id": "BR-093",
-      "name": "Tipsy Tiramisu Custom Kiosk",
+      "name": "Custom Kiosk with Sink",
       "category": "Kiosks",
       "price": "",
       "material": "Plywood dan block board",
@@ -80,10 +81,10 @@
     },
     {
       "id": "BR-094",
-      "name": "Eunoia Kiosk Pinky Version",
+      "name": "Pinky Eunoia Kiosk",
       "category": "Kiosks",
       "price": "",
-      "material": "Block Board + Plywood",
+      "material": "Block Board + Plywood with Purple Matte",
       "dimensions": "4ft W × 2ft D × 85cm H",
       "colour": "Pink",
       "status": "Active",
@@ -110,7 +111,7 @@
     },
     {
       "id": "BR-097",
-      "name": "Candywall Serene Soiree",
+      "name": "Serene Soiree Candywall",
       "category": "Setup & Decoration",
       "price": "",
       "material": "",
@@ -121,7 +122,8 @@
       "imageUrl": "images/products/BR-097.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1rF7yHzNkVjXCreDVObxyUeHhzxFUmgs5"
+      "driveFileId": "1rF7yHzNkVjXCreDVObxyUeHhzxFUmgs5",
+      "hidden": true
     },
     {
       "id": "BR-098",
@@ -140,7 +142,7 @@
     },
     {
       "id": "BR-099",
-      "name": "Memento, Sabah Electricity",
+      "name": "Memento Sabah Electricity",
       "category": "Displays & Mementos",
       "price": "RM187",
       "material": "Acrylic + Laminated Plywood",
@@ -155,7 +157,7 @@
     },
     {
       "id": "BR-100",
-      "name": "Folding Stand, Tentang Gadis",
+      "name": "Folding Stand",
       "category": "Setup & Decoration",
       "price": "RM340",
       "material": "Plywood & Acrylic",
@@ -170,7 +172,7 @@
     },
     {
       "id": "BR-101",
-      "name": "Kiosk Slim",
+      "name": "Slim Kiosk",
       "category": "Kiosks",
       "price": "RM 1,900",
       "material": "",
@@ -211,7 +213,8 @@
       "imageUrl": "images/products/BR-103.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "18Cyvp2d0AIbIvBMJ4xdnl0hRrOoaIC8H"
+      "driveFileId": "18Cyvp2d0AIbIvBMJ4xdnl0hRrOoaIC8H",
+      "hidden": true
     },
     {
       "id": "BR-105",
@@ -245,7 +248,7 @@
     },
     {
       "id": "BR-107",
-      "name": "Collapsible Photobox By Nicol",
+      "name": "Collapsible Photobox",
       "category": "Setup & Decoration",
       "price": "",
       "material": "Plywood 9mm",
@@ -256,11 +259,12 @@
       "imageUrl": "images/products/BR-107.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1E4Yq1HArQ_i3pukZrDY_HlCr2uW2Hoih"
+      "driveFileId": "1E4Yq1HArQ_i3pukZrDY_HlCr2uW2Hoih",
+      "hidden": true
     },
     {
       "id": "BR-110",
-      "name": "Eunoia Kiosk, Fad",
+      "name": "Eunoia Kiosk",
       "category": "Kiosks",
       "price": "",
       "material": "Solid Plywood and Block Board",
@@ -271,11 +275,12 @@
       "imageUrl": "images/products/BR-110.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1QzoJ3ZWn1wsp0ajL22DdRXByI85ySj2L"
+      "driveFileId": "1QzoJ3ZWn1wsp0ajL22DdRXByI85ySj2L",
+      "hidden": true
     },
     {
       "id": "BR-111",
-      "name": "Kiosk Dumowongi",
+      "name": "Dumowongi Kiosk",
       "category": "Kiosks",
       "price": "starts from RM1,300 only",
       "material": "Solid Plywood & Solid Pine Wood",
@@ -286,7 +291,8 @@
       "imageUrl": "images/products/BR-111.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1ctY7wyAkJrhgR2HLQlspKSbgh_9aznIN"
+      "driveFileId": "1ctY7wyAkJrhgR2HLQlspKSbgh_9aznIN",
+      "hidden": true
     },
     {
       "id": "BR-112",
@@ -305,11 +311,11 @@
     },
     {
       "id": "BR-113",
-      "name": "Osiou Rack",
+      "name": "Osiou",
       "category": "Racks & Shelves",
       "price": "RM997",
       "material": "",
-      "dimensions": "",
+      "dimensions": "3ft W x 1ft D x 6ft H",
       "colour": "Monochromatic White, Bold Black, Aesthetic Beige",
       "status": "Active",
       "sourceStatus": "Facebook post",
@@ -335,11 +341,11 @@
     },
     {
       "id": "BR-006",
-      "name": "Dangsanak Dining Table (Extendable)",
+      "name": "Extendable Dangsanak Table",
       "category": "Tables & Kitchen Counters",
       "price": "Starts from RM1,467",
-      "material": "Solid Pine Wood + Steel Tube Hollow (Black Matte)",
-      "dimensions": "2 ft 5 in D × 4 ft W (Extendable to 7 ft 5 in) × 75 cm H",
+      "material": "Merbau Wood with Pine & Mix Timber",
+      "dimensions": "3ft × 6ft (Extendable up to 12ft)",
       "colour": "Natural Wood + Black",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
@@ -465,11 +471,12 @@
       "imageUrl": "images/products/BR-030.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1-fzD9_UQSFLSl6HSAuAGDaJIQeia9k5i"
+      "driveFileId": "1-fzD9_UQSFLSl6HSAuAGDaJIQeia9k5i",
+      "hidden": true
     },
     {
       "id": "BR-032",
-      "name": "Bespoke Rack – Open Concept Modular Closet",
+      "name": "Open Concept Closet",
       "category": "Racks & Shelves",
       "price": "RM1,817",
       "material": "Shelf: Solid Pine Wood with Timber Wax Coating; Rack Structure: Rectangular Steel Hollow with Anti-Rust & Black Solvent Finishing",
@@ -499,7 +506,7 @@
     },
     {
       "id": "BR-035",
-      "name": "Palangko Pastry Rack",
+      "name": "Palangko",
       "category": "Racks & Shelves",
       "price": "Starts from RM1,397",
       "material": "Solid Pine Wood with Satin & White Finishing",
@@ -529,7 +536,7 @@
     },
     {
       "id": "BR-039",
-      "name": "Tomodon Shawl/Sampin Organizer",
+      "name": "Tomodon",
       "category": "Racks & Shelves",
       "price": "RM1,097",
       "material": "Solid Pine Wood + Plywood with Sealer & Satin Finishing",
@@ -633,7 +640,7 @@
     },
     {
       "id": "BR-057",
-      "name": "Barn Door",
+      "name": "Premium Barn Door",
       "category": "Setup & Decoration",
       "price": "Starts from RM1,900",
       "material": "(Not Stated)",
@@ -748,14 +755,15 @@
       "imageUrl": "images/products/BR-069.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1CMBHGGHQeswG1QRpGTXzciXOTGE7z7_3"
+      "driveFileId": "1CMBHGGHQeswG1QRpGTXzciXOTGE7z7_3",
+      "hidden": true
     },
     {
       "id": "BR-075",
       "name": "Wooden Crate",
       "category": "Displays & Mementos",
       "price": "RM177",
-      "material": "Solid Pine Wood with Walnut Finishing",
+      "material": "Solid Pine Wood",
       "dimensions": "2 ft H × 2 ft W",
       "colour": "Walnut",
       "status": "Active",
@@ -778,11 +786,12 @@
       "imageUrl": "images/products/BR-076.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1gvnvPmZE2YL-n-mWP25y0kxHmYSMqrzN"
+      "driveFileId": "1gvnvPmZE2YL-n-mWP25y0kxHmYSMqrzN",
+      "hidden": true
     },
     {
       "id": "BR-081",
-      "name": "Tolungku",
+      "name": "Tolungku Wall Panel",
       "category": "Setup & Decoration",
       "price": "RM287 (2 ft × 4 ft)RM427 (2 ft × 6 ft Foldable)",
       "material": "Solid Plywood with Clear Finishing",
@@ -797,11 +806,11 @@
     },
     {
       "id": "BR-083",
-      "name": "Counter (Fluted Wall Panel - Brown Oak)",
+      "name": "Brown Oak Counter",
       "category": "Reception Counters",
       "price": "Price starts from RM2800",
       "material": "Solid Pine Wood with Satin Clear\nFinishing\nFluted wall panel for facade (brown\noak)\n*Additional LED Lights RM120",
-      "dimensions": "In picture: 7ft W x 2ft D x 3ft H",
+      "dimensions": "7ft W x 2ft D x 3ft H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
@@ -811,7 +820,7 @@
     },
     {
       "id": "BR-086",
-      "name": "Counter (Solid Pine Wood)",
+      "name": "Custom Counter",
       "category": "Reception Counters",
       "price": "Starts from RM3200",
       "material": "Solid Plywood with Clear Finishing",
@@ -837,14 +846,15 @@
       "imageUrl": "images/products/BR-022.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1wq7fphEWFjVgPRtLpD03O0eEmc1Al0Sa"
+      "driveFileId": "1wq7fphEWFjVgPRtLpD03O0eEmc1Al0Sa",
+      "hidden": true
     },
     {
       "id": "BR-028",
       "name": "Ahtam XL Shelving Rack",
       "category": "Racks & Shelves",
       "price": "RM757",
-      "material": "Rack Structure: Steel Hollow 1\" × 1\" with Anti-Rust Coating & White Solvent Finishing; Platform: Solid Pine Wood with Sealer & Satin Finishing",
+      "material": "Solid Pine Wood and Steel Hollow with Anti Rust and Gloss White Finishing",
       "dimensions": "7 ft H × 3 ft W × 1 ft 6 in D",
       "colour": "White + Natural Wood",
       "status": "Active",
@@ -886,7 +896,7 @@
     },
     {
       "id": "BR-115",
-      "name": "Kiosk Tradisi Rotan",
+      "name": "Traditional Kiosk",
       "category": "Kiosks",
       "price": "",
       "material": "Blockboard",
@@ -896,7 +906,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "",
       "imageSource": "",
-      "photoConfirmed": false
+      "photoConfirmed": false,
+      "hidden": true
     },
     {
       "id": "BR-116",
@@ -956,7 +967,8 @@
       "imageUrl": "images/products/BR-119.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "11qS55-dlnl88fenqN2GT_lPmm1BNCWRr"
+      "driveFileId": "11qS55-dlnl88fenqN2GT_lPmm1BNCWRr",
+      "hidden": true
     },
     {
       "id": "BR-120",
@@ -975,7 +987,7 @@
     },
     {
       "id": "BR-121",
-      "name": "Jiwa Shelf",
+      "name": "Rak Jiwa",
       "category": "Racks & Shelves",
       "price": "RM827",
       "material": "Sunboard Wood & Plywood Fingerjoint with Clear Finishing",
@@ -990,7 +1002,7 @@
     },
     {
       "id": "BR-122",
-      "name": "Rinondomon Cabinet",
+      "name": "Rinondomon",
       "category": "Built in Cabinet",
       "price": "Starts from RM2,500",
       "material": "Block Board, Solid Pinewood & Bendable Plywood with Robust Vine Finishing",
@@ -1023,7 +1035,7 @@
       "name": "Premium Kiosk",
       "category": "Kiosks",
       "price": "RM977",
-      "material": "",
+      "material": "Solid Plywood and Solid Pinewood with  Green Gable",
       "dimensions": "",
       "colour": "",
       "status": "",
@@ -1034,10 +1046,10 @@
     },
     {
       "id": "BR-125",
-      "name": "Pinky Kiosk",
+      "name": "Pinky Premium Kiosk",
       "category": "Kiosks",
       "price": "RM777",
-      "material": "",
+      "material": "Blockboard & Pinewood with Pink & Beige",
       "dimensions": "",
       "colour": "",
       "status": "",
@@ -1051,8 +1063,8 @@
       "name": "Counter Kiosk",
       "category": "Kiosks",
       "price": "RM740",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Plywood and Block Board with  Varnish Finishing",
+      "dimensions": "120cm W x 60cm D x 120cm H",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1062,7 +1074,7 @@
     },
     {
       "id": "BR-127",
-      "name": "Frame Ice Cream Kiosk (Poinka Popsicles)",
+      "name": "Ice Cream Kiosk",
       "category": "Kiosks",
       "price": "RM937",
       "material": "",
@@ -1079,7 +1091,7 @@
       "name": "Custom Wooden Push Cart",
       "category": "Kiosks",
       "price": "",
-      "material": "",
+      "material": "Solid pine wood , Plywood & Acrylic with  Selected high pressure laminate",
       "dimensions": "",
       "colour": "",
       "status": "",
@@ -1100,15 +1112,16 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-candy-wall-with-12-removable-boxes.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-130",
       "name": "Pocket-Style Wall Panel",
       "category": "Panels",
       "price": "",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Plywood with  Clear Finishing",
+      "dimensions": "4ft W x 7ft H",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1118,7 +1131,7 @@
     },
     {
       "id": "BR-131",
-      "name": "Christmas Tree (S/M/L)",
+      "name": "Christmas Tree",
       "category": "Setup & Decoration",
       "price": "RM57 / RM77 / RM87",
       "material": "",
@@ -1128,7 +1141,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-christmas-tree-s-m-l.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-132",
@@ -1136,7 +1150,7 @@
       "category": "Racks & Shelves",
       "price": "",
       "material": "",
-      "dimensions": "",
+      "dimensions": "4ft H x 2ft L x 1ft W",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1149,8 +1163,8 @@
       "name": "Foldable Rack",
       "category": "Racks & Shelves",
       "price": "RM1,107",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pinewood with Clear Finishing",
+      "dimensions": "5ft H X 2ft W",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1163,8 +1177,8 @@
       "name": "Logo Displayer",
       "category": "Displays & Mementos",
       "price": "RM987",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pine Wood and Solid Plywood with Formica Marble Design finishing",
+      "dimensions": "3ft W x 1ft D x 6ft H",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1202,10 +1216,10 @@
     },
     {
       "id": "BR-137",
-      "name": "Chair Rack (Masjid Al-Abid)",
+      "name": "Custom Chair Rack",
       "category": "Racks & Shelves",
       "price": "RM600",
-      "material": "",
+      "material": "Solid Pine Wood with Satin Clear Finishing",
       "dimensions": "",
       "colour": "",
       "status": "",
@@ -1230,7 +1244,7 @@
     },
     {
       "id": "BR-139",
-      "name": "Hanging TV Cabinet (Fluted)",
+      "name": "Hanging TV Cabinet",
       "category": "Built in Cabinet",
       "price": "RM1697",
       "material": "",
@@ -1244,7 +1258,7 @@
     },
     {
       "id": "BR-140",
-      "name": "Rustic & Minimalist TV Console",
+      "name": "Rustic TV Console",
       "category": "Built in Cabinet",
       "price": "",
       "material": "",
@@ -1258,7 +1272,7 @@
     },
     {
       "id": "BR-141",
-      "name": "Floor-To-Ceiling Built-In Cabinet",
+      "name": "Floor-To-Ceiling Cabinet",
       "category": "Built in Cabinet",
       "price": "RM680 per feet run",
       "material": "",
@@ -1296,7 +1310,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-aramaiti-table-with-sink.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-144",
@@ -1338,7 +1353,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-sand-play-table-meja-pasir.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-147",
@@ -1373,8 +1389,8 @@
       "name": "Custom Floating Table",
       "category": "Tables & Kitchen Counters",
       "price": "",
-      "material": "",
-      "dimensions": "",
+      "material": "Block Board with HPL",
+      "dimensions": "2591mm W x 601mm D x 203mm H",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1408,7 +1424,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-live-edge-slab-table.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-153",
@@ -1436,15 +1453,16 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-nantuapan-momento.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-155",
-      "name": "Corporate Desk Calendar (Sabah Energy Corporation)",
+      "name": "Corporate Desk Calendar",
       "category": "Displays & Mementos",
       "price": "RM257",
-      "material": "",
-      "dimensions": "",
+      "material": "Plywood with Laminated & Clear finishing",
+      "dimensions": "24cm (W) × 15cm (H)",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1457,8 +1475,8 @@
       "name": "Islamic Wall Art",
       "category": "Displays & Mementos",
       "price": "RM500",
-      "material": "",
-      "dimensions": "",
+      "material": "Off Cuts Solid Plywood and Pinewood with  Clear Finishing",
+      "dimensions": "A4 size",
       "colour": "",
       "status": "",
       "sourceStatus": "Facebook post",
@@ -1478,7 +1496,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-handmade-wooden-gift-box.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-158",
@@ -1506,11 +1525,12 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-partition-surau.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-160",
-      "name": "Kiosk Monocolo",
+      "name": "Monocolo Kiosk",
       "category": "Kiosks",
       "price": "",
       "material": "",
@@ -1548,15 +1568,16 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-162-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-163",
-      "name": "Wardrobe By Mijan",
+      "name": "Custom Wardrobe",
       "category": "Built in Cabinet",
       "price": "",
-      "material": "",
-      "dimensions": "",
+      "material": "block board dan plywood dengan finishing coklat",
+      "dimensions": "80cm W x 60cm D x 200cm H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
@@ -1604,7 +1625,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-166-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-167",
@@ -1626,7 +1648,7 @@
       "category": "Displays & Mementos",
       "price": "",
       "material": "",
-      "dimensions": "",
+      "dimensions": "▪️16 inch (kecil) ▪️24 inch (besar)",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
@@ -1653,8 +1675,8 @@
       "name": "Dumowongi Kiosk With Wavy Roof",
       "category": "Kiosks",
       "price": "RM720",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Plywood with Block Board with  Green Brutti Finishing",
+      "dimensions": "3ft W x 1.5ft D x 2.5ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
@@ -1667,18 +1689,19 @@
       "name": "Wooden Arch",
       "category": "Setup & Decoration",
       "price": "RM317",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pine Wood with Walnut Finishing",
+      "dimensions": "6.5ft H x 5ft W",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-171-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-172",
-      "name": "Ahtam Kayu Shelving Rack",
+      "name": "Ahtam Wooden Shelving Rack",
       "category": "Racks & Shelves",
       "price": "",
       "material": "",
@@ -1695,7 +1718,7 @@
       "name": "Open Concept Rack",
       "category": "Racks & Shelves",
       "price": "RM967",
-      "material": "",
+      "material": "Solid Plywood, Blockboard and Steel Hollow with Blackmatte Finishing",
       "dimensions": "",
       "colour": "",
       "status": "Active",
@@ -1762,7 +1785,7 @@
     },
     {
       "id": "BR-178",
-      "name": "2-In-1 Pallet Bench",
+      "name": "Pallet Bench",
       "category": "Tables & Kitchen Counters",
       "price": "",
       "material": "Pallet",
@@ -1786,7 +1809,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1677245187586678",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-179-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-180",
@@ -1832,7 +1856,7 @@
     },
     {
       "id": "BR-183",
-      "name": "Asymmetric Vakkenkast",
+      "name": "Jewelry with Display Cabinet",
       "category": "Displays & Mementos",
       "price": "",
       "material": "",
@@ -1958,7 +1982,7 @@
     },
     {
       "id": "BR-192",
-      "name": "Shoe Rack (Projek Far East)",
+      "name": "Shoe Rack",
       "category": "Racks & Shelves",
       "price": "",
       "material": "Laminated Blockboard with Birmingham Ash Formica",
@@ -1972,7 +1996,7 @@
     },
     {
       "id": "BR-193",
-      "name": "Pine Box Shelf 3 Tiers",
+      "name": "Pine Box Shelf",
       "category": "Racks & Shelves",
       "price": "",
       "material": "Pine Box Shelf with Iron Frame",
@@ -1982,7 +2006,8 @@
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1720744733236723",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-193-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-194",
@@ -2010,7 +2035,8 @@
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1714546103856586",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-195-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-196",
@@ -2028,10 +2054,10 @@
     },
     {
       "id": "BR-197",
-      "name": "Mr Agatang Display Rack",
+      "name": "Agatang",
       "category": "Racks & Shelves",
       "price": "",
-      "material": "Solid Pine Wood & Steel Hollow",
+      "material": "Solid Pine Wood & Steel Hollow with  Walnut Finishing & Anti Rust & Solvent Based Finishing",
       "dimensions": "5ft W × 1ft D × 6.5ft H",
       "colour": "Walnut",
       "status": "Active",
@@ -2042,7 +2068,7 @@
     },
     {
       "id": "BR-198",
-      "name": "Bespoke Memento (Sabah Muaythai Expo)",
+      "name": "MuayThai Bespoke Memento",
       "category": "Displays & Mementos",
       "price": "",
       "material": "Two types: fist shape with black laminated finish; natural raw finish",
@@ -2084,7 +2110,7 @@
     },
     {
       "id": "BR-201",
-      "name": "Kids House-Shaped Wardrobe Rack",
+      "name": "Kids House Wardrobe Rack",
       "category": "Racks & Shelves",
       "price": "",
       "material": "",
@@ -2098,7 +2124,7 @@
     },
     {
       "id": "BR-202",
-      "name": "Hidden Pull-Out Pantry Storage",
+      "name": "Pantry Hidden Storage",
       "category": "Built in Cabinet",
       "price": "",
       "material": "",
@@ -2122,11 +2148,12 @@
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1721839043127292",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-203-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-204",
-      "name": "Bungadau Plant Rack (4 Tier)",
+      "name": "Bungadau Plant Rack",
       "category": "Racks & Shelves",
       "price": "",
       "material": "Besi dan kayu pallet",
@@ -2136,7 +2163,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/115591863648528",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-204-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-205",
@@ -2178,7 +2206,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/videos/430544698098413",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-207-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-208",
@@ -2220,7 +2249,8 @@
       "sourceStatus": "https://www.instagram.com/reel/Cjoor2jv8_d/",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-210-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-211",
@@ -2234,7 +2264,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-211-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-212",
@@ -2248,7 +2279,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-212-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-213",
@@ -2262,7 +2294,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-213-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-214",
@@ -2332,7 +2365,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/videos/1189476831895524",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-218-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-219",
@@ -2350,7 +2384,7 @@
     },
     {
       "id": "BR-220",
-      "name": "Day Bed",
+      "name": "Super Single Bed With Storage",
       "category": "Beds & Bunkbeds",
       "price": "",
       "material": "Kayu (2024-03 version: upcycled pallet wood + some new wood)",
@@ -2420,7 +2454,7 @@
     },
     {
       "id": "BR-225",
-      "name": "LED Bookshelf (Ooze Club)",
+      "name": "LED Bookshelf",
       "category": "Racks & Shelves",
       "price": "",
       "material": "",
@@ -2448,7 +2482,7 @@
     },
     {
       "id": "BR-227",
-      "name": "Bespoke Wall Rack (Sabah Art Gallery)",
+      "name": "Bespoke Wall Rack",
       "category": "Racks & Shelves",
       "price": "",
       "material": "",
@@ -2458,11 +2492,12 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/474959167711794",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-227-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-228",
-      "name": "Meja Ceramah (Masjid Nurhikmah)",
+      "name": "Mija Ceramah",
       "category": "Tables & Kitchen Counters",
       "price": "",
       "material": "Solid pine wood; wheels",
@@ -2487,6 +2522,448 @@
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-229-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
       "photoConfirmed": true
+    },
+    {
+      "id": "BR-230",
+      "name": "Bluvan Premium Kiosk",
+      "category": "Kiosks",
+      "material": "Solid Pinewood and Solid Plywood with White Gloss and Purple Finishing",
+      "dimensions": "3ft W x 21inch D x 85inch H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-231",
+      "name": "KEPKAS Memento with Gift Box",
+      "category": "Displays & Mementos",
+      "material": "Acrylic for facade, solid pine wood for base with Laser cutting & engraving for motifs, logo and wording",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-232",
+      "name": "Sabah Energy Memento",
+      "category": "Displays & Mementos",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-233",
+      "name": "Iltizam Catalyst Memento",
+      "category": "Displays & Mementos",
+      "material": "Solid Pine Wood & Acrylic",
+      "dimensions": "8 inch x 4 inch",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-234",
+      "name": "SK Nexilis Memento",
+      "category": "Displays & Mementos",
+      "material": "Pallet & acrylic with Clear varnish",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-235",
+      "name": "Ahtam M Shelving Rack",
+      "category": "Racks & Shelves",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-236",
+      "name": "Islamic Wall Panel",
+      "category": "Panels",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-237",
+      "name": "Beeline Wall Panel",
+      "category": "Panels",
+      "material": "Solid Plywood with White Matte Finishing",
+      "dimensions": "4ft w x 7ft h",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-238",
+      "name": "Whiteboard Wall Art",
+      "category": "Panels",
+      "material": "",
+      "dimensions": "8ft W 4ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-239",
+      "name": "Panel Surau",
+      "category": "Panels",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-240",
+      "name": "Foldable Arch Wall Panel",
+      "category": "Panels",
+      "material": "Solid plywood & Block Board with White Finishing",
+      "dimensions": "4 ft W 6.5 ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-241",
+      "name": "TV Cabinet with Drawers",
+      "category": "Built in Cabinet",
+      "material": "Block Board & Fluted Wall Panel",
+      "dimensions": "8ft W x 6ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-242",
+      "name": "Custom Wavy Panel",
+      "category": "Panels",
+      "material": "Solid Plywood 12mm with Clear Varnish",
+      "dimensions": "4ft W x 8ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-243",
+      "name": "Kursi Wall Art",
+      "category": "Setup & Decoration",
+      "material": "Solid Plywood with Green Gradient Color",
+      "dimensions": "3ft H X 1ft W",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-244",
+      "name": "Engrave QR Signage",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-245",
+      "name": "Mata Punai Signage",
+      "category": "Setup & Decoration",
+      "material": "Solid Plywood with Clear Finishing",
+      "dimensions": "12 Inci",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-246",
+      "name": "Custom Signboard",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-247",
+      "name": "Custom Candywall",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-248",
+      "name": "Puloudopuan Counter",
+      "category": "Reception Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-249",
+      "name": "Counter Table",
+      "category": "Reception Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-250",
+      "name": "Counter Signage",
+      "category": "Reception Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-251",
+      "name": "Chunk & Dunk Tumbler Redemption Counter",
+      "category": "Reception Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-252",
+      "name": "Counter",
+      "category": "Reception Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-253",
+      "name": "Custom Shoe Rack Cabinet",
+      "category": "Racks & Shelves",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-254",
+      "name": "Quote Frame",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-255",
+      "name": "Tic Tac Toe",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-256",
+      "name": "Puloudopuan Premium",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-257",
+      "name": "Custom Made Kitchen",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-258",
+      "name": "Sand Table",
+      "category": "Tables & Kitchen Counters",
+      "material": "Solid Pinewood with Clear Finishing",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-259",
+      "name": "Paint on Wood",
+      "category": "Beds & Bunkbeds",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-260",
+      "name": "Bungadau",
+      "category": "Racks & Shelves",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-261",
+      "name": "Sticker Table",
+      "category": "Built in Cabinet",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-262",
+      "name": "Custom Bar Stool",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
+    },
+    {
+      "id": "BR-263",
+      "name": "Stools match Puloudopuan",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Hub edit",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false
     }
   ]
 }
