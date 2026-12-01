@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:49:07.002Z",
+  "exportedAt": "2026-12-01T01:49:09.383Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1385,11 +1385,10 @@
       "id": "BR-152",
       "name": "Live Edge Slab Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM2000",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-live-edge-slab-table.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
