@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:53.298Z",
+  "exportedAt": "2026-12-01T01:48:55.988Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -113,7 +113,7 @@
       "material": "",
       "dimensions": "5 kaki",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-097.jpg",
       "imageSource": "Google Drive",
