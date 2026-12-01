@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T06:57:07.579Z",
+  "exportedAt": "2026-12-01T06:57:44.045Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -536,16 +536,18 @@
       "id": "BR-041",
       "name": "Perla",
       "category": "Beds & Bunkbeds",
-      "price": "RM1,197",
       "material": "Solid Upcycled Pine Wood with Sealer\nand Satin Coating",
       "dimensions": "*Standard queen size mattress (6’3ft\nW x 5ft D)",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-041.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1L6fbBaIZL5UPwgFzxpcXLfIVLZGveo_1"
+      "driveFileId": "1L6fbBaIZL5UPwgFzxpcXLfIVLZGveo_1",
+      "extraImageUrls": [
+        "images/products/BR-041-2.jpg"
+      ]
     },
     {
       "id": "BR-045",
