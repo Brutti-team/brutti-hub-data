@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:22:11.005Z",
-  "count": 219,
+  "exportedAt": "2026-12-01T07:22:57.922Z",
+  "count": 220,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3131,6 +3131,19 @@
         "images/products/BR-275-2.jpg",
         "images/products/BR-275-3.jpg"
       ]
+    },
+    {
+      "id": "BR-276",
+      "name": "3 in 1 Cabinet",
+      "category": "Built in Cabinet",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
