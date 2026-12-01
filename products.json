@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:16.168Z",
+  "exportedAt": "2026-12-01T01:48:19.562Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -881,7 +881,7 @@
       "material": "Blockboard",
       "dimensions": "3ft H × 3ft L × 2ft D",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "/brutti-ai-marketing-hub/product-photos/BR-115-photo.jpg",
       "imageSource": "GitHub Pages",
