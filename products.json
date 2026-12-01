@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:59.362Z",
+  "exportedAt": "2026-12-01T01:49:01.374Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1112,7 +1112,7 @@
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-christmas-tree-s-m-l.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
