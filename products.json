@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:46.560Z",
+  "exportedAt": "2026-12-01T01:46:49.995Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -22,7 +22,6 @@
       "id": "BR-090",
       "name": "Something Sugary Custom Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Solid Plywood + Block Board",
       "dimensions": "4ft W × 2ft D × 85cm H",
       "colour": "White",
