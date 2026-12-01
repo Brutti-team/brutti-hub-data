@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:49.995Z",
+  "exportedAt": "2026-12-01T01:46:52.833Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -67,7 +67,6 @@
       "id": "BR-093",
       "name": "Custom Kiosk with Sink",
       "category": "Kiosks",
-      "price": "",
       "material": "Plywood dan block board",
       "dimensions": "3ft × 18” × 85cm",
       "colour": "White spray paint + AP95-1 Rose Thought",
