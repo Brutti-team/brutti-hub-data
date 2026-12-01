@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:02.772Z",
+  "exportedAt": "2026-12-01T01:48:05.918Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1587,11 +1587,10 @@
       "id": "BR-166",
       "name": "Super Single Bed With Storage",
       "category": "Beds & Bunkbeds",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-166-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
