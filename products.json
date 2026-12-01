@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:49:12.629Z",
+  "exportedAt": "2026-12-01T01:49:14.965Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2091,11 +2091,10 @@
       "id": "BR-203",
       "name": "Puloudopuan Premium Kitchen Island",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Hard wood strips; fluted side panel; drawers + shelf",
       "dimensions": "",
       "colour": "Matte Black",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1721839043127292",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-203-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
