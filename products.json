@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:20:54.984Z",
-  "count": 218,
+  "exportedAt": "2026-12-01T07:22:01.424Z",
+  "count": 219,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3114,6 +3114,19 @@
         "images/products/BR-274-2.jpg",
         "images/products/BR-274-3.jpg"
       ]
+    },
+    {
+      "id": "BR-275",
+      "name": "Jewellery & Display Cabinet",
+      "category": "Built in Cabinet",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
