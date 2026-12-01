@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:36.012Z",
+  "exportedAt": "2026-12-01T01:48:38.586Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2226,11 +2226,10 @@
       "id": "BR-212",
       "name": "Konsou Book Shelf",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "Colour scheme emerald green, charcoal, walnut (whole set)",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-212-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
