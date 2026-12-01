@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:49:01.374Z",
+  "exportedAt": "2026-12-01T01:49:04.071Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1273,11 +1273,10 @@
       "id": "BR-143",
       "name": "Aramaiti Table With Sink",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-aramaiti-table-with-sink.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
