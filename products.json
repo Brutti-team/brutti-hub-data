@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:55.231Z",
+  "exportedAt": "2026-12-01T01:47:57.369Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1082,11 +1082,10 @@
       "id": "BR-129",
       "name": "Candy Wall With 12 Removable Boxes",
       "category": "Setup & Decoration",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-candy-wall-with-12-removable-boxes.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
