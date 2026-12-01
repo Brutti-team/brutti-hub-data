@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:49:04.071Z",
+  "exportedAt": "2026-12-01T01:49:07.002Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2206,11 +2206,10 @@
       "id": "BR-211",
       "name": "Majon Coffee Table",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "Colour scheme emerald green, charcoal, walnut (whole set)",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-211-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
