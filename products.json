@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:00.902Z",
+  "exportedAt": "2026-12-01T01:47:03.691Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2405,9 +2405,8 @@
     },
     {
       "id": "BR-223",
-      "name": "Kiosk Bertingkat (Nims)",
+      "name": "Premium Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Body solid plywood; pillars solid pinewood; wheels",
       "dimensions": "",
       "colour": "Yellow and brown (Nims theme)",
