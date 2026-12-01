@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:19.562Z",
+  "exportedAt": "2026-12-01T01:48:22.664Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2200,11 +2200,10 @@
       "id": "BR-210",
       "name": "Malanut Aesthetic Wall Panel",
       "category": "Panels",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.instagram.com/reel/Cjoor2jv8_d/",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-210-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
