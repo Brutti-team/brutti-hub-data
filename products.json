@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:49:09.383Z",
+  "exportedAt": "2026-12-01T01:49:12.629Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -816,11 +816,10 @@
       "id": "BR-022",
       "name": "Sukod Adjustable Desk",
       "category": "Tables & Kitchen Counters",
-      "price": "Pine: RM1,627\nMerbau: RM1,827\nSelangan Batu: RM2,327",
       "material": "Pine Wood / Merbau Wood / Selangan Batu",
       "dimensions": "5 ft W × 2 ft D",
       "colour": "Natural Wood (depends on wood species)",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-022.jpg",
       "imageSource": "Google Drive",
