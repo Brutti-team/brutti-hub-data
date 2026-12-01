@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:48.362Z",
+  "exportedAt": "2026-12-01T01:48:51.484Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -759,11 +759,10 @@
       "id": "BR-076",
       "name": "Arch",
       "category": "Setup & Decoration",
-      "price": "RM487",
       "material": "Solid Plywood with Undercoat",
       "dimensions": "4 ft W × 6.5 ft H",
       "colour": "Natural Wood",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-076.jpg",
       "imageSource": "Google Drive",
