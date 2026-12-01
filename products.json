@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:50.018Z",
+  "exportedAt": "2026-12-01T01:47:52.437Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -731,11 +731,10 @@
       "id": "BR-069",
       "name": "Bespoke Burger Stall",
       "category": "Kiosks",
-      "price": "Starts from RM2,200",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Coating",
       "dimensions": "Custom Size",
       "colour": "Natural Wood",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-069.jpg",
       "imageSource": "Google Drive",
