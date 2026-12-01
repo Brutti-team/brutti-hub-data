@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:17:35.770Z",
-  "count": 215,
+  "exportedAt": "2026-12-01T07:18:01.382Z",
+  "count": 216,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3065,6 +3065,19 @@
         "images/products/BR-271-2.jpg",
         "images/products/BR-271-3.jpg"
       ]
+    },
+    {
+      "id": "BR-272",
+      "name": "Oinod Bunk Bed 1.0",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
