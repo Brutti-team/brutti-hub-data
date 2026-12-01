@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:11:13.661Z",
+  "exportedAt": "2026-12-01T07:11:28.136Z",
   "count": 209,
   "driveHostedImages": 63,
   "products": [
@@ -554,16 +554,18 @@
       "id": "BR-045",
       "name": "Sumandak",
       "category": "Beds & Bunkbeds",
-      "price": "RM837",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Coating",
       "dimensions": "Standard Single (6'3\" W × 3' D)",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-045.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1P6H3hvHPrfCMvcs5GTuH3tYlK9etWmvo"
+      "driveFileId": "1P6H3hvHPrfCMvcs5GTuH3tYlK9etWmvo",
+      "extraImageUrls": [
+        "images/products/BR-045-2.jpg"
+      ]
     },
     {
       "id": "BR-048",
