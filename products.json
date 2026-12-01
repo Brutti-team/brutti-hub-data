@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T04:26:33.498Z",
+  "exportedAt": "2026-12-01T04:26:39.464Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -244,7 +244,7 @@
       "material": "Plywood 9mm",
       "dimensions": "W 3.5 ft × D 2 ft × H 6.5 ft",
       "colour": "Blue",
-      "status": "Hidden",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-107.jpg",
       "imageSource": "Google Drive",
