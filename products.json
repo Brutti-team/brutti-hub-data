@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:02.331Z",
+  "exportedAt": "2026-12-01T01:46:05.446Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1132,11 +1132,10 @@
       "id": "BR-131",
       "name": "Christmas Tree",
       "category": "Setup & Decoration",
-      "price": "RM57 / RM77 / RM87",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-christmas-tree-s-m-l.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
