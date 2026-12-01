@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:45:41.224Z",
+  "exportedAt": "2026-12-01T01:45:46.246Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1125,8 +1125,11 @@
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-pocket-style-wall-panel.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": [
+        "images/products/BR-130-2.jpg"
+      ]
     },
     {
       "id": "BR-131",
