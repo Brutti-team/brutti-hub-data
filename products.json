@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:05.675Z",
+  "exportedAt": "2026-12-01T01:47:07.744Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1243,11 +1243,10 @@
       "id": "BR-140",
       "name": "Rustic TV Console",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-rustic-minimalist-tv-console.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
