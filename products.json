@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:08:34.915Z",
-  "count": 207,
+  "exportedAt": "2026-12-01T07:09:30.043Z",
+  "count": 208,
   "driveHostedImages": 63,
   "products": [
     {
@@ -2924,6 +2924,19 @@
       "imageUrl": "",
       "imageSource": "",
       "photoConfirmed": false
+    },
+    {
+      "id": "BR-264",
+      "name": "Queen Bed Baby Cot",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
