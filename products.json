@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T06:57:44.045Z",
+  "exportedAt": "2026-12-01T06:58:04.984Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1709,15 +1709,17 @@
       "id": "BR-175",
       "name": "Princess Loft Bed",
       "category": "Beds & Bunkbeds",
-      "price": "RM5000",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-175-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": [
+        "images/products/BR-175-2.jpg"
+      ]
     },
     {
       "id": "BR-176",
