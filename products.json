@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:55.617Z",
+  "exportedAt": "2026-12-01T01:46:58.294Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1061,11 +1061,10 @@
       "id": "BR-127",
       "name": "Ice Cream Kiosk",
       "category": "Kiosks",
-      "price": "RM937",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-frame-ice-cream-kiosk-poinka-popsicles.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
