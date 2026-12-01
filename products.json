@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:13.332Z",
+  "exportedAt": "2026-12-01T01:48:16.168Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -259,7 +259,7 @@
       "material": "Solid Plywood and Block Board",
       "dimensions": "5.90ft W x 2ft D x 85cm H",
       "colour": "White",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-110.jpg",
       "imageSource": "Google Drive",
