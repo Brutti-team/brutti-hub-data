@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:10.259Z",
+  "exportedAt": "2026-12-01T01:48:13.332Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -274,7 +274,7 @@
       "material": "Solid Plywood & Solid Pine Wood",
       "dimensions": "",
       "colour": "Green",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-111.jpg",
       "imageSource": "Google Drive",
