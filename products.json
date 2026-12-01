@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:35.660Z",
+  "exportedAt": "2026-12-01T01:47:38.065Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2028,12 +2028,12 @@
     {
       "id": "BR-197",
       "name": "Agatang Display Rack",
-      "category": "Racks & Shelves",
+      "category": "Catalog PDF",
       "material": "Solid Pine Wood & Steel Hollow",
       "dimensions": "5ft W × 1ft D × 6.5ft H",
       "colour": "Walnut",
       "status": "Active",
-      "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1254939223150612",
+      "sourceStatus": "Facebook post photo",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-197-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
       "photoConfirmed": true
