@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:00:12.956Z",
+  "exportedAt": "2026-12-01T07:00:45.467Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2336,15 +2336,17 @@
       "id": "BR-220",
       "name": "Super Single Bed With Storage",
       "category": "Beds & Bunkbeds",
-      "price": "",
       "material": "Kayu (2024-03 version: upcycled pallet wood + some new wood)",
       "dimensions": "Fits single mattress",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/918093460168525",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-220-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-220.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": [
+        "images/products/BR-220-2.jpg"
+      ]
     },
     {
       "id": "BR-221",
