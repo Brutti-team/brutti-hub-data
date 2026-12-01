@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:14:43.783Z",
-  "count": 213,
+  "exportedAt": "2026-12-01T07:15:25.529Z",
+  "count": 214,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3030,6 +3030,19 @@
       "extraImageUrls": [
         "images/products/BR-269-2.jpg"
       ]
+    },
+    {
+      "id": "BR-270",
+      "name": "Bunk Bed 3.0",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
