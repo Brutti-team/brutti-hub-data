@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:22.664Z",
+  "exportedAt": "2026-12-01T01:48:25.303Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1488,11 +1488,10 @@
       "id": "BR-159",
       "name": "Partition Surau",
       "category": "Panels",
-      "price": "RM 1,500",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-partition-surau.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
