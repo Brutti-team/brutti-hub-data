@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:57.369Z",
+  "exportedAt": "2026-12-01T01:48:00.351Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2319,11 +2319,10 @@
       "id": "BR-218",
       "name": "Custom Triple Bed",
       "category": "Beds & Bunkbeds",
-      "price": "",
       "material": "",
       "dimensions": "3 single mattresses",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/videos/1189476831895524",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-218-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
