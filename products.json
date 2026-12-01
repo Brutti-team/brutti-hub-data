@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:52.833Z",
+  "exportedAt": "2026-12-01T01:46:55.617Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -885,15 +885,14 @@
       "id": "BR-115",
       "name": "Traditional Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Blockboard",
       "dimensions": "3ft H × 3ft L × 2ft D",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "/brutti-ai-marketing-hub/product-photos/BR-115-photo.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "hidden": true
     },
     {
