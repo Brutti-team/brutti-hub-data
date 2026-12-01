@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:03.691Z",
+  "exportedAt": "2026-12-01T01:47:05.675Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -259,7 +259,6 @@
       "id": "BR-110",
       "name": "Eunoia Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Solid Plywood and Block Board",
       "dimensions": "5.90ft W x 2ft D x 85cm H",
       "colour": "White",
