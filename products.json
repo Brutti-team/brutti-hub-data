@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:47:25.604Z",
+  "exportedAt": "2026-12-01T08:13:05.124Z",
   "count": 220,
   "driveHostedImages": 63,
   "products": [
@@ -1739,7 +1739,6 @@
       "id": "BR-176",
       "name": "Adult Loft Bed",
       "category": "Beds & Bunkbeds",
-      "price": "RM1,500",
       "material": "",
       "dimensions": "",
       "colour": "",
@@ -1747,7 +1746,8 @@
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-176-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "notes": "try"
     },
     {
       "id": "BR-177",
