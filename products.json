@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:10:20.617Z",
-  "count": 208,
+  "exportedAt": "2026-12-01T07:11:03.864Z",
+  "count": 209,
   "driveHostedImages": 63,
   "products": [
     {
@@ -2940,6 +2940,19 @@
         "images/products/BR-264-2.jpg",
         "images/products/BR-264-3.jpg"
       ]
+    },
+    {
+      "id": "BR-265",
+      "name": "Bunk Bed",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
