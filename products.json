@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:15:36.036Z",
-  "count": 214,
+  "exportedAt": "2026-12-01T07:17:26.143Z",
+  "count": 215,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3048,6 +3048,19 @@
         "images/products/BR-270-3.jpg",
         "images/products/BR-270-4.jpg"
       ]
+    },
+    {
+      "id": "BR-271",
+      "name": "Custom Kids Bed",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
