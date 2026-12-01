@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:01:53.103Z",
+  "exportedAt": "2026-12-01T07:08:34.915Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -537,7 +537,7 @@
       "name": "Perla",
       "category": "Beds & Bunkbeds",
       "material": "Solid Upcycled Pine Wood with Sealer\nand Satin Coating",
-      "dimensions": "*Standard queen size mattress (6’3ft\nW x 5ft D)",
+      "dimensions": "6'3ft W x 5ft D",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
@@ -546,7 +546,8 @@
       "photoConfirmed": true,
       "driveFileId": "1L6fbBaIZL5UPwgFzxpcXLfIVLZGveo_1",
       "extraImageUrls": [
-        "images/products/BR-041-2.jpg"
+        "images/products/BR-041-2.jpg",
+        "images/products/BR-041-3.jpg"
       ]
     },
     {
