@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:41.561Z",
+  "exportedAt": "2026-12-01T01:46:43.894Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1522,7 +1522,6 @@
       "id": "BR-160",
       "name": "Monocolo Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
