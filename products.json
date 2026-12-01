@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T03:41:49.599Z",
+  "exportedAt": "2026-12-01T03:42:36.335Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2565,7 +2565,7 @@
       "sourceStatus": "Hub edit",
       "imageUrl": "",
       "imageSource": "",
-      "photoConfirmed": false
+      "photoConfirmed": true
     },
     {
       "id": "BR-238",
