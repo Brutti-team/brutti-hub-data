@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T04:27:43.785Z",
+  "exportedAt": "2026-12-01T04:27:46.655Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2108,7 +2108,7 @@
       "material": "Besi dan kayu pallet",
       "dimensions": "4 tier",
       "colour": "A: besi hitam + kayu gelap; B: besi putih + kayu cerah",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/115591863648528",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-204-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
