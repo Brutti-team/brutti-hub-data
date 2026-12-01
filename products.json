@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:44.026Z",
+  "exportedAt": "2026-12-01T01:47:47.074Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1535,11 +1535,10 @@
       "id": "BR-162",
       "name": "Tik & Toe Game Piece",
       "category": "Displays & Mementos",
-      "price": "RM157",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-162-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
