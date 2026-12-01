@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:24:04.216Z",
+  "exportedAt": "2026-12-01T07:24:42.064Z",
   "count": 220,
   "driveHostedImages": 63,
   "products": [
@@ -478,16 +478,20 @@
       "id": "BR-033",
       "name": "Adudu",
       "category": "Built in Cabinet",
-      "price": "RM397",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Finishing",
       "dimensions": "4 ft W × 1 ft D × 3 ft H",
       "colour": "(Not Stated)",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-033.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1Of4wu4AVOqo4A40n5sOU8gYXemnKTgn-"
+      "driveFileId": "1Of4wu4AVOqo4A40n5sOU8gYXemnKTgn-",
+      "extraImageUrls": [
+        "images/products/BR-033-2.jpg",
+        "images/products/BR-033-3.jpg",
+        "images/products/BR-033-4.jpg"
+      ]
     },
     {
       "id": "BR-035",
