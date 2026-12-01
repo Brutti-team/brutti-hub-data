@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:45:49.139Z",
+  "exportedAt": "2026-12-01T01:45:52.432Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1191,11 +1191,10 @@
       "id": "BR-135",
       "name": "Open Display Frame",
       "category": "Displays & Mementos",
-      "price": "RM1,913",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-open-display-frame.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
