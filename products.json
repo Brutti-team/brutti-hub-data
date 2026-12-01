@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:18:24.410Z",
-  "count": 217,
+  "exportedAt": "2026-12-01T07:20:45.436Z",
+  "count": 218,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3097,6 +3097,19 @@
       "extraImageUrls": [
         "images/products/BR-273-2.jpg"
       ]
+    },
+    {
+      "id": "BR-274",
+      "name": "Dry Kitchen Cabinet",
+      "category": "Built in Cabinet",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
