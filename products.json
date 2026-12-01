@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:13:23.571Z",
+  "exportedAt": "2026-12-01T07:13:30.097Z",
   "count": 211,
   "driveHostedImages": 63,
   "products": [
@@ -583,18 +583,20 @@
     },
     {
       "id": "BR-050",
-      "name": "Loft Bed",
+      "name": "Loft Bed 1.0",
       "category": "Beds & Bunkbeds",
-      "price": "RM2,970",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Finishing",
-      "dimensions": "Custom Size",
+      "dimensions": "8ft 3inch W x 54inch D x 8ft 4inch H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-050.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1nvA5qGKNwqb7orvrDRrUoe0s8X5w6B4M"
+      "driveFileId": "1nvA5qGKNwqb7orvrDRrUoe0s8X5w6B4M",
+      "extraImageUrls": [
+        "images/products/BR-050-2.jpg"
+      ]
     },
     {
       "id": "BR-051",
