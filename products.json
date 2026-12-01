@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:27.740Z",
+  "exportedAt": "2026-12-01T01:48:31.236Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1655,11 +1655,10 @@
       "id": "BR-171",
       "name": "Wooden Arch",
       "category": "Setup & Decoration",
-      "price": "RM317",
       "material": "Solid Pine Wood with Walnut Finishing",
       "dimensions": "6.5ft H x 5ft W",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-171-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
