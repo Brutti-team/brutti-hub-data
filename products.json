@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:51.484Z",
+  "exportedAt": "2026-12-01T01:48:53.298Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -936,11 +936,10 @@
       "id": "BR-119",
       "name": "Beeline Backdrop",
       "category": "Setup & Decoration",
-      "price": "Starts from RM527",
       "material": "Solid Plywood with White Matte Finishing",
       "dimensions": "4ft W × 7ft H",
       "colour": "White",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-119.jpg",
       "imageSource": "Google Drive",
