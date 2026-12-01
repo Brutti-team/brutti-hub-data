@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T04:27:52.761Z",
+  "exportedAt": "2026-12-01T04:27:55.956Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -452,7 +452,7 @@
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Coating; Steel Hollow with Anti-Rust & Black Solvent-Based Finishing",
       "dimensions": "4 ft W × 1 ft 6 in D × 7 ft H",
       "colour": "(Not Stated)",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-030.jpg",
       "imageSource": "Google Drive",
