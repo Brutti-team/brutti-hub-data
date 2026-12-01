@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:10.784Z",
+  "exportedAt": "2026-12-01T01:47:13.317Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1255,11 +1255,10 @@
       "id": "BR-141",
       "name": "Floor-To-Ceiling Cabinet",
       "category": "Built in Cabinet",
-      "price": "RM680 per feet run",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-floor-to-ceiling-built-in-cabinet.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
