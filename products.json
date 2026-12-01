@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:18:08.631Z",
-  "count": 216,
+  "exportedAt": "2026-12-01T07:18:11.325Z",
+  "count": 217,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3081,6 +3081,19 @@
       "extraImageUrls": [
         "images/products/BR-272-2.jpg"
       ]
+    },
+    {
+      "id": "BR-273",
+      "name": "Oinod Bunk Bed 2.0",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
