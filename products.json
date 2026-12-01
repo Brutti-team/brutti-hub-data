@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:07.980Z",
+  "exportedAt": "2026-12-01T01:48:10.259Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -36,11 +36,10 @@
       "id": "BR-091",
       "name": "Custom Eunoia Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Solid Plywood + Block Board",
       "dimensions": "4ft W × 2ft D × 85cm H",
       "colour": "White",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Instagram post",
       "imageUrl": "images/products/BR-091.jpg",
       "imageSource": "Google Drive",
