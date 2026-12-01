@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T06:58:04.984Z",
+  "exportedAt": "2026-12-01T07:00:12.956Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2855,15 +2855,18 @@
     {
       "id": "BR-259",
       "name": "Paint on Wood",
-      "category": "Beds & Bunkbeds",
+      "category": "Setup & Decoration",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Hub edit",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "images/products/BR-259.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": [
+        "images/products/BR-259-2.jpg"
+      ]
     },
     {
       "id": "BR-260",
