@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:13:30.097Z",
-  "count": 211,
+  "exportedAt": "2026-12-01T07:13:33.404Z",
+  "count": 212,
   "driveHostedImages": 63,
   "products": [
     {
@@ -2996,6 +2996,19 @@
         "images/products/BR-267-2.jpg",
         "images/products/BR-267-3.jpg"
       ]
+    },
+    {
+      "id": "BR-268",
+      "name": "Loft Bed 2.0",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "9.75ft W x 7ft D x 9.31ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
