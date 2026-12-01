@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:08.688Z",
+  "exportedAt": "2026-12-01T01:46:11.714Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -805,9 +805,8 @@
       "id": "BR-083",
       "name": "Brown Oak Counter",
       "category": "Reception Counters",
-      "price": "Price starts from RM2800",
       "material": "Solid Pine Wood with Satin Clear\nFinishing\nFluted wall panel for facade (brown\noak)\n*Additional LED Lights RM120",
-      "dimensions": "7ft W x 2ft D x 3ft H",
+      "dimensions": "In picture: 7ft W x 2ft D x 3ft H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
