@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:00.351Z",
+  "exportedAt": "2026-12-01T01:48:02.772Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -2160,11 +2160,10 @@
       "id": "BR-207",
       "name": "Greycanyon Bunk Bed",
       "category": "Beds & Bunkbeds",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/videos/430544698098413",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-207-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
