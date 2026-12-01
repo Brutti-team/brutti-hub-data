@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-01T07:13:45.298Z",
-  "count": 212,
+  "exportedAt": "2026-12-01T07:14:37.446Z",
+  "count": 213,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3014,6 +3014,19 @@
         "images/products/BR-268-3.jpg",
         "images/products/BR-268-4.jpg"
       ]
+    },
+    {
+      "id": "BR-269",
+      "name": "Midsleeper Bed",
+      "category": "Beds & Bunkbeds",
+      "material": "Saved kiosk or project reference",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": true
     }
   ]
 }
