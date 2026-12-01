@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:45:52.432Z",
+  "exportedAt": "2026-12-01T01:45:57.530Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1196,9 +1196,10 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-open-display-frame.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-135.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": []
     },
     {
       "id": "BR-136",
