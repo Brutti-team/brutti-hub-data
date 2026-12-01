@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:46:05.446Z",
+  "exportedAt": "2026-12-01T01:46:08.688Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -817,9 +817,8 @@
     },
     {
       "id": "BR-086",
-      "name": "Custom Counter",
+      "name": "Solid Pine Counter",
       "category": "Reception Counters",
-      "price": "Starts from RM3200",
       "material": "Solid Plywood with Clear Finishing",
       "dimensions": "90cm H x 18inch D x 8ft W",
       "colour": "Natural Wood",
