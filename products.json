@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:41.288Z",
+  "exportedAt": "2026-12-01T01:48:43.477Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1318,11 +1318,10 @@
       "id": "BR-146",
       "name": "Sand Play Table (Meja Pasir)",
       "category": "Tables & Kitchen Counters",
-      "price": "RM 1600",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-sand-play-table-meja-pasir.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
