@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:40.667Z",
+  "exportedAt": "2026-12-01T01:47:44.026Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1465,11 +1465,10 @@
       "id": "BR-157",
       "name": "Handmade Wooden Gift Box",
       "category": "Displays & Mementos",
-      "price": "RM257",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-handmade-wooden-gift-box.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
