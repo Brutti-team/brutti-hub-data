@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:47:47.074Z",
+  "exportedAt": "2026-12-01T01:47:50.018Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1422,11 +1422,10 @@
       "id": "BR-154",
       "name": "Nantuapan Momento",
       "category": "Displays & Mementos",
-      "price": "RM387",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-nantuapan-momento.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
