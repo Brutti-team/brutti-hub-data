@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:00:45.467Z",
+  "exportedAt": "2026-12-01T07:01:53.103Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1410,7 +1410,9 @@
       "photoConfirmed": true,
       "extraImageUrls": [
         "images/products/BR-153-2.jpg",
-        "images/products/BR-153-3.jpg"
+        "images/products/BR-153-3.jpg",
+        "images/products/BR-153-4.jpg",
+        "images/products/BR-153-5.jpg"
       ]
     },
     {
