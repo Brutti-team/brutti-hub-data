@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T01:48:38.586Z",
+  "exportedAt": "2026-12-01T01:48:41.288Z",
   "count": 207,
   "driveHostedImages": 63,
   "products": [
@@ -1988,11 +1988,10 @@
       "id": "BR-195",
       "name": "Dapur Mainan",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1714546103856586",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-195-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
