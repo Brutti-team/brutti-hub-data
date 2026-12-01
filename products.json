@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-01T07:13:14.499Z",
+  "exportedAt": "2026-12-01T07:13:23.571Z",
   "count": 211,
   "driveHostedImages": 63,
   "products": [
@@ -2987,9 +2987,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-267.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "extraImageUrls": [
+        "images/products/BR-267-2.jpg",
+        "images/products/BR-267-3.jpg"
+      ]
     }
   ]
 }
