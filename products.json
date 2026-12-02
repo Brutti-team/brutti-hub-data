@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:43:37.960Z",
+  "exportedAt": "2026-12-02T03:43:50.516Z",
   "count": 220,
   "driveHostedImages": 63,
   "products": [
@@ -2071,15 +2071,15 @@
       "id": "BR-200",
       "name": "Shaka Bar Stools",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Wood",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1708091914502005",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-200-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-201",
