@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:40:44.165Z",
+  "exportedAt": "2026-12-02T03:41:00.992Z",
   "count": 220,
   "driveHostedImages": 63,
   "products": [
@@ -785,7 +785,6 @@
       "id": "BR-081",
       "name": "Tolungku Wall Panel",
       "category": "Setup & Decoration",
-      "price": "RM287 (2 ft × 4 ft)RM427 (2 ft × 6 ft Foldable)",
       "material": "Solid Plywood with Clear Finishing",
       "dimensions": "2 ft W × 4 ft H / 2 ft W × 6 ft H (Foldable)",
       "colour": "Natural Wood",
@@ -794,7 +793,8 @@
       "imageUrl": "images/products/BR-081.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1V_kK9eugBQ5UOlMJfWyYPkJsqFHFtGcb"
+      "driveFileId": "1V_kK9eugBQ5UOlMJfWyYPkJsqFHFtGcb",
+      "notes": ""
     },
     {
       "id": "BR-083",
