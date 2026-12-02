@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:45:16.299Z",
+  "exportedAt": "2026-12-02T03:45:23.701Z",
   "count": 221,
   "driveHostedImages": 63,
   "products": [
@@ -2266,15 +2266,15 @@
       "id": "BR-214",
       "name": "Sesyl Kitchen Counter",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "Colour scheme emerald green, charcoal, walnut (whole set)",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/702427195068487",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-214-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-215",
