@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:43:33.893Z",
+  "exportedAt": "2026-12-02T03:43:37.960Z",
   "count": 220,
   "driveHostedImages": 63,
   "products": [
@@ -1384,15 +1384,15 @@
       "id": "BR-151",
       "name": "Mini Folding Table (Car)",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-mini-folding-table-car.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-152",
