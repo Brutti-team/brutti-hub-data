@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-02T03:43:50.516Z",
-  "count": 220,
+  "exportedAt": "2026-12-02T03:45:06.554Z",
+  "count": 221,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3182,6 +3182,21 @@
       "extraImageUrls": [
         "images/products/BR-276-2.jpg"
       ]
+    },
+    {
+      "id": "BR-277",
+      "name": "Mija Camping 2 in 1",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "3b7dd99e-2357-401e-9ba5-542aff846f93"
     }
   ]
 }
