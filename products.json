@@ -1840,11 +1840,12 @@
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1698343385476858",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-183-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-184",
@@ -1924,11 +1925,12 @@
       "material": "",
       "dimensions": "8ft W × 4ft H",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1153744429936759",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-189-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-190",
@@ -2987,7 +2989,7 @@
       "material": "Saved kiosk or project reference",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Saved reference",
       "imageUrl": "images/products/BR-265.jpg",
       "imageSource": "GitHub Pages",
@@ -2995,7 +2997,8 @@
       "extraImageUrls": [
         "images/products/BR-265-2.jpg",
         "images/products/BR-265-3.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "BR-266",
@@ -3004,7 +3007,7 @@
       "material": "Saved kiosk or project reference",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Saved reference",
       "imageUrl": "images/products/BR-266.jpg",
       "imageSource": "GitHub Pages",
@@ -3013,7 +3016,8 @@
         "images/products/BR-266-2.jpg",
         "images/products/BR-266-3.jpg",
         "images/products/BR-266-4.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "BR-267",
@@ -3108,14 +3112,15 @@
       "material": "Saved kiosk or project reference",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Saved reference",
       "imageUrl": "images/products/BR-272.jpg",
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "extraImageUrls": [
         "images/products/BR-272-2.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "BR-273",
