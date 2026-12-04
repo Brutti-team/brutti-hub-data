@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:12:56.221Z",
+  "exportedAt": "2026-12-04T04:14:05.270Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -1895,15 +1895,21 @@
       "id": "BR-186",
       "name": "Food Waste By Fad",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "Block Board & Solid Plywood with Walnut Finishing",
       "dimensions": "120cm W × 50cm D × 120cm H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1093641772613692",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-186-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-186-a58534687adcc5d25dcd.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-186-2-94e835568fc1d50fd1f8.jpg",
+        "images/products/BR-186-3-ee7b93ed475316173c84.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c75dc588-e959-471d-8e2a-2047b43d179c"
     },
     {
       "id": "BR-187",
