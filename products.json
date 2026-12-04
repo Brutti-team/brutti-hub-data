@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:38:34.391Z",
-  "count": 239,
+  "exportedAt": "2026-12-04T08:39:06.276Z",
+  "count": 240,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3814,6 +3814,21 @@
         "images/products/BR-294-2-a02d6e9dfd6e797e135f.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-295",
+      "name": "Mata Punai Tray",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "7d072f31-c9e3-4364-97c9-7c3bece091e3"
     }
   ]
 }
