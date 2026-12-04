@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:19:17.401Z",
+  "exportedAt": "2026-12-04T06:19:39.900Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -531,11 +531,16 @@
       "colour": "(Not Stated)",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-039.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-039-9cc399f215058c464408.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "driveFileId": "1JptKhaGoOzP_C_tXRRZZsQb9w8hkNKZQ",
-      "notes": ""
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-039-2-6760c87d99fe79f2c1e7.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "98eed404-0380-4bb3-aa52-c82139549db0"
     },
     {
       "id": "BR-041",
