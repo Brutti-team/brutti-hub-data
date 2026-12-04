@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:34:21.758Z",
+  "exportedAt": "2026-12-04T06:40:57.006Z",
   "count": 224,
   "driveHostedImages": 63,
   "products": [
@@ -716,16 +716,19 @@
       "id": "BR-067",
       "name": "Lula",
       "category": "Displays & Mementos",
-      "price": "RM947",
       "material": "Merbau Wood with Timber Wax Finishing & Glass",
       "dimensions": "3 ft W × 2 ft D × 2 ft H",
       "colour": "Merbau Brown",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-067.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-067-c935198c7fc0f47aab61.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1LguzE5NUwDtFGiuFOdD8Lb5UpR7Kz5Qz"
+      "driveFileId": "1LguzE5NUwDtFGiuFOdD8Lb5UpR7Kz5Qz",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "832b5954-7fad-4a42-96cd-b5b166779ba4"
     },
     {
       "id": "BR-068",
