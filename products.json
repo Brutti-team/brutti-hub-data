@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:43:08.032Z",
+  "exportedAt": "2026-12-04T08:43:21.841Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -713,16 +713,22 @@
       "id": "BR-062",
       "name": "Tondurongon",
       "category": "Tables & Kitchen Counters",
-      "price": "RM587",
       "material": "Solid Pine Wood + Steel Hollow (Anti-Rust)",
       "dimensions": "120 cm W × 46 cm D × 46 cm H (80 cm Backrest)",
       "colour": "Natural Wood + Black Steel",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-062.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1OuTkIVyXTtNxECPJEVlvBHV67TPepTyz"
+      "driveFileId": "1OuTkIVyXTtNxECPJEVlvBHV67TPepTyz",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-062-2-1968662e21f7b405c1b0.jpg",
+        "images/products/BR-062-3-60b8cc787cd2e71a6f71.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c09cf1a2-1500-4e3a-8abb-e26ff900c0f7"
     },
     {
       "id": "BR-063",
