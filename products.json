@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:46:15.869Z",
-  "count": 240,
+  "exportedAt": "2026-12-04T08:47:20.643Z",
+  "count": 241,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3905,6 +3905,21 @@
       "lastGalleryEdit": "7d072f31-c9e3-4364-97c9-7c3bece091e3",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-296",
+      "name": "Puloudopuan with 3 tiers",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "3bc4620d-18cb-4122-81f3-71d62b5f089c"
     }
   ]
 }
