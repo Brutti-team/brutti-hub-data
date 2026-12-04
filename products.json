@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:53:54.567Z",
+  "exportedAt": "2026-12-04T08:54:17.673Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -398,16 +398,23 @@
       "id": "BR-007",
       "name": "Pino E Acciaio",
       "category": "Tables & Kitchen Counters",
-      "price": "RM907",
       "material": "Top: Solid Pine Wood; Leg: Steel Hollow with Black Matte Finishing",
       "dimensions": "4 ft 11 in W × 2.3 ft D × 2.5 ft H",
       "colour": "Natural Wood + Black",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-007.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1VFjMix1s323LTrKwkmzmFTYKJjRbVqJx"
+      "driveFileId": "1VFjMix1s323LTrKwkmzmFTYKJjRbVqJx",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-007-2-30e0449f22719afdad33.jpg",
+        "images/products/BR-007-3-50205180e9bc59c32257.jpg",
+        "images/products/BR-007-4-d5ea1e36e5775ea8491d.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c2b6c85d-fd55-4784-b16d-3035077ce60f"
     },
     {
       "id": "BR-008",
