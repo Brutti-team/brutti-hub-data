@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:32:49.967Z",
+  "exportedAt": "2026-12-04T06:34:21.758Z",
   "count": 224,
   "driveHostedImages": 63,
   "products": [
@@ -1327,15 +1327,22 @@
       "id": "BR-144",
       "name": "Pegboard Working Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM1,097",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pine Wood, Fingerjoint Board, Arcylic and Solid Plywood with Satin Clear Finishing",
+      "dimensions": "5.5ft W x 2ft D x 42inch H",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-pegboard-working-table.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-144-2-7e6bb4d247b3adee7eb6.jpg",
+        "images/products/BR-144-3-b218c6026d219fa8689b.jpg",
+        "images/products/BR-144-4-c489353e500f2e873829.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "bd83f990-a04f-4c49-8946-a80bc7cd281e"
     },
     {
       "id": "BR-145",
