@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:32:27.282Z",
+  "exportedAt": "2026-12-04T06:32:49.967Z",
   "count": 224,
   "driveHostedImages": 63,
   "products": [
@@ -1172,15 +1172,18 @@
       "id": "BR-134",
       "name": "Logo Displayer",
       "category": "Displays & Mementos",
-      "price": "RM987",
       "material": "Solid Pine Wood and Solid Plywood with Formica Marble Design finishing",
       "dimensions": "3ft W x 1ft D x 6ft H",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-logo-displayer.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-134-1117f40542808b73364d.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "3074496c-d5be-47df-a587-b5007684215a"
     },
     {
       "id": "BR-135",
