@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:44:27.357Z",
+  "exportedAt": "2026-12-04T08:44:36.992Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -2173,15 +2173,20 @@
       "id": "BR-191",
       "name": "Sukod Manual",
       "category": "Tables & Kitchen Counters",
-      "price": "Starts from RM1,327",
       "material": "Solid Pine Wood for the Top with Clear Finishing",
       "dimensions": "140cm W × 60cm D",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1305631001414767",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-191-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-191-2-fcc8e5ddf168125be87e.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a723543c-6052-4bc9-9a5c-181c70ef4207"
     },
     {
       "id": "BR-192",
