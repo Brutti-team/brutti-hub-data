@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:43:01.891Z",
+  "exportedAt": "2026-12-04T06:43:29.001Z",
   "count": 225,
   "driveHostedImages": 63,
   "products": [
@@ -1199,15 +1199,16 @@
       "id": "BR-135",
       "name": "Open Display Frame",
       "category": "Displays & Mementos",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pinewood and Solid Plywood with Formica",
+      "dimensions": "3ft W x 1ft D x 6ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-135.jpg",
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "extraImageUrls": []
+      "extraImageUrls": [],
+      "notes": ""
     },
     {
       "id": "BR-136",
