@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:11:38.872Z",
+  "exportedAt": "2026-12-04T04:12:56.221Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -1556,15 +1556,21 @@
       "id": "BR-163",
       "name": "Custom Wardrobe",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "block board dan plywood dengan finishing coklat",
       "dimensions": "80cm W x 60cm D x 200cm H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-163-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-163-78aa47397d4164e617de.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-163-2-6c1cff414f19640f3aac.jpg",
+        "images/products/BR-163-3-c676d062c2d76e1ae466.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c73ef546-fe3b-4613-b8c4-d16f6fd8e30e"
     },
     {
       "id": "BR-164",
