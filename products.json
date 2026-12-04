@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:10:11.539Z",
-  "count": 228,
+  "exportedAt": "2026-12-04T07:10:51.115Z",
+  "count": 229,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3575,6 +3575,21 @@
         "images/products/BR-283-2-46678f3905bdbeec0a67.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-284",
+      "name": "Custom Kiosk with Trays",
+      "category": "Kiosks",
+      "material": ": Block Board + Solid Plywood",
+      "dimensions": "4ft W × 2ft D × 85cm H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "62418f1d-1716-4144-ab13-cf88bae6e081"
     }
   ]
 }
