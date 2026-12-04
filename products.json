@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:57:46.751Z",
+  "exportedAt": "2026-12-04T06:58:26.242Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -77,9 +77,15 @@
       "status": "Active",
       "sourceStatus": "Instagram post",
       "imageUrl": "images/products/BR-093.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "13RV4qOrYRSBKVRhEaqskIad-1Df76FXz"
+      "driveFileId": "13RV4qOrYRSBKVRhEaqskIad-1Df76FXz",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-093-2-b1ed4fe1dffef8cc20a2.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "f15fa35d-a393-45cc-9b26-3a8a2a9bdd6b"
     },
     {
       "id": "BR-094",
