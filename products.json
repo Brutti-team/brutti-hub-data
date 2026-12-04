@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:58:30.101Z",
+  "exportedAt": "2026-12-04T08:58:36.421Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -2185,15 +2185,20 @@
       "id": "BR-187",
       "name": "Dismantle Stool",
       "category": "Tables & Kitchen Counters",
-      "price": "RM157",
       "material": "Block Board with Clear Gloss Finishing",
       "dimensions": "25cm × 25cm D × 30cm H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1214709740506894",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-187-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-187-2-3bec9059ae81c08d2218.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "53da03a9-e25e-4a8b-ac07-cb24d14dbb32"
     },
     {
       "id": "BR-188",
