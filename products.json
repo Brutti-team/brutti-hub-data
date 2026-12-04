@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:54:39.874Z",
+  "exportedAt": "2026-12-04T08:54:51.189Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -475,16 +475,21 @@
       "id": "BR-025",
       "name": "Monocolo Dining Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM1,787",
       "material": "Top: Merbau Wood with Timber Wax Finishing; Leg: Steel Tube Hollow (Matte Black)",
       "dimensions": "6 ft W × 3 ft 5 in D × 75 cm H",
       "colour": "Merbau Brown + Matte Black",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-025.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-025-fa418e36bfaabb5149fa.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1QnzoWuSZmj964YmlzPXG0a6ObCQUr6kB"
+      "driveFileId": "1QnzoWuSZmj964YmlzPXG0a6ObCQUr6kB",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-025-2-2bc365d57e9796411c2b.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "8e028892-e1d0-4179-907d-1ce67d098b48"
     },
     {
       "id": "BR-026",
