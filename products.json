@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:16:25.757Z",
+  "exportedAt": "2026-12-04T04:17:12.991Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -1248,14 +1248,22 @@
       "id": "BR-140",
       "name": "Rustic TV Console",
       "category": "Built in Cabinet",
-      "material": "",
-      "dimensions": "",
+      "material": "Pineboard and Steel Hollow with  Black oxide and Black Matte",
+      "dimensions": "3ft (H) x 1ft (d) x 6ft (w)",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-rustic-minimalist-tv-console.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-140-2-d849b4e2e7680d9e8eb7.jpg",
+        "images/products/BR-140-3-3719bb55b85e59db3287.jpg",
+        "images/products/BR-140-4-207fd478f4481a86928d.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "ceffd1f4-e67b-48bd-b879-e96aaf293441"
     },
     {
       "id": "BR-141",
