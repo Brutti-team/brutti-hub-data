@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T06:41:36.434Z",
-  "count": 224,
+  "exportedAt": "2026-12-04T06:42:21.961Z",
+  "count": 225,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3382,6 +3382,20 @@
         "images/products/BR-279-2-f81f06f31edfa8b16bfb.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-280",
+      "name": "KEPKAS Memento with Gift Box",
+      "category": "Displays & Mementos",
+      "material": "Acrylic for facade, solid pine wood for base with Laser cutting & engraving for motifs, logo and wording",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": ""
     }
   ]
 }
