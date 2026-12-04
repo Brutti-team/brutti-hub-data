@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:56:03.478Z",
+  "exportedAt": "2026-12-04T06:57:12.573Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -7,16 +7,21 @@
       "id": "BR-089",
       "name": "BFF Perfume Custom Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Solid Plywood + Block Board with Black Matte HPL + Black & Gold branding",
       "dimensions": "1220mm W × 600mm D × 850mm H",
       "colour": "Black & Gold",
       "status": "Active",
       "sourceStatus": "Instagram post",
-      "imageUrl": "images/products/BR-089.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-089-bf8e373281041d695ff5.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1sv4x0Tobo2IpAwlnimjHl5IFqRhRHcaW"
+      "driveFileId": "1sv4x0Tobo2IpAwlnimjHl5IFqRhRHcaW",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-089-2-508f55974091f043356b.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "8c25fa2f-713b-4123-a349-dbfaf1a2dbf9"
     },
     {
       "id": "BR-090",
