@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:32:55.180Z",
-  "count": 236,
+  "exportedAt": "2026-12-04T08:34:13.041Z",
+  "count": 237,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3741,6 +3741,21 @@
         "images/products/BR-291-2-cad0245d8f9ad973fe19.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-292",
+      "name": "Long Motive Wall Panel",
+      "category": "Panels",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "273a9465-d656-4c18-a19d-4a0193816905"
     }
   ]
 }
