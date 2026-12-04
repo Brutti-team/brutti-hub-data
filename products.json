@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:11:29.268Z",
-  "count": 230,
+  "exportedAt": "2026-12-04T07:12:32.474Z",
+  "count": 231,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3614,6 +3614,21 @@
         "images/products/BR-285-3-889c69178cce3b205374.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-286",
+      "name": "Custom Kiosk with Signage",
+      "category": "Kiosks",
+      "material": "Solid Plywood + Block Board with White Gloss, inside & outside body",
+      "dimensions": "4ft W × 2ft D × 85cm H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "18733264-fcc2-4054-957f-5348b6167d57"
     }
   ]
 }
