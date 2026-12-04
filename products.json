@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:29:22.534Z",
+  "exportedAt": "2026-12-04T06:29:48.652Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1668,15 +1668,21 @@
       "id": "BR-168",
       "name": "Engraved Kota Kinabalu Map",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "",
       "dimensions": "▪️16 inch (kecil) ▪️24 inch (besar)",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-168-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-168-7651768ce9c2e18a65bf.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-168-2-e5dae319a0cef2dfbb2d.jpg",
+        "images/products/BR-168-3-69c948127ae690b1b487.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "0b6842f7-5e89-48ae-adeb-8688a85c7270"
     },
     {
       "id": "BR-169",
