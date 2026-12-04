@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:05:46.147Z",
+  "exportedAt": "2026-12-04T07:06:40.203Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -204,15 +204,22 @@
       "id": "BR-101",
       "name": "Slim Kiosk",
       "category": "Kiosks",
-      "material": "",
+      "material": "White & Green",
       "dimensions": "42 inch W X 20 inch H",
       "colour": "White & Green",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-101.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-101-9330626e39dc3c0db9b4.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1KCcIFzRa9moSMw5tHCYVbs25ZgtsPasL"
+      "driveFileId": "1KCcIFzRa9moSMw5tHCYVbs25ZgtsPasL",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-101-2-464ec4400af342394142.jpg",
+        "images/products/BR-101-3-66368fed6e364c2f816b.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "644f0eef-d150-48df-92d1-f583d4fc955c"
     },
     {
       "id": "BR-102",
