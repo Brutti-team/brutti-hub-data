@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:45:08.755Z",
+  "exportedAt": "2026-12-04T06:45:26.205Z",
   "count": 225,
   "driveHostedImages": 63,
   "products": [
@@ -3407,12 +3407,13 @@
       "material": "Acrylic for facade, solid pine wood for base with Laser cutting & engraving for motifs, logo and wording",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Saved reference",
       "imageUrl": "",
       "imageSource": "",
       "photoConfirmed": false,
-      "notes": ""
+      "notes": "",
+      "hidden": true
     }
   ]
 }
