@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:28:49.174Z",
+  "exportedAt": "2026-12-04T06:29:22.534Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1200,15 +1200,20 @@
       "id": "BR-136",
       "name": "Crystal Displayer",
       "category": "Displays & Mementos",
-      "price": "RM377",
-      "material": "",
+      "material": "Solid Pinewood with Clear Finishing",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-crystal-displayer.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-136-2-22f2aeaabdc7bff4e0c7.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "58365d4f-0b3f-4209-af7f-7f484d1d38ea"
     },
     {
       "id": "BR-137",
