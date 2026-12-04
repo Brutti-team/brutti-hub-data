@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:54:51.189Z",
+  "exportedAt": "2026-12-04T08:55:45.108Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -990,16 +990,23 @@
       "id": "BR-061",
       "name": "Mogidadamot 2.0",
       "category": "Tables & Kitchen Counters",
-      "price": "RM347",
       "material": "Solid Plywood with Sealer & Satin Coating",
       "dimensions": "45 cm W × 50 cm D × 85 cm H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-061.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-061-1f0eb72d3cd63d6e3cbf.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1yCkDXADnA8rlbA-ORmLWOMt8lhRk8Dx1"
+      "driveFileId": "1yCkDXADnA8rlbA-ORmLWOMt8lhRk8Dx1",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-061-2-b5df1b35cc7d2427bd90.jpg",
+        "images/products/BR-061-3-9d084e419411baa2b15c.jpg",
+        "images/products/BR-061-4-ffa16b8623bb32ae1a63.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "5473fcce-6349-4626-b40e-2f83a15a9f4a"
     },
     {
       "id": "BR-115",
