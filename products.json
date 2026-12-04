@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:39:51.934Z",
-  "count": 233,
+  "exportedAt": "2026-12-04T07:39:54.594Z",
+  "count": 234,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3675,6 +3675,21 @@
         "images/products/BR-288-4-fbb75893dcd689d302b4.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-289",
+      "name": "Titi",
+      "category": "Kiosks",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "9d2b8da0-1baf-45be-912f-8c82017134d6"
     }
   ]
 }
