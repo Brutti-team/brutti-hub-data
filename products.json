@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:05:43.610Z",
+  "exportedAt": "2026-12-04T07:05:46.147Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1080,15 +1080,15 @@
       "id": "BR-124",
       "name": "Premium Kiosk",
       "category": "Kiosks",
-      "price": "RM977",
       "material": "Solid Plywood and Solid Pinewood with  Green Gable",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-premium-kiosk.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-125",
