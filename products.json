@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:30:41.456Z",
+  "exportedAt": "2026-12-04T06:30:53.058Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1490,15 +1490,20 @@
       "id": "BR-156",
       "name": "Islamic Wall Art",
       "category": "Displays & Mementos",
-      "price": "RM500",
       "material": "Off Cuts Solid Plywood and Pinewood with  Clear Finishing",
       "dimensions": "A4 size",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-islamic-wall-art.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-156-2-65c7f86ee2f2f717f174.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "b3b0a32e-97f6-4f52-a32a-4bb99a91ef9c"
     },
     {
       "id": "BR-157",
