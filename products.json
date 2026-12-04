@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:01:52.106Z",
+  "exportedAt": "2026-12-04T07:02:00.591Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -244,12 +244,13 @@
       "material": "Solid Plywood & Solid Pine Wood",
       "dimensions": "",
       "colour": "Blue",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-105.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1GLQHV7Y1Ip_tuMje6_1qWCZqyDGwZJMm"
+      "driveFileId": "1GLQHV7Y1Ip_tuMje6_1qWCZqyDGwZJMm",
+      "hidden": true
     },
     {
       "id": "BR-106",
