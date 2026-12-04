@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:48:49.332Z",
+  "exportedAt": "2026-12-04T08:48:57.887Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -1766,15 +1766,15 @@
       "id": "BR-164",
       "name": "Ninaaruh 12ft Table",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-164-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-165",
