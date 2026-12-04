@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:43:21.841Z",
+  "exportedAt": "2026-12-04T08:43:37.806Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -408,15 +408,20 @@
       "id": "BR-008",
       "name": "Woody Picnic Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM667",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Finishing",
       "dimensions": "5 ft W × 2.6 ft D × 75 cm H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "/brutti-ai-marketing-hub/product-photos/BR-008-photo.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-008-2-70ca63f4503b2896ad0e.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "32c86ea4-4d24-4891-b6d0-573597914e2d"
     },
     {
       "id": "BR-012",
