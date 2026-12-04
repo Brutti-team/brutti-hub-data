@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:02:49.117Z",
+  "exportedAt": "2026-12-04T07:03:13.235Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -91,16 +91,23 @@
       "id": "BR-094",
       "name": "Pinky Eunoia Kiosk",
       "category": "Kiosks",
-      "price": "",
       "material": "Block Board + Plywood with Purple Matte",
       "dimensions": "4ft W × 2ft D × 85cm H",
       "colour": "Pink",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-094.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1QDzXFqMMkbB6Ix2_0JXAHezg-7wpP3ke"
+      "driveFileId": "1QDzXFqMMkbB6Ix2_0JXAHezg-7wpP3ke",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-094-2-cef0713a764d783cb211.jpg",
+        "images/products/BR-094-3-7b9fc0166a3df541ad94.jpg",
+        "images/products/BR-094-4-dee4d79f934303da726e.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "82b030f1-75d6-4e23-8a3e-053980573cf6"
     },
     {
       "id": "BR-095",
