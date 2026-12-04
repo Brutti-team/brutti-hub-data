@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:41:16.447Z",
+  "exportedAt": "2026-12-04T07:41:21.201Z",
   "count": 235,
   "driveHostedImages": 63,
   "products": [
@@ -3598,7 +3598,7 @@
     {
       "id": "BR-285",
       "name": "Custom Kiosk with LED light",
-      "category": "Panels",
+      "category": "Kiosks",
       "material": "",
       "dimensions": "",
       "colour": "",
