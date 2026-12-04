@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:19:03.341Z",
+  "exportedAt": "2026-12-04T04:19:09.237Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -534,7 +534,8 @@
       "imageUrl": "images/products/BR-039.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1JptKhaGoOzP_C_tXRRZZsQb9w8hkNKZQ"
+      "driveFileId": "1JptKhaGoOzP_C_tXRRZZsQb9w8hkNKZQ",
+      "notes": ""
     },
     {
       "id": "BR-041",
