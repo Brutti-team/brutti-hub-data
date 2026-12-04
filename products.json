@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T04:17:35.128Z",
-  "count": 222,
+  "exportedAt": "2026-12-04T04:19:03.341Z",
+  "count": 223,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3280,6 +3280,14 @@
         "images/products/BR-278-2-b613e22478f4abdb3658.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "CAT-12",
+      "name": "TOMODON Shawl/Sampin Organizer",
+      "hidden": true,
+      "status": "Hidden",
+      "category": "",
+      "sourceStatus": "Hub edit"
     }
   ]
 }
