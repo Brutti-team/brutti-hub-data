@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T04:06:10.077Z",
-  "count": 221,
+  "exportedAt": "2026-12-04T04:11:25.376Z",
+  "count": 222,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3218,6 +3218,21 @@
         "images/products/BR-277-2-514296c275ce202adaec.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-278",
+      "name": "Wardrobe with Makeup Table",
+      "category": "Built in Cabinet",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "7ed9560c-441d-43a6-9dd7-26bf201c371b"
     }
   ]
 }
