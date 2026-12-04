@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:56:54.046Z",
+  "exportedAt": "2026-12-04T08:57:11.737Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -458,18 +458,23 @@
     },
     {
       "id": "BR-019",
-      "name": "Mija Cigu Study Table",
+      "name": "Mija Cigu",
       "category": "Tables & Kitchen Counters",
-      "price": "RM597",
       "material": "Top: Solid Pine Wood with Sealer & Satin Finishing; Leg: Steel Hollow with Anti-Rust & Black Solvent-Based Finishing",
       "dimensions": "120 cm W × 60 cm D × 73 cm H",
       "colour": "Natural Wood + Black",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-019.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1HEEGjf6FBA44mVy4CTuxiTzY9IsHur58"
+      "driveFileId": "1HEEGjf6FBA44mVy4CTuxiTzY9IsHur58",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-019-2-e0453be26e9e7f551b14.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "f71c24b4-e82a-40f4-a045-345936a8ac64"
     },
     {
       "id": "BR-025",
