@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:10:57.709Z",
-  "count": 229,
+  "exportedAt": "2026-12-04T07:11:20.818Z",
+  "count": 230,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3594,6 +3594,21 @@
         "images/products/BR-284-2-212584dda893c72497f0.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-285",
+      "name": "Custom Kiosk with LED light",
+      "category": "Beds & Bunkbeds",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "fd1b2489-2a4c-4c1e-99db-99b4a77397e6"
     }
   ]
 }
