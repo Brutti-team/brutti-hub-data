@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:14:05.270Z",
+  "exportedAt": "2026-12-04T04:14:10.756Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -1893,7 +1893,7 @@
     },
     {
       "id": "BR-186",
-      "name": "Food Waste By Fad",
+      "name": "Food Waste",
       "category": "Built in Cabinet",
       "material": "Block Board & Solid Plywood with Walnut Finishing",
       "dimensions": "120cm W × 50cm D × 120cm H",
@@ -1909,7 +1909,7 @@
         "images/products/BR-186-3-ee7b93ed475316173c84.jpg"
       ],
       "galleryCleared": false,
-      "lastGalleryEdit": "c75dc588-e959-471d-8e2a-2047b43d179c"
+      "lastGalleryEdit": "4f245b99-8aa9-4d8c-b445-8871f7c8b991"
     },
     {
       "id": "BR-187",
