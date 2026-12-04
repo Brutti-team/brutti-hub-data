@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:49:34.533Z",
+  "exportedAt": "2026-12-04T08:49:42.966Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -388,9 +388,11 @@
       "photoConfirmed": true,
       "driveFileId": "1UhxXBCP0vb9nqGIhNjy5CUDdQECV1xq7",
       "notes": "",
-      "extraImageUrls": [],
+      "extraImageUrls": [
+        "images/products/BR-006-2-74c770ec6020960e901b.jpg"
+      ],
       "galleryCleared": false,
-      "lastGalleryEdit": "5b7c1069-2c2a-4d0e-bf04-fa77f8267931"
+      "lastGalleryEdit": "d47c26b0-a1aa-4b8c-9636-e8d8f99dfb51"
     },
     {
       "id": "BR-007",
