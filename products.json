@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:19:39.900Z",
+  "exportedAt": "2026-12-04T06:28:18.109Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1670,15 +1670,20 @@
       "id": "BR-169",
       "name": "Bespoke Mirror",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "",
-      "dimensions": "",
+      "dimensions": "3 ft W x 7 ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-169-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-169-2-7ed88f80dce0d905ffd9.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c98d58a6-ec7e-4b8a-8bb3-75e604915fd6"
     },
     {
       "id": "BR-170",
