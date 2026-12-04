@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:06:40.203Z",
+  "exportedAt": "2026-12-04T07:06:51.825Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "BR-090",
-      "name": "Something Sugary Custom Kiosk",
+      "name": "Custom Kiosk",
       "category": "Kiosks",
       "material": "Solid Plywood + Block Board",
       "dimensions": "4ft W × 2ft D × 85cm H",
@@ -35,7 +35,8 @@
       "imageUrl": "images/products/BR-090.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1Luv8mlc6Smpr6w-MSziWdbX6Bz73_KX4"
+      "driveFileId": "1Luv8mlc6Smpr6w-MSziWdbX6Bz73_KX4",
+      "notes": ""
     },
     {
       "id": "BR-091",
