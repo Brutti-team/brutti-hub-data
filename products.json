@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:50:15.470Z",
+  "exportedAt": "2026-12-04T08:51:04.320Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -2449,15 +2449,18 @@
       "id": "BR-208",
       "name": "Pandan Table (Mija Pandan)",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Top: kayu pine (finger joint pine in 2025 post); legs: hollow rectangular steel",
       "dimensions": "",
       "colour": "Top sealer + satin coating (2022) / walnut finishing (2025); legs black solvent with anti-rust",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/625774126067128",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-208-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-208-23f2d13343184f9db8f7.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "b8bdea54-9dac-4f14-a551-f7e970ea9461"
     },
     {
       "id": "BR-209",
