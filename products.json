@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:35:14.103Z",
-  "count": 238,
+  "exportedAt": "2026-12-04T08:35:37.111Z",
+  "count": 239,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3781,6 +3781,21 @@
       "lastGalleryEdit": "f2ebd22e-b0ad-4a61-b18e-e64cf6f4ccff",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-294",
+      "name": "Bismillah Wall Art",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "5da92415-84db-43b5-b28f-c6b010455255"
     }
   ]
 }
