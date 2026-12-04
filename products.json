@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T06:31:40.449Z",
-  "count": 223,
+  "exportedAt": "2026-12-04T06:32:19.330Z",
+  "count": 224,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3343,6 +3343,21 @@
       "status": "Hidden",
       "category": "",
       "sourceStatus": "Hub edit"
+    },
+    {
+      "id": "BR-279",
+      "name": "KEPKAS Gift Box",
+      "category": "Displays & Mementos",
+      "material": "Laminated Plywood with Laser engraved logo and wordings",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "b455ff53-9580-4b74-887f-e5d69c05d015"
     }
   ]
 }
