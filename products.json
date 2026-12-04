@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:58:41.311Z",
+  "exportedAt": "2026-12-04T08:59:23.873Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -1395,9 +1395,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-chair-rack-masjid-al-abid.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-137-f07ca0d2b5c66bc9f32c.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "cd9d4827-fff0-4f0b-a8fd-88d586c6fa86"
     },
     {
       "id": "BR-138",
