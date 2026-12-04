@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T03:45:44.043Z",
+  "exportedAt": "2026-12-04T01:21:38.240Z",
   "count": 221,
   "driveHostedImages": 63,
   "products": [
@@ -1744,10 +1744,15 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-176-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
+      "imageUrl": "images/products/BR-176-bbc96283e6fcbb057a36.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "notes": ""
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-176-2-611a2103c3941d37a710.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "6df4c84f-86d1-46b1-b40f-015fec71a285"
     },
     {
       "id": "BR-177",
