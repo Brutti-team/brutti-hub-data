@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T01:22:25.638Z",
+  "exportedAt": "2026-12-04T04:06:10.077Z",
   "count": 221,
   "driveHostedImages": 63,
   "products": [
@@ -1813,15 +1813,20 @@
       "id": "BR-181",
       "name": "2-In-1 Wardrobe",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1688865143091349",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-181-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-181-2-1a5a1e22c25be2893c40.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "f593f0c3-80df-4ba2-9c6e-ce866708b4ed"
     },
     {
       "id": "BR-182",
