@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:58:26.242Z",
+  "exportedAt": "2026-12-04T07:00:09.963Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1123,15 +1123,23 @@
       "id": "BR-128",
       "name": "Custom Wooden Push Cart",
       "category": "Kiosks",
-      "price": "",
       "material": "Solid pine wood , Plywood & Acrylic with  Selected high pressure laminate",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-custom-wooden-push-cart.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-128-2746a0d8f75119db8b96.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-128-2-f0c1f551a34abfb96810.jpg",
+        "images/products/BR-128-3-b639ebd862d152fdd474.jpg",
+        "images/products/BR-128-4-183f227913e36b99bce1.jpg",
+        "images/products/BR-128-5-9d1f0c70ac4bf7e816b2.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a02fa211-c516-489a-b8e1-fb66eba6353a"
     },
     {
       "id": "BR-129",
