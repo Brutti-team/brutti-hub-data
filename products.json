@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:52:18.134Z",
+  "exportedAt": "2026-12-04T08:53:28.099Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -432,16 +432,25 @@
       "id": "BR-012",
       "name": "Potimpakon Kitchen Peninsular",
       "category": "Tables & Kitchen Counters",
-      "price": "RM577",
       "material": "Top: Fingerjoint Wood; Leg: Solid Pine Wood",
       "dimensions": "2 ft 8 in W × 2 ft D × 2 ft 8 in H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-012.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-012-13bc5067558e3cf4df05.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1d7n4yOkPMc412E0-HSZt8GWap_jAaP1F"
+      "driveFileId": "1d7n4yOkPMc412E0-HSZt8GWap_jAaP1F",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-012-2-86a85d68b29e259b6061.jpg",
+        "images/products/BR-012-3-e8e7ebb390d4ace225d7.jpg",
+        "images/products/BR-012-4-28418df1a0c70c83774a.jpg",
+        "images/products/BR-012-5-fdff3957f74adbe8b470.jpg",
+        "images/products/BR-012-6-1e04b055b16235546c15.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "19a92fe4-5081-4aad-a92a-436bb5dccfd7"
     },
     {
       "id": "BR-019",
