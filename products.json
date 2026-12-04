@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:59:23.873Z",
-  "count": 243,
+  "exportedAt": "2026-12-04T09:00:01.567Z",
+  "count": 244,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4059,6 +4059,21 @@
         "images/products/BR-298-4-4f7910849fc7ae3bf80f.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-299",
+      "name": "Traditional Lectern",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "b58c6ae7-4bfb-4627-82a4-c27b526293dc"
     }
   ]
 }
