@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:42:09.489Z",
+  "exportedAt": "2026-12-04T08:43:08.032Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -467,16 +467,24 @@
       "id": "BR-026",
       "name": "Puloudopuan Besi Kitchen Island",
       "category": "Tables & Kitchen Counters",
-      "price": "RM1,157",
       "material": "Top & Shelving: Solid Pine Joint Board; Leg: Steel Hollow; Divider: Wire Mesh",
-      "dimensions": "Main: 4 ft W × 2 ft D × 100 cm HLower: 2.8 ft W × 1.11 ft D × 85 cm H",
+      "dimensions": "",
       "colour": "Natural Wood + Black",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-026.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-026-794b958adf3da528a375.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1AhiqzRXYYG51eCK994DJZJeKrkhda0cn"
+      "driveFileId": "1AhiqzRXYYG51eCK994DJZJeKrkhda0cn",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-026-2-fee6e1740a658d545494.jpg",
+        "images/products/BR-026-3-5426b4b1ee8ebb757dac.jpg",
+        "images/products/BR-026-4-d7d84bb6425b6acded4b.jpg",
+        "images/products/BR-026-5-0553d1461afa9278cd55.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "ace9d192-8c24-4ce0-9b6c-960f594424a9"
     },
     {
       "id": "BR-027",
