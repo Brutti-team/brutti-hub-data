@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:14:10.756Z",
+  "exportedAt": "2026-12-04T04:14:56.354Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -2403,15 +2403,18 @@
       "id": "BR-222",
       "name": "Kelarai Credenza",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "Solid pine wood",
       "dimensions": "",
       "colour": "Sealer; sliding doors with kelarai motif in wood frame",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/787190099925529",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-222-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-222-a2d31bbe10f67857021d.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "6703f321-b8d3-4c85-bb53-4ee96d06c00d"
     },
     {
       "id": "BR-223",
