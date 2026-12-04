@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T01:21:38.240Z",
+  "exportedAt": "2026-12-04T01:21:52.700Z",
   "count": 221,
   "driveHostedImages": 63,
   "products": [
@@ -3039,7 +3039,8 @@
       "extraImageUrls": [
         "images/products/BR-267-2.jpg",
         "images/products/BR-267-3.jpg"
-      ]
+      ],
+      "notes": ""
     },
     {
       "id": "BR-268",
