@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:57:11.737Z",
+  "exportedAt": "2026-12-04T08:57:33.600Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -2781,15 +2781,20 @@
       "id": "BR-228",
       "name": "Mija Ceramah",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Solid pine wood; wheels",
       "dimensions": "",
       "colour": "Satin clear",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1121120296532506",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-228-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-228-2-c4da0ccc8eb4c2a593f5.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "7d876833-44b2-4289-aa05-fd8db3c35bd2"
     },
     {
       "id": "BR-229",
