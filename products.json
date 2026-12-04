@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:06:51.825Z",
+  "exportedAt": "2026-12-04T07:07:05.198Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -25,7 +25,7 @@
     },
     {
       "id": "BR-090",
-      "name": "Custom Kiosk",
+      "name": "Custom Kiosk with Frame",
       "category": "Kiosks",
       "material": "Solid Plywood + Block Board",
       "dimensions": "4ft W × 2ft D × 85cm H",
