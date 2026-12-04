@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:45:20.024Z",
+  "exportedAt": "2026-12-04T08:45:49.754Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -1498,15 +1498,20 @@
       "id": "BR-147",
       "name": "Sofa Table With Drawers",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-sofa-table-with-drawers.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-147-2-b7b58a45cd0a925bbc36.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "feb75e13-4da4-4419-9913-5cce7fd5d772"
     },
     {
       "id": "BR-148",
