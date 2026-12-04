@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:12:32.474Z",
+  "exportedAt": "2026-12-04T07:12:42.059Z",
   "count": 231,
   "driveHostedImages": 63,
   "products": [
@@ -3624,11 +3624,16 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-286-2340aafd0e1a384feaf3.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "18733264-fcc2-4054-957f-5348b6167d57"
+      "lastGalleryEdit": "18733264-fcc2-4054-957f-5348b6167d57",
+      "extraImageUrls": [
+        "images/products/BR-286-2-0fd8f474f9676b0fbddf.jpg",
+        "images/products/BR-286-3-7a1e1bf5aaf9e7b13b4e.jpg"
+      ],
+      "galleryCleared": false
     }
   ]
 }
