@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:34:39.412Z",
-  "count": 237,
+  "exportedAt": "2026-12-04T08:35:09.218Z",
+  "count": 238,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3764,6 +3764,21 @@
       "lastGalleryEdit": "273a9465-d656-4c18-a19d-4a0193816905",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-293",
+      "name": "Custom Wall Art",
+      "category": "Setup & Decoration",
+      "material": "Foamboard (main logo), Acrylic (secondary wording) with Spray Paint",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "f2ebd22e-b0ad-4a61-b18e-e64cf6f4ccff"
     }
   ]
 }
