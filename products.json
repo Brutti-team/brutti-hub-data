@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:00:40.258Z",
+  "exportedAt": "2026-12-04T07:00:59.745Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -136,16 +136,22 @@
       "id": "BR-098",
       "name": "Eunoia Mini Kiosk",
       "category": "Kiosks",
-      "price": "RM487",
       "material": "",
       "dimensions": "3’ lebar x 1.5’ depth x 75cm height",
       "colour": "White, Black, Beige",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-098.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-098-a1cfa2ee05b61e093e63.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1bqxBlmM8-sOs2ue8bPZTK5KSIzSHsz01"
+      "driveFileId": "1bqxBlmM8-sOs2ue8bPZTK5KSIzSHsz01",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-098-2-8432dd4c974c89afe1ed.jpg",
+        "images/products/BR-098-3-cfabb776642d051e24ad.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "7e6f04b0-ceb1-47d2-b7c9-281bff7cf7ea"
     },
     {
       "id": "BR-099",
