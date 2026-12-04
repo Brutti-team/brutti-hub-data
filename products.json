@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:47:55.773Z",
-  "count": 241,
+  "exportedAt": "2026-12-04T08:48:41.088Z",
+  "count": 242,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3937,6 +3937,21 @@
         "images/products/BR-296-3-041c7fbdaba83bb215e1.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-297",
+      "name": "Dangsanak Table",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "460ee45c-3c91-43de-b399-9d296dbf9e99"
     }
   ]
 }
