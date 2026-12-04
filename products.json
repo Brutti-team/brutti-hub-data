@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:07:05.198Z",
-  "count": 226,
+  "exportedAt": "2026-12-04T07:08:56.321Z",
+  "count": 227,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3536,6 +3536,21 @@
       "lastGalleryEdit": "e521d467-2908-4cab-b9c9-f2074e316349",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-282",
+      "name": "Custom Kiosk with Drawer",
+      "category": "Kiosks",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "b16cebb5-f80a-4941-9047-c41af74b9eba"
     }
   ]
 }
