@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:00:09.963Z",
+  "exportedAt": "2026-12-04T07:00:40.258Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1768,15 +1768,21 @@
       "id": "BR-170",
       "name": "Dumowongi Kiosk With Wavy Roof",
       "category": "Kiosks",
-      "price": "RM720",
       "material": "Solid Plywood with Block Board with  Green Brutti Finishing",
       "dimensions": "3ft W x 1.5ft D x 2.5ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-170-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-170-96aebe525db54a4ce62d.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-170-2-fbc7e40bdd5199bb5f14.jpg",
+        "images/products/BR-170-3-0b55150cdc9b4a27c583.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "b8677568-09a0-4469-9f51-60a31ad53861"
     },
     {
       "id": "BR-171",
