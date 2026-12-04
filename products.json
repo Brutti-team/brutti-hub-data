@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:51:04.320Z",
+  "exportedAt": "2026-12-04T08:52:18.134Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -2405,9 +2405,8 @@
     },
     {
       "id": "BR-205",
-      "name": "Rabas Bedside Table",
+      "name": "Rabas",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "Height made to request",
       "colour": "2 colours: putih / hitam",
@@ -2415,7 +2414,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/115601903647524",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-205-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "notes": ""
     },
     {
       "id": "BR-206",
