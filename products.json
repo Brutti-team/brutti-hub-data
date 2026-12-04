@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:43:37.806Z",
+  "exportedAt": "2026-12-04T08:44:27.357Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -495,16 +495,23 @@
       "id": "BR-027",
       "name": "Tinomod Purpose Kitchen Island",
       "category": "Tables & Kitchen Counters",
-      "price": "RM1,407",
       "material": "Solid Upcycled Pine Wood, Plywood & Solid Pine Wood Frame with Wheels",
       "dimensions": "5 ft W × 2.5 ft D × 75 cm H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-027.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1GBhKacSeI6utlhmthOjXFzTk2I8Y6NTM"
+      "driveFileId": "1GBhKacSeI6utlhmthOjXFzTk2I8Y6NTM",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-027-2-b3f5fd89266923909e8d.jpg",
+        "images/products/BR-027-3-82a0dfbad0bbf98d7111.jpg",
+        "images/products/BR-027-4-1be278cad693d4b5e7db.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a5e27cf2-33c1-439d-bdac-9b62f76e319c"
     },
     {
       "id": "BR-030",
