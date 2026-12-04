@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T09:00:01.567Z",
+  "exportedAt": "2026-12-04T09:00:06.136Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -4069,11 +4069,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-299-a17966ef73d17ad8b3ef.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "b58c6ae7-4bfb-4627-82a4-c27b526293dc"
+      "lastGalleryEdit": "b58c6ae7-4bfb-4627-82a4-c27b526293dc",
+      "extraImageUrls": [],
+      "galleryCleared": false
     }
   ]
 }
