@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:01:41.726Z",
+  "exportedAt": "2026-12-04T07:01:52.106Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -106,16 +106,19 @@
       "id": "BR-095",
       "name": "Kiosk Aura Inessa",
       "category": "Kiosks",
-      "price": "",
       "material": "Wooden",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Instagram post",
-      "imageUrl": "images/products/BR-095.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-095-7b78456dc44d69176bbf.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1ZRVuzrWGzJK1rzAt2AcmfUcF7BOX-H2o"
+      "driveFileId": "1ZRVuzrWGzJK1rzAt2AcmfUcF7BOX-H2o",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "53f01928-9d51-4457-be95-c60b84dcf2e5"
     },
     {
       "id": "BR-097",
