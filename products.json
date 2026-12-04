@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:43:29.001Z",
+  "exportedAt": "2026-12-04T06:44:48.018Z",
   "count": 225,
   "driveHostedImages": 63,
   "products": [
@@ -1945,15 +1945,18 @@
       "id": "BR-184",
       "name": "Premium Chess Set",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1676084961036034",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-184-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-184-37834514cde95b1be17f.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "89155da0-67b9-442e-b0a2-f8eb14af44f4"
     },
     {
       "id": "BR-185",
