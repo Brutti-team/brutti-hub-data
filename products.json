@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T06:46:16.979Z",
-  "count": 225,
+  "exportedAt": "2026-12-04T06:46:56.132Z",
+  "count": 226,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3420,6 +3420,21 @@
       "photoConfirmed": false,
       "notes": "",
       "hidden": true
+    },
+    {
+      "id": "BR-281",
+      "name": "Wooden Partition",
+      "category": "Setup & Decoration",
+      "material": "Solid Seraya Wood with Satin Clear Finishing",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "e521d467-2908-4cab-b9c9-f2074e316349"
     }
   ]
 }
