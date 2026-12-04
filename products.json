@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:47:00.399Z",
+  "exportedAt": "2026-12-04T06:47:19.592Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -322,16 +322,19 @@
       "id": "BR-114",
       "name": "Waterfall Display Table",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "Besi",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-114.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-114-6c53f536a95d8a001d81.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1_uEWjcFL2374Opkg0gNOTfa6D8eXSXoG"
+      "driveFileId": "1_uEWjcFL2374Opkg0gNOTfa6D8eXSXoG",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c01d7947-eee1-4d2a-9356-95ecad0fbaec"
     },
     {
       "id": "BR-006",
