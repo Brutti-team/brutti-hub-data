@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:39:59.629Z",
-  "count": 234,
+  "exportedAt": "2026-12-04T07:40:02.501Z",
+  "count": 235,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3692,6 +3692,21 @@
       "lastGalleryEdit": "9d2b8da0-1baf-45be-912f-8c82017134d6",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-290",
+      "name": "Ping Pong Table",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "eced4f4e-5330-466c-a842-93ba4c656af7"
     }
   ]
 }
