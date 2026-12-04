@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:14:56.354Z",
+  "exportedAt": "2026-12-04T04:15:31.600Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -1487,15 +1487,20 @@
       "id": "BR-158",
       "name": "Meter Box Cover",
       "category": "Built in Cabinet",
-      "price": "RM 327",
-      "material": "",
+      "material": "Mata Punai & Pinewood with Satin",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-meter-box-cover.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-158-2-1d1cf42897d9bfcb2d9b.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a37c093b-8781-49ee-8634-0bdd6c5cde0e"
     },
     {
       "id": "BR-159",
