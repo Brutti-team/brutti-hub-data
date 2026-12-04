@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:47:19.592Z",
+  "exportedAt": "2026-12-04T06:53:24.683Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -774,16 +774,22 @@
       "id": "BR-075",
       "name": "Wooden Crate",
       "category": "Displays & Mementos",
-      "price": "RM177",
-      "material": "Solid Pine Wood",
-      "dimensions": "2 ft H × 2 ft W",
+      "material": "",
+      "dimensions": "",
       "colour": "Walnut",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-075.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-075-405ec2bcb91caac90388.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1-wPqjSqEAhLg2i2WA3Wqm13C6O2ZWJL2"
+      "driveFileId": "1-wPqjSqEAhLg2i2WA3Wqm13C6O2ZWJL2",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-075-2-0d64cef566d7237b712b.jpg",
+        "images/products/BR-075-3-76381ce9050c7175a9ac.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "099c810b-172c-4ff2-812a-9bd1d27805f8"
     },
     {
       "id": "BR-076",
