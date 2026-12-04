@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:53:33.417Z",
+  "exportedAt": "2026-12-04T08:53:54.567Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -1791,15 +1791,21 @@
       "id": "BR-165",
       "name": "Piulungan Coffee Table",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-165-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-165-2-abef6fc3e10df14bf654.jpg",
+        "images/products/BR-165-3-107197ba0a2b6db0f535.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a0807bf8-0b12-467d-82dd-0aef8a028b2d"
     },
     {
       "id": "BR-166",
