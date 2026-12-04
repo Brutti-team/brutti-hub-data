@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:58:03.713Z",
+  "exportedAt": "2026-12-04T08:58:30.101Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -795,15 +795,23 @@
       "id": "BR-064",
       "name": "Folding Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM537",
       "material": "Solid Pine Wood with Sealer & Satin Coating",
       "dimensions": "1 ft 11 in W × 2 ft 11 in D × 1 ft H",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "/brutti-ai-marketing-hub/product-photos/BR-064-photo.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-064-2-84add172cd406c714ed9.jpg",
+        "images/products/BR-064-3-9d953c2850fb0bae6bdd.jpg",
+        "images/products/BR-064-4-8adefb848f6fbc9cb833.jpg",
+        "images/products/BR-064-5-ec9df5bf0dbcd16e704b.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "5ce6400f-78ff-41d0-a8f7-f4ec30607d23"
     },
     {
       "id": "BR-065",
