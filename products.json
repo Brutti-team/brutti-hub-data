@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T01:21:52.700Z",
+  "exportedAt": "2026-12-04T01:22:25.638Z",
   "count": 221,
   "driveHostedImages": 63,
   "products": [
@@ -3142,7 +3142,8 @@
       "photoConfirmed": true,
       "extraImageUrls": [
         "images/products/BR-273-2.jpg"
-      ]
+      ],
+      "notes": ""
     },
     {
       "id": "BR-274",
