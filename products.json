@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:57:33.136Z",
+  "exportedAt": "2026-12-04T06:57:46.751Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1085,15 +1085,20 @@
       "id": "BR-126",
       "name": "Counter Kiosk",
       "category": "Kiosks",
-      "price": "RM740",
       "material": "Solid Plywood and Block Board with  Varnish Finishing",
       "dimensions": "120cm W x 60cm D x 120cm H",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-counter-kiosk.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-126-2-dad3156167acd3a54d94.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "b3082f28-7a96-4fd4-8bdf-e6f04e0671fd"
     },
     {
       "id": "BR-127",
