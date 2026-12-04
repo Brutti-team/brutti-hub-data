@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:47:48.196Z",
+  "exportedAt": "2026-12-04T08:47:55.773Z",
   "count": 241,
   "driveHostedImages": 63,
   "products": [
@@ -3245,9 +3245,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Hub edit",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "images/products/BR-258-77f64fbeb23fda347c3a.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "fd336a42-f0ad-4a9a-8670-4615093afefe"
     },
     {
       "id": "BR-259",
