@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:55:51.454Z",
-  "count": 242,
+  "exportedAt": "2026-12-04T08:56:27.832Z",
+  "count": 243,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4010,6 +4010,21 @@
         "images/products/BR-297-3-54fc82a1ebef6ef918a6.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-298",
+      "name": "Mogidadamot 3.0",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "22e2c618-5243-4995-96f0-cda67db03ea9"
     }
   ]
 }
