@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:29:48.652Z",
+  "exportedAt": "2026-12-04T06:30:16.171Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -2356,15 +2356,21 @@
       "id": "BR-215",
       "name": "Gondola Display",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/760894832555056",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-215-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-215-401d0766f192765539b2.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-215-2-32af3036b48acf6526d8.jpg",
+        "images/products/BR-215-3-7bdc33efc85a3fc9a932.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "cbc7abc5-0054-4db5-a451-e9ad4c2707b5"
     },
     {
       "id": "BR-216",
