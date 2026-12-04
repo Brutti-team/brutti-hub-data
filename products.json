@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:39:49.356Z",
+  "exportedAt": "2026-12-04T08:39:55.511Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -749,16 +749,16 @@
       "id": "BR-065",
       "name": "Signage",
       "category": "Setup & Decoration",
-      "price": "Starts from RM240",
       "material": "Solid Upcycled Pine Wood",
       "dimensions": "Custom Size",
       "colour": "Natural Wood",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-065.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "14T25AZjLsrumSPzaySAVXMUoVrJ5wO5f"
+      "driveFileId": "14T25AZjLsrumSPzaySAVXMUoVrJ5wO5f",
+      "hidden": true
     },
     {
       "id": "BR-067",
