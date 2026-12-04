@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:37:48.017Z",
+  "exportedAt": "2026-12-04T08:38:34.391Z",
   "count": 239,
   "driveHostedImages": 63,
   "products": [
@@ -2984,13 +2984,20 @@
       "name": "Mata Punai Signage",
       "category": "Setup & Decoration",
       "material": "Solid Plywood with Clear Finishing",
-      "dimensions": "12 Inci",
+      "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Hub edit",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "images/products/BR-245-f2dbfa2e1d5cde5b6ddc.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-245-2-609b9a39954ea485c1cf.jpg",
+        "images/products/BR-245-3-913103eb783c465630c7.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "96136197-e8a3-461e-a66b-f66ce97160c5"
     },
     {
       "id": "BR-246",
