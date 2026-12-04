@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:41:03.255Z",
+  "exportedAt": "2026-12-04T08:42:09.489Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -1073,16 +1073,21 @@
       "id": "BR-123",
       "name": "Mija Nantuapan Coffee Table",
       "category": "Tables & Kitchen Counters",
-      "price": "RM327",
       "material": "Plywood with Clear Varnish and Walnut",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-123.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1lYz2Lt2uA8LnQc5xHo6mSVn9sgQyh-gD"
+      "driveFileId": "1lYz2Lt2uA8LnQc5xHo6mSVn9sgQyh-gD",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-123-2-d316067aa8ec68e97049.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "463d1511-ba93-42da-998b-b64e9e0d8a54"
     },
     {
       "id": "BR-124",
