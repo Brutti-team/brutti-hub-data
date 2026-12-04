@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:30:53.058Z",
+  "exportedAt": "2026-12-04T06:31:12.176Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1890,15 +1890,20 @@
       "id": "BR-182",
       "name": "Kaanangan",
       "category": "Displays & Mementos",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1695928869051643",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-182-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-182-2-180cf026c551aba932de.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "4d0ff042-b219-494c-80e2-90d2d584d03d"
     },
     {
       "id": "BR-183",
