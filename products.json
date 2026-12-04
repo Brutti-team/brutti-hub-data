@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:53:24.683Z",
+  "exportedAt": "2026-12-04T06:54:26.485Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -2567,16 +2567,21 @@
     {
       "id": "BR-226",
       "name": "Bespoke Display Cabinet",
-      "category": "Displays & Mementos",
-      "price": "",
+      "category": "Built in Cabinet",
       "material": "",
       "dimensions": "",
       "colour": "Walnut; soft-closing door; hidden legs (floating effect)",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1028113075833229",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-226-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-226-2-5cbc7104fbafbb60549e.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "1ae53a76-0628-4f07-9259-fb4795bde86d"
     },
     {
       "id": "BR-227",
