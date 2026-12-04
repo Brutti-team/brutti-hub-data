@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:39:38.169Z",
-  "count": 232,
+  "exportedAt": "2026-12-04T07:39:41.222Z",
+  "count": 233,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3654,6 +3654,21 @@
         "images/products/BR-287-3-a03536d1f5abf81be444.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-288",
+      "name": "Premium Kiosk with Extendable Wings",
+      "category": "Kiosks",
+      "material": "",
+      "dimensions": "3.4ft W x 2.5ft D x 2.5ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "79bb6c93-43a1-4a1c-a42e-c61898d3b296"
     }
   ]
 }
