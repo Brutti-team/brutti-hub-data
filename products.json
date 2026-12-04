@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:00:59.745Z",
+  "exportedAt": "2026-12-04T07:01:41.726Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1116,14 +1116,21 @@
       "id": "BR-127",
       "name": "Ice Cream Kiosk",
       "category": "Kiosks",
-      "material": "",
+      "material": "Solid Pine Wood with Block Board & Plywood",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-frame-ice-cream-kiosk-poinka-popsicles.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-127-a0e81da60872337fb0db.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-127-2-2e3813f61ab1dd99804b.jpg",
+        "images/products/BR-127-3-84435e29056c2b7fa8d8.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "d48fd298-6328-4dbc-a013-9c7ab1f0e632"
     },
     {
       "id": "BR-128",
