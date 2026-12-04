@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:15:31.600Z",
+  "exportedAt": "2026-12-04T04:15:57.775Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -2127,15 +2127,20 @@
       "id": "BR-202",
       "name": "Pantry Hidden Storage",
       "category": "Built in Cabinet",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1701902635120933",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-202-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-202-6c96bc0324e7ac6ea909.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-202-2-5910a72d709b91ff1ee1.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "6d009c20-102b-4ba3-9a43-28ee6d438a5d"
     },
     {
       "id": "BR-203",
