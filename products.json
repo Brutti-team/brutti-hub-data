@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T07:03:13.235Z",
+  "exportedAt": "2026-12-04T07:05:43.610Z",
   "count": 226,
   "driveHostedImages": 63,
   "products": [
@@ -1092,17 +1092,26 @@
     },
     {
       "id": "BR-125",
-      "name": "Pinky Premium Kiosk",
+      "name": "Premium Kiosk",
       "category": "Kiosks",
-      "price": "RM777",
       "material": "Blockboard & Pinewood with Pink & Beige",
-      "dimensions": "",
+      "dimensions": "3.4ft W x 2.5ft D x 2.5ft H",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-pinky-kiosk.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-125-2-625932ab94e7e9acfe55.jpg",
+        "images/products/BR-125-3-4afaef9361ed80fffd5b.jpg",
+        "images/products/BR-125-4-8c8b73b99b89aa723e81.jpg",
+        "images/products/BR-125-5-fbb75893dcd689d302b4.jpg",
+        "images/products/BR-125-6-bfae71bd79ffd11b022f.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "33e299be-9e38-42a4-8e18-d86d70810572"
     },
     {
       "id": "BR-126",
