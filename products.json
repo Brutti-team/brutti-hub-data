@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T06:28:18.109Z",
+  "exportedAt": "2026-12-04T06:28:49.174Z",
   "count": 223,
   "driveHostedImages": 63,
   "products": [
@@ -1464,15 +1464,22 @@
       "id": "BR-155",
       "name": "Corporate Desk Calendar",
       "category": "Displays & Mementos",
-      "price": "RM257",
       "material": "Plywood with Laminated & Clear finishing",
       "dimensions": "24cm (W) × 15cm (H)",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-corporate-desk-calendar-sabah-energy-corporation.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-155-2a7dc1b928f6081a1ba4.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-155-2-57239447027e2c4b55b9.jpg",
+        "images/products/BR-155-3-f6afe94be84e6772edad.jpg",
+        "images/products/BR-155-4-dfe2150a3192bf0881e6.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "c3c47740-beac-4456-9659-f317948cf07f"
     },
     {
       "id": "BR-156",
