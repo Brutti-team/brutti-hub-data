@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:44:36.992Z",
+  "exportedAt": "2026-12-04T08:45:16.745Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -1467,15 +1467,18 @@
       "id": "BR-145",
       "name": "Study Table With Compartment",
       "category": "Tables & Kitchen Counters",
-      "price": "RM 1,367.00",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-study-table-with-compartment.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-145-2c25b8b1ae837fd5df71.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "f74570be-20f2-459f-8840-22c4078a1691"
     },
     {
       "id": "BR-146",
