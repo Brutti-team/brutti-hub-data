@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T04:16:02.806Z",
+  "exportedAt": "2026-12-04T04:16:25.757Z",
   "count": 222,
   "driveHostedImages": 63,
   "products": [
@@ -990,16 +990,21 @@
       "id": "BR-122",
       "name": "Rinondomon",
       "category": "Built in Cabinet",
-      "price": "Starts from RM2,500",
       "material": "Block Board, Solid Pinewood & Bendable Plywood with Robust Vine Finishing",
       "dimensions": "30 inch W × 22 inch D × 6ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-122.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-122-0de8341db36fa9622c90.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1Uj8PjBHlCTGDlHhHYr6WRWAuxtFg_GvN"
+      "driveFileId": "1Uj8PjBHlCTGDlHhHYr6WRWAuxtFg_GvN",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-122-2-4545c3242d0c546a2bbe.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "3a9057f7-6b52-46ad-8085-07a2e4e83fa7"
     },
     {
       "id": "BR-123",
