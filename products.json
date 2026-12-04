@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:45:49.754Z",
+  "exportedAt": "2026-12-04T08:46:15.869Z",
   "count": 240,
   "driveHostedImages": 63,
   "products": [
@@ -695,16 +695,22 @@
       "id": "BR-052",
       "name": "Siring",
       "category": "Tables & Kitchen Counters",
-      "price": "RM237",
       "material": "Top: Upcycled Pallet Wood; Legs: Steel Hollow",
       "dimensions": "2 ft W × 1 ft 4 in D × 75 cm H",
       "colour": "Natural Wood + Black Steel",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-052.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "17WAW6vWoaj2b1ykAv-Mq3vi7JrkRGncL"
+      "driveFileId": "17WAW6vWoaj2b1ykAv-Mq3vi7JrkRGncL",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-052-2-b8ed0961a40cde251566.jpg",
+        "images/products/BR-052-3-5d53fd1e7686c488c256.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "bfa47027-6bc1-4618-ab2c-09139c0fe5cb"
     },
     {
       "id": "BR-057",
