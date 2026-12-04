@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:54:17.673Z",
+  "exportedAt": "2026-12-04T08:54:39.874Z",
   "count": 242,
   "driveHostedImages": 63,
   "products": [
@@ -2778,15 +2778,23 @@
       "id": "BR-229",
       "name": "Nook Cafe Table",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Upcycled pallet wood; steel hollow",
       "dimensions": "3 seater",
       "colour": "Sealer + satin; steel anti-rust + black solvent",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/544544310753279",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-229-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-229-2-5157159d61d9f53019a7.jpg",
+        "images/products/BR-229-3-fcf2806c3cfe6bb882e3.jpg",
+        "images/products/BR-229-4-30a5e0f029bb461e8042.jpg",
+        "images/products/BR-229-5-ba62bd1bcfccb13957d2.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "a49c2109-fb46-4dda-9e77-d7b72fc9bd0d"
     },
     {
       "id": "BR-230",
