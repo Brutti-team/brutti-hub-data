@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:58:36.421Z",
+  "exportedAt": "2026-12-04T08:58:41.311Z",
   "count": 243,
   "driveHostedImages": 63,
   "products": [
@@ -3306,11 +3306,12 @@
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Hub edit",
       "imageUrl": "",
       "imageSource": "",
-      "photoConfirmed": false
+      "photoConfirmed": false,
+      "hidden": true
     },
     {
       "id": "BR-258",
