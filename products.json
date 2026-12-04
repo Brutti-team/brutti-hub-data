@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:09:04.423Z",
-  "count": 227,
+  "exportedAt": "2026-12-04T07:10:04.718Z",
+  "count": 228,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3556,6 +3556,21 @@
         "images/products/BR-282-3-0b4b794b74f4ccfc0a54.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-283",
+      "name": "Custom Kiosk with Extendable Wings",
+      "category": "Kiosks",
+      "material": "Solid Plywood and Block Board with   Robust Vine",
+      "dimensions": "4ft W x 2ft D x 85cm H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "9ab33a48-b1d7-4ec1-b21f-7e1a3312f2cf"
     }
   ]
 }
