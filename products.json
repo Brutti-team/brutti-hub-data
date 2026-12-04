@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T08:30:52.816Z",
+  "exportedAt": "2026-12-04T08:31:18.495Z",
   "count": 235,
   "driveHostedImages": 63,
   "products": [
@@ -2924,9 +2924,15 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Hub edit",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "images/products/BR-242-413a6ec7e3cf0de9273b.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-242-2-f08650523eef98bfc8d4.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "2ee6ec77-e3b1-4ecf-8905-87c38711dadc"
     },
     {
       "id": "BR-243",
