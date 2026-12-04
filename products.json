@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T08:31:26.433Z",
-  "count": 235,
+  "exportedAt": "2026-12-04T08:32:10.832Z",
+  "count": 236,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3718,6 +3718,21 @@
       "lastGalleryEdit": "eced4f4e-5330-466c-a842-93ba4c656af7",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-291",
+      "name": "Rainbow Wall Panel",
+      "category": "Panels",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "ab1663f6-45ac-4786-8101-a2a175dcc51e"
     }
   ]
 }
