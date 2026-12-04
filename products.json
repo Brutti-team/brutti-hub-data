@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T07:12:42.059Z",
-  "count": 231,
+  "exportedAt": "2026-12-04T07:39:29.048Z",
+  "count": 232,
   "driveHostedImages": 63,
   "products": [
     {
@@ -3634,6 +3634,21 @@
         "images/products/BR-286-3-7a1e1bf5aaf9e7b13b4e.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-287",
+      "name": "Pinky Premium Kiosk",
+      "category": "Beds & Bunkbeds",
+      "material": "Blockboard & Pinewood with  Pink & Beige finishing",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "cfd75148-2f32-41e9-b92d-6dd953756f30"
     }
   ]
 }
