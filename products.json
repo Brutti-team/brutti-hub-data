@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T07:30:31.512Z",
+  "exportedAt": "2026-12-07T07:31:11.097Z",
   "count": 250,
   "driveHostedImages": 63,
   "products": [
@@ -4314,10 +4314,16 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
-      "notes": "more classic look while using Kelarai, a traditional Sabah motive as Sabahan elements for the rack"
+      "imageUrl": "images/products/BR-304-9f65fcbb4dfcb850763f.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "more classic look while using Kelarai, a traditional Sabah motive as Sabahan elements for the rack",
+      "extraImageUrls": [
+        "images/products/BR-304-2-9ef22b5c38c4d815ef1f.jpg",
+        "images/products/BR-304-3-2751a8f93ce49eeeb469.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "ad02a7e4-6796-4651-8259-5d7c9f1837c6"
     }
   ]
 }
