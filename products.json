@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T07:50:05.823Z",
-  "count": 252,
+  "exportedAt": "2026-12-07T07:50:25.164Z",
+  "count": 253,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4366,6 +4366,21 @@
         "images/products/BR-306-2-481eef30fb73408d4c5b.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-307",
+      "name": "Kelarai Kabinet",
+      "category": "Racks & Shelves",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "a2cf8116-d721-437d-b804-72f8eda250df"
     }
   ]
 }
