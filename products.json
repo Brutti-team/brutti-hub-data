@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:16:38.825Z",
+  "exportedAt": "2026-12-07T01:17:07.270Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -2336,15 +2336,18 @@
       "id": "BR-194",
       "name": "Rak Island",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "Iron Frame + Blockboard",
       "dimensions": "7ft H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/photo/?fbid=1711286117515918",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-194-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-194-b3237ad92a97e3c9661c.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "8849880f-59ad-4cb5-b2f5-0c1fc22f984e"
     },
     {
       "id": "BR-195",
