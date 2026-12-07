@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T04:13:35.437Z",
-  "count": 249,
+  "exportedAt": "2026-12-07T07:30:31.512Z",
+  "count": 250,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4304,6 +4304,20 @@
         "images/products/BR-303-2-cd44089108e9cee4b985.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-304",
+      "name": "Rinondomon 2.0",
+      "category": "Racks & Shelves",
+      "material": "Solid Plywood, Bendable Plywood, Blockboard and Kelarai Motives with Black Matte finishing",
+      "dimensions": "30 inch W x 22 inch D x 6ft H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "more classic look while using Kelarai, a traditional Sabah motive as Sabahan elements for the rack"
     }
   ]
 }
