@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T04:12:23.252Z",
+  "exportedAt": "2026-12-07T04:13:35.437Z",
   "count": 249,
   "driveHostedImages": 63,
   "products": [
@@ -1535,9 +1535,14 @@
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-lexi-mini-kitchen-island.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "notes": ""
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-142-2-7e4b26aa881705353eeb.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "82943602-c60a-4329-814f-440808a2b855"
     },
     {
       "id": "BR-143",
