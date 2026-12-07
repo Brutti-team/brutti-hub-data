@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:56:29.705Z",
+  "exportedAt": "2026-12-07T02:07:31.557Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -3280,16 +3280,20 @@
     },
     {
       "id": "BR-251",
-      "name": "Chunk & Dunk Tumbler Redemption Counter",
+      "name": "Redemption Counter",
       "category": "Reception Counters",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Hub edit",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false
+      "imageUrl": "images/products/BR-251-77871e1ecafd0b4881bd.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "53f9efec-5627-4ca0-be20-3d8f163c0c79"
     },
     {
       "id": "BR-252",
