@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T02:07:31.557Z",
+  "exportedAt": "2026-12-07T02:08:15.825Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -966,10 +966,14 @@
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-086.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-086-1e4e20ea57e2995c56df.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1lM5oRhJ-lzGSPxoFyOukxfCPPVZ1NTY7"
+      "driveFileId": "1lM5oRhJ-lzGSPxoFyOukxfCPPVZ1NTY7",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "2e4d6db1-7fe2-4ab3-8470-7e2fc245b10b"
     },
     {
       "id": "BR-022",
