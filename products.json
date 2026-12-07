@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T07:50:32.097Z",
-  "count": 253,
+  "exportedAt": "2026-12-07T07:52:43.655Z",
+  "count": 254,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4385,6 +4385,21 @@
         "images/products/BR-307-2-bd6c539b47fd4114fcf0.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-308",
+      "name": "Pantry",
+      "category": "Built in Cabinet",
+      "material": "Laminated blockboard with pinewood",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "a045f876-8665-45d5-879a-335d91cfa380"
     }
   ]
 }
