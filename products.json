@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T03:18:49.250Z",
+  "exportedAt": "2026-12-07T03:21:37.579Z",
   "count": 247,
   "driveHostedImages": 63,
   "products": [
@@ -4072,7 +4072,7 @@
     },
     {
       "id": "BR-293",
-      "name": "Custom Wall Art",
+      "name": "Custom Wording",
       "category": "Setup & Decoration",
       "material": "Foamboard (main logo), Acrylic (secondary wording) with Spray Paint",
       "dimensions": "",
@@ -4083,8 +4083,10 @@
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "f2ebd22e-b0ad-4a61-b18e-e64cf6f4ccff",
-      "extraImageUrls": [],
+      "lastGalleryEdit": "c42877fc-68b7-4120-af85-54c6a5f0e5e7",
+      "extraImageUrls": [
+        "images/products/BR-293-2-5d5d09ec3d2ed755a863.jpg"
+      ],
       "galleryCleared": false
     },
     {
