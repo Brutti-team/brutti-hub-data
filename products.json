@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T07:45:59.962Z",
+  "exportedAt": "2026-12-07T07:46:07.954Z",
   "count": 251,
   "driveHostedImages": 63,
   "products": [
@@ -1026,16 +1026,19 @@
       "id": "BR-044",
       "name": "Tanakvagu",
       "category": "Beds & Bunkbeds",
-      "price": "RM717",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Coating",
       "dimensions": "Standard Single (6'3\" W × 3' D)",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-044.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-044-05ad78aa62711a8f3b74.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1bPHfZeOhz3MmztHmSemnurSbVJeh3itz"
+      "driveFileId": "1bPHfZeOhz3MmztHmSemnurSbVJeh3itz",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "3d4b30f1-d322-4ec4-acc1-32143eb27bfc"
     },
     {
       "id": "BR-061",
