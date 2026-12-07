@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:10:00.559Z",
+  "exportedAt": "2026-12-07T01:11:13.884Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -2164,15 +2164,22 @@
       "id": "BR-185",
       "name": "Sulob Shoe Rack",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "",
       "dimensions": "7ft H × 4ft W",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/937805244864013",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-185-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-185-2-e18c1650029f849d5bee.jpg",
+        "images/products/BR-185-3-6bfbdc8830dfb2c41d45.jpg",
+        "images/products/BR-185-4-7b0f0239cee28be2d019.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "4027d3af-01cf-4473-b7a8-bf118c4f902e"
     },
     {
       "id": "BR-186",
