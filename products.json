@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T07:35:53.049Z",
-  "count": 250,
+  "exportedAt": "2026-12-07T07:45:53.015Z",
+  "count": 251,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4325,6 +4325,21 @@
       ],
       "galleryCleared": false,
       "lastGalleryEdit": "ad02a7e4-6796-4651-8259-5d7c9f1837c6"
+    },
+    {
+      "id": "BR-305",
+      "name": "Sofa Bed",
+      "category": "Beds & Bunkbeds",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "1b5c6933-ceef-4915-bab6-07bb7c18796b"
     }
   ]
 }
