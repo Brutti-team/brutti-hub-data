@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T04:10:04.409Z",
+  "exportedAt": "2026-12-07T04:12:23.252Z",
   "count": 249,
   "driveHostedImages": 63,
   "products": [
@@ -334,16 +334,21 @@
       "id": "BR-112",
       "name": "Potimpakon Black Edition",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Solid Upcycled Wood, Solid Pine Wood & Finger Joint",
       "dimensions": "2.8ft W x 2ft D x 2.8ft H",
       "colour": "Black",
       "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "images/products/BR-112.jpg",
-      "imageSource": "Google Drive",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1jLzF6iivQ8kCFFXGyQ16Jix8HJH8YT8G"
+      "driveFileId": "1jLzF6iivQ8kCFFXGyQ16Jix8HJH8YT8G",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-112-2-3612c71c479dccc32ab1.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "27126b67-2575-4f09-a6db-bd319267fd43"
     },
     {
       "id": "BR-113",
