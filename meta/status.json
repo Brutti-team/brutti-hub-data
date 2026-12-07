@@ -1,14 +1,14 @@
 {
-  "exportedAt": "2026-12-03T07:51:02.330Z",
-  "sourceUpdatedAt": "2026-12-03T07:51:02.330Z",
-  "syncedPostCount": 7347,
-  "recentPostCount": 1752,
+  "exportedAt": "2026-12-07T02:18:16.207Z",
+  "sourceUpdatedAt": "2026-12-07T02:18:16.207Z",
+  "syncedPostCount": 7365,
+  "recentPostCount": 1742,
   "recentOverflowArchived": 0,
   "facebook": {
-    "count": 3611
+    "count": 3620
   },
   "instagram": {
-    "count": 3736
+    "count": 3745
   },
   "archiveCounts": {
     "2020": 199,
@@ -16,13 +16,13 @@
     "2022": 925,
     "2023": 701,
     "2024": 1389,
-    "2025": 1641
+    "2025": 1669
   },
   "tokenStatus": "valid",
-  "tokenCheckedAt": "2026-12-03T07:51:02.330Z",
+  "tokenCheckedAt": "2026-12-07T02:18:16.207Z",
   "pageName": "Brutti",
   "unavailableMetrics": [],
-  "newPostsThisRun": 80,
-  "thumbnailsThisRun": 209,
+  "newPostsThisRun": 18,
+  "thumbnailsThisRun": 18,
   "note": "Read-only sync from the Meta Graph API. Token details are never stored."
 }
