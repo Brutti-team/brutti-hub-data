@@ -19,6 +19,6 @@ Public data for the [Brutti AI Marketing Hub](https://brutti-team.github.io/brut
 | `images/assets/` | Confirmed product photos from the Drive asset folder. |
 | `images/marketing/` | Campaign images. |
 
-Meta post data is updated from Facebook and Instagram. A scheduled GitHub Action will be added later; it is not in this repository yet.
+Meta post data is updated from Facebook and Instagram by a scheduled GitHub Action every 6 hours (read-only Graph API GET requests only; nothing is published). See `.github/workflows/sync-meta-insights.yml`.
 
 Do not commit secrets, access tokens, or the `_raw/` export folder.
