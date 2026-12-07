@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T03:18:03.152Z",
+  "exportedAt": "2026-12-07T03:18:49.250Z",
   "count": 247,
   "driveHostedImages": 63,
   "products": [
@@ -269,18 +269,21 @@
     },
     {
       "id": "BR-106",
-      "name": "Barbie Box",
+      "name": "Pinky Box",
       "category": "Setup & Decoration",
-      "price": "",
-      "material": "Plywood 9mm",
+      "material": "Plywood 9mm with Pink finishing",
       "dimensions": "W 3.5 ft × D 2 ft × H 6.5 ft",
       "colour": "Pink",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-106.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-106-000e69d395bbbfad7986.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1j5FCBgqz22uzc6NDHdDzKxLKuaHGaSfS"
+      "driveFileId": "1j5FCBgqz22uzc6NDHdDzKxLKuaHGaSfS",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "cbf01adf-72f9-4c0e-a192-d503c2a84c2e"
     },
     {
       "id": "BR-107",
