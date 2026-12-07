@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T08:08:13.804Z",
+  "exportedAt": "2026-12-07T08:10:03.566Z",
   "count": 256,
   "driveHostedImages": 63,
   "products": [
@@ -4425,7 +4425,7 @@
     },
     {
       "id": "BR-310",
-      "name": "Custom Plague",
+      "name": "Custom Plaque",
       "category": "Displays & Mementos",
       "material": "",
       "dimensions": "",
@@ -4436,9 +4436,10 @@
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "9c8c1671-e420-407a-b442-52daafde9508",
+      "lastGalleryEdit": "48f0873e-538e-466b-8440-1195a21d3407",
       "extraImageUrls": [
-        "images/products/BR-310-2-ace8d605fa1a4109116a.jpg"
+        "images/products/BR-310-2-fc71d4f12b4447f43093.jpg",
+        "images/products/BR-310-3-0f9f81dac8ea9e5f2f7e.jpg"
       ],
       "galleryCleared": false
     }
