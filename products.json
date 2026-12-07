@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T03:24:07.162Z",
+  "exportedAt": "2026-12-07T03:24:12.180Z",
   "count": 248,
   "driveHostedImages": 63,
   "products": [
@@ -4262,11 +4262,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-302-ae638e7a12190130e24b.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "8fd777a2-888e-45c3-814a-24e257830171"
+      "lastGalleryEdit": "8fd777a2-888e-45c3-814a-24e257830171",
+      "extraImageUrls": [],
+      "galleryCleared": false
     }
   ]
 }
