@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:24:20.143Z",
+  "exportedAt": "2026-12-07T01:25:38.239Z",
   "count": 245,
   "driveHostedImages": 63,
   "products": [
@@ -1002,10 +1002,11 @@
       "notes": "",
       "extraImageUrls": [
         "images/products/BR-028-2-b74ffb72c0b8040fc228.jpg",
-        "images/products/BR-028-3-086a0053c5407bc6a900.jpg"
+        "images/products/BR-028-3-086a0053c5407bc6a900.jpg",
+        "images/products/BR-028-4-26722b1a1ef8a2e002b7.jpg"
       ],
       "galleryCleared": false,
-      "lastGalleryEdit": "bd16800e-2161-4de4-a0bc-4b76956c9211"
+      "lastGalleryEdit": "51f6d7e1-9abd-4847-8e43-b37871bb1e36"
     },
     {
       "id": "BR-044",
