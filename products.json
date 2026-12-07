@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:17:26.435Z",
+  "exportedAt": "2026-12-07T01:17:57.580Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -2516,7 +2516,6 @@
       "id": "BR-206",
       "name": "Pamanahon Shoe Rack",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "Kayu pine",
       "dimensions": "2, 3 or 4 tier",
       "colour": "Original pine / syelek gelap / cat putih",
@@ -2524,7 +2523,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/115608740313507",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-206-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "notes": ""
     },
     {
       "id": "BR-207",
