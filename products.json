@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T04:01:45.236Z",
+  "exportedAt": "2026-12-07T04:02:07.928Z",
   "count": 248,
   "driveHostedImages": 63,
   "products": [
@@ -2305,15 +2305,15 @@
       "id": "BR-190",
       "name": "Custom Extendable Mija Cigu",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Solid Pine Wood with Smooth Sealer",
       "dimensions": "4ft (L) × 30cm (W) × 2ft (D) × 2.5ft (H)",
       "colour": "",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1693796995931497",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-190-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "hidden": true
     },
     {
       "id": "BR-191",
