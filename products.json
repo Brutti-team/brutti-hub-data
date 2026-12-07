@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T03:24:12.180Z",
+  "exportedAt": "2026-12-07T04:01:45.236Z",
   "count": 248,
   "driveHostedImages": 63,
   "products": [
@@ -1640,15 +1640,15 @@
       "id": "BR-150",
       "name": "Custom Floating Table",
       "category": "Tables & Kitchen Counters",
-      "price": "",
       "material": "Block Board with HPL",
       "dimensions": "2591mm W x 601mm D x 203mm H",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-custom-floating-table.jpg",
       "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "notes": ""
     },
     {
       "id": "BR-151",
