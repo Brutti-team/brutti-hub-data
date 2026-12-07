@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:29:29.980Z",
+  "exportedAt": "2026-12-07T01:29:48.124Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -1360,15 +1360,18 @@
       "id": "BR-133",
       "name": "Foldable Rack",
       "category": "Racks & Shelves",
-      "price": "RM1,107",
       "material": "Solid Pinewood with Clear Finishing",
       "dimensions": "5ft H X 2ft W",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-foldable-rack.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-133-40d81a86f9a2189f1671.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "07cc3710-1a6d-40ad-b64a-f33a1c4b1057"
     },
     {
       "id": "BR-134",
