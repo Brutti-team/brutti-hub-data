@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:16:14.468Z",
+  "exportedAt": "2026-12-07T01:16:38.825Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -1129,10 +1129,16 @@
       "colour": "Natural light brown",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-121.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-121-99846d66943d87e611da.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1yFJOyRJl8DOmiG2iXQ_g_jn4zDo6ldr9"
+      "driveFileId": "1yFJOyRJl8DOmiG2iXQ_g_jn4zDo6ldr9",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-121-2-0da56f6b0785d0ee4d34.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "b30ac366-43fd-4795-8de9-46887a848047"
     },
     {
       "id": "BR-122",
