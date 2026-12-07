@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:23:21.118Z",
+  "exportedAt": "2026-12-07T01:24:06.758Z",
   "count": 245,
   "driveHostedImages": 63,
   "products": [
@@ -990,16 +990,21 @@
       "id": "BR-028",
       "name": "Ahtam XL Shelving Rack",
       "category": "Racks & Shelves",
-      "price": "RM757",
       "material": "Solid Pine Wood and Steel Hollow with Anti Rust and Gloss White Finishing",
       "dimensions": "7 ft H × 3 ft W × 1 ft 6 in D",
       "colour": "White + Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-028.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-028-5ad8155a15ba9a98a19b.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "12FvpH5H8ri-yeIaWU5s9GH_wfkRSiuQD"
+      "driveFileId": "12FvpH5H8ri-yeIaWU5s9GH_wfkRSiuQD",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-028-2-086a0053c5407bc6a900.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "30bb5cac-efbb-46e7-a750-e42e00d0aef1"
     },
     {
       "id": "BR-044",
