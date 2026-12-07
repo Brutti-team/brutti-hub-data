@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T07:31:11.097Z",
+  "exportedAt": "2026-12-07T07:34:18.901Z",
   "count": 250,
   "driveHostedImages": 63,
   "products": [
@@ -2191,10 +2191,11 @@
       "photoConfirmed": true,
       "notes": "",
       "extraImageUrls": [
-        "images/products/BR-182-2-180cf026c551aba932de.jpg"
+        "images/products/BR-182-2-180cf026c551aba932de.jpg",
+        "images/products/BR-182-3-5efe062f93411eba3661.jpg"
       ],
       "galleryCleared": false,
-      "lastGalleryEdit": "4d0ff042-b219-494c-80e2-90d2d584d03d"
+      "lastGalleryEdit": "b3ed77c1-b0be-4a65-a635-8fa4db7da07b"
     },
     {
       "id": "BR-183",
