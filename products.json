@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T07:49:58.846Z",
+  "exportedAt": "2026-12-07T07:50:05.823Z",
   "count": 252,
   "driveHostedImages": 63,
   "products": [
@@ -4357,11 +4357,15 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-306-3c2dcc5e43349717a88d.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "Every cabinet comes with soft-close doors,",
-      "lastGalleryEdit": "24997464-a6c4-42ba-9137-fa0590ae6f8e"
+      "lastGalleryEdit": "24997464-a6c4-42ba-9137-fa0590ae6f8e",
+      "extraImageUrls": [
+        "images/products/BR-306-2-481eef30fb73408d4c5b.jpg"
+      ],
+      "galleryCleared": false
     }
   ]
 }
