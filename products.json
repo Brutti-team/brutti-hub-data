@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T01:27:10.684Z",
-  "count": 245,
+  "exportedAt": "2026-12-07T01:27:20.420Z",
+  "count": 246,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4166,6 +4166,14 @@
         "images/products/BR-300-3-92c4cc43338f56eaadaa.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "CAT-04",
+      "name": "BESPOKE RACK",
+      "hidden": true,
+      "status": "Hidden",
+      "category": "",
+      "sourceStatus": "Hub edit"
     }
   ]
 }
