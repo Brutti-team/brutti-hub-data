@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T03:21:37.579Z",
+  "exportedAt": "2026-12-07T03:23:59.320Z",
   "count": 247,
   "driveHostedImages": 63,
   "products": [
@@ -1623,15 +1623,18 @@
       "id": "BR-148",
       "name": "Classic Chair",
       "category": "Tables & Kitchen Counters",
-      "price": "RM240",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-classic-chair.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-148-25a4d6a61bf557821a49.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "e191ab36-6290-40b6-9559-bac9818b7709"
     },
     {
       "id": "BR-150",
