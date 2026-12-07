@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:15:39.904Z",
+  "exportedAt": "2026-12-07T01:16:14.468Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -712,16 +712,22 @@
       "id": "BR-051",
       "name": "Ayyash",
       "category": "Racks & Shelves",
-      "price": "RM87",
       "material": "Solid Upcycled Pine Wood with Sealer & Satin Coating",
       "dimensions": "5 ft H × 20 in W",
       "colour": "Natural Wood",
       "status": "Active",
       "sourceStatus": "Verified Notion source",
-      "imageUrl": "images/products/BR-051.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-051-4b9c347ddded2fe5fcba.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "192OWMfZJkAVSK1I7ureVT2eQ_HnUkwzu"
+      "driveFileId": "192OWMfZJkAVSK1I7ureVT2eQ_HnUkwzu",
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-051-2-5a6912bc93e6d93fc7df.jpg",
+        "images/products/BR-051-3-0a07e3aa0f772b279900.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "8d26827f-fc0a-40e0-b467-7b702e4579fc"
     },
     {
       "id": "BR-052",
