@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:20:01.860Z",
+  "exportedAt": "2026-12-07T01:20:28.066Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -1435,15 +1435,21 @@
       "id": "BR-138",
       "name": "Mika Pegboard",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-mika-pegboard.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-138-2-4cbe38a81ec466239461.jpg",
+        "images/products/BR-138-3-6333dffa91153a6a3dad.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "6c859462-e7af-4d7d-afd9-162e60c33c59"
     },
     {
       "id": "BR-139",
