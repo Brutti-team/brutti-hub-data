@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:13:40.050Z",
+  "exportedAt": "2026-12-07T01:15:39.904Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -1970,15 +1970,20 @@
       "id": "BR-173",
       "name": "Open Concept Rack",
       "category": "Racks & Shelves",
-      "price": "RM967",
       "material": "Solid Plywood, Blockboard and Steel Hollow with Blackmatte Finishing",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-173-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-173-cee7c4f1a504f0ff41ee.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-173-photo.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "5336e355-c32c-4386-b1be-55b6796f3882"
     },
     {
       "id": "BR-174",
