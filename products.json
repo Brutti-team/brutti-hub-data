@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T02:14:44.255Z",
+  "exportedAt": "2026-12-07T02:14:49.266Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -3312,7 +3312,7 @@
     },
     {
       "id": "BR-252",
-      "name": "Counter",
+      "name": "Custom Counter",
       "category": "Reception Counters",
       "material": "",
       "dimensions": "",
