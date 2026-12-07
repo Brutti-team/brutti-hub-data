@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:29:27.119Z",
+  "exportedAt": "2026-12-07T01:29:29.980Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -867,16 +867,16 @@
       "id": "BR-068",
       "name": "Floating Shelves",
       "category": "Racks & Shelves",
-      "price": "RM87 each",
       "material": "Solid Pine Wood with Sealer & Satin Finishing",
       "dimensions": "2.5 ft",
       "colour": "Natural Wood",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-068.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1x_AdtRMdk6EzL_QMsxFBsIp29UQDWqGC"
+      "driveFileId": "1x_AdtRMdk6EzL_QMsxFBsIp29UQDWqGC",
+      "hidden": true
     },
     {
       "id": "BR-069",
