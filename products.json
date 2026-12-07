@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:23:12.848Z",
+  "exportedAt": "2026-12-07T01:23:21.118Z",
   "count": 245,
   "driveHostedImages": 63,
   "products": [
@@ -4145,11 +4145,16 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-300-81aab4fc45d7ef63c0f6.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "bed1c9ca-68eb-495a-9bff-f330f85f327f"
+      "lastGalleryEdit": "bed1c9ca-68eb-495a-9bff-f330f85f327f",
+      "extraImageUrls": [
+        "images/products/BR-300-2-96bedac966e29930939e.jpg",
+        "images/products/BR-300-3-92c4cc43338f56eaadaa.jpg"
+      ],
+      "galleryCleared": false
     }
   ]
 }
