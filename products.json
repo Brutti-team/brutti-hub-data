@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:20:36.457Z",
+  "exportedAt": "2026-12-07T01:20:52.729Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -2380,15 +2380,18 @@
       "id": "BR-196",
       "name": "Massironi Shelf",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "",
       "dimensions": "",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/brutti.my/posts/pfbid0284XD7K4wUdLQE3A27PYoyg2grDJHdP4ykU5FeQL4t49NFC8Nic6NSn6669N366WMl",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-196-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-196-2b3b2ffb605ee316237e.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "d181e81e-c042-44aa-a2fd-1ef8379c648e"
     },
     {
       "id": "BR-197",
