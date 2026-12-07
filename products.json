@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T07:34:18.901Z",
+  "exportedAt": "2026-12-07T07:35:53.049Z",
   "count": 250,
   "driveHostedImages": 63,
   "products": [
@@ -2181,21 +2181,21 @@
       "id": "BR-182",
       "name": "Kaanangan",
       "category": "Displays & Mementos",
-      "material": "",
-      "dimensions": "",
+      "material": "Black Pipe 5.8mm",
+      "dimensions": "Closet: 7ft W x 6ft H , Drawer:  3ft Wx 2ft Hx 1.8ft D",
       "colour": "",
       "status": "Active",
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/1695928869051643",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-182-photo.jpg",
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "notes": "",
+      "notes": "open closet with drawer",
       "extraImageUrls": [
         "images/products/BR-182-2-180cf026c551aba932de.jpg",
         "images/products/BR-182-3-5efe062f93411eba3661.jpg"
       ],
       "galleryCleared": false,
-      "lastGalleryEdit": "b3ed77c1-b0be-4a65-a635-8fa4db7da07b"
+      "lastGalleryEdit": "487c3bbf-7da7-4680-80fc-e0dbda329983"
     },
     {
       "id": "BR-183",
