@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T07:46:07.954Z",
-  "count": 251,
+  "exportedAt": "2026-12-07T07:49:58.846Z",
+  "count": 252,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4347,6 +4347,21 @@
         "images/products/BR-305-2-b1e5017828173eb47917.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-306",
+      "name": "Sleek Kitchen Island",
+      "category": "Tables & Kitchen Counters",
+      "material": "Laminated blockboard with white & cream stone-top finishing",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "Every cabinet comes with soft-close doors,",
+      "lastGalleryEdit": "24997464-a6c4-42ba-9137-fa0590ae6f8e"
     }
   ]
 }
