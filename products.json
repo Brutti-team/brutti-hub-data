@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:20:28.066Z",
+  "exportedAt": "2026-12-07T01:20:36.457Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -1440,16 +1440,16 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-mika-pegboard.jpg",
+      "imageUrl": "images/products/BR-138-4cbe38a81ec466239461.jpg",
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "notes": "",
       "extraImageUrls": [
-        "images/products/BR-138-2-4cbe38a81ec466239461.jpg",
+        "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-mika-pegboard.jpg",
         "images/products/BR-138-3-6333dffa91153a6a3dad.jpg"
       ],
       "galleryCleared": false,
-      "lastGalleryEdit": "6c859462-e7af-4d7d-afd9-162e60c33c59"
+      "lastGalleryEdit": "baedfb13-cc5f-4d53-b78c-49b078c88c04"
     },
     {
       "id": "BR-139",
