@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T08:00:46.313Z",
-  "count": 254,
+  "exportedAt": "2026-12-07T08:06:11.084Z",
+  "count": 255,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4405,6 +4405,21 @@
         "images/products/BR-308-3-dc0289dd37badf0d1013.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-309",
+      "name": "Mija Parik",
+      "category": "Tables & Kitchen Counters",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "6ee8a4a0-083f-455f-8133-f4c58522ac19"
     }
   ]
 }
