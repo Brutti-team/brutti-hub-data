@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T04:02:07.928Z",
+  "exportedAt": "2026-12-07T04:04:05.554Z",
   "count": 248,
   "driveHostedImages": 63,
   "products": [
@@ -2085,15 +2085,21 @@
       "id": "BR-177",
       "name": "Puloudopuan 2.0 Kitchen Island",
       "category": "Tables & Kitchen Counters",
-      "price": "RM1,387",
-      "material": "",
-      "dimensions": "",
+      "material": "Solid Pine Wood, Sunboard Pine Wood with  Clear finishing",
+      "dimensions": "2ft D x 4ft W x 100cm H",
       "colour": "",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-177-photo.jpg",
-      "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "imageUrl": "images/products/BR-177-382cc60f1a83033351d3.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-177-2-35db81a1754686904417.jpg",
+        "images/products/BR-177-3-44d3b10bca7d40080544.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "65df691d-8eb1-4689-b17e-4c2288af2bd9"
     },
     {
       "id": "BR-178",
