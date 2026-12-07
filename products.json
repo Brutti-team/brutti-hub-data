@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T01:22:14.704Z",
-  "count": 244,
+  "exportedAt": "2026-12-07T01:23:12.848Z",
+  "count": 245,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4135,6 +4135,21 @@
       "lastGalleryEdit": "b58c6ae7-4bfb-4627-82a4-c27b526293dc",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-300",
+      "name": "Kids Wooden Kitchen Playset",
+      "category": "Setup & Decoration",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "bed1c9ca-68eb-495a-9bff-f330f85f327f"
     }
   ]
 }
