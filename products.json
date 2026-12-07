@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:07:40.561Z",
+  "exportedAt": "2026-12-07T01:10:00.559Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -1315,15 +1315,20 @@
       "id": "BR-132",
       "name": "Timbuo Plant Rack",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "",
       "dimensions": "4ft H x 2ft L x 1ft W",
       "colour": "",
-      "status": "",
+      "status": "Active",
       "sourceStatus": "Facebook post",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/fb-timbuo-plant-rack.jpg",
-      "imageSource": "GitHub Pages (from Facebook post)",
-      "photoConfirmed": true
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
+      "notes": "",
+      "extraImageUrls": [
+        "images/products/BR-132-2-24f830f3ee6258c76144.jpg"
+      ],
+      "galleryCleared": false,
+      "lastGalleryEdit": "fc36d951-c868-41b1-8d6e-6207dea2791d"
     },
     {
       "id": "BR-133",
