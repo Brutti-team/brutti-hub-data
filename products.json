@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T03:23:59.320Z",
-  "count": 247,
+  "exportedAt": "2026-12-07T03:24:07.162Z",
+  "count": 248,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4252,6 +4252,21 @@
         "images/products/BR-301-2-3e3df0988e078209c62a.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-302",
+      "name": "Multi-size kiosk",
+      "category": "Kiosks",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "8fd777a2-888e-45c3-814a-24e257830171"
     }
   ]
 }
