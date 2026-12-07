@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:17:07.270Z",
+  "exportedAt": "2026-12-07T01:17:26.435Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -611,16 +611,16 @@
       "id": "BR-036",
       "name": "Pusma Display Rack",
       "category": "Racks & Shelves",
-      "price": "RM717",
       "material": "Solid Pine Wood with Walnut Finishing + Steel Hollow with Anti-Rust & Black Matte Solvent-Based Finishing",
       "dimensions": "5 ft W × 1 ft D × 6 ft H",
       "colour": "Walnut + Black",
-      "status": "Active",
+      "status": "Hidden",
       "sourceStatus": "Verified Notion source",
       "imageUrl": "images/products/BR-036.jpg",
       "imageSource": "Google Drive",
       "photoConfirmed": true,
-      "driveFileId": "1Wzh4Z3tcU3jZWMfqgKgm5CI7iUl8uf2j"
+      "driveFileId": "1Wzh4Z3tcU3jZWMfqgKgm5CI7iUl8uf2j",
+      "hidden": true
     },
     {
       "id": "BR-039",
