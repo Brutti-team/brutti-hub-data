@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T02:15:18.235Z",
+  "exportedAt": "2026-12-07T02:15:22.526Z",
   "count": 246,
   "driveHostedImages": 63,
   "products": [
@@ -3283,7 +3283,7 @@
     {
       "id": "BR-250",
       "name": "Counter Signage",
-      "category": "Reception Counters",
+      "category": "Setup & Decoration",
       "material": "",
       "dimensions": "",
       "colour": "",
@@ -3295,7 +3295,7 @@
       "notes": "",
       "extraImageUrls": [],
       "galleryCleared": false,
-      "lastGalleryEdit": "12caefcd-0ba9-46e9-9e2a-5319388f0bb4"
+      "lastGalleryEdit": "eb8bb6b2-905c-43db-91c0-1a8037ede3c7"
     },
     {
       "id": "BR-251",
