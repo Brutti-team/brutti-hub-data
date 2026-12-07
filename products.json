@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T01:19:12.576Z",
+  "exportedAt": "2026-12-07T01:20:01.860Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -2743,7 +2743,6 @@
       "id": "BR-221",
       "name": "Mug Rack",
       "category": "Racks & Shelves",
-      "price": "",
       "material": "Upcycled pallet wood",
       "dimensions": "",
       "colour": "",
@@ -2751,7 +2750,8 @@
       "sourceStatus": "https://www.facebook.com/1666440448667152/posts/928372605807277",
       "imageUrl": "https://brutti-team.github.io/brutti-ai-marketing-hub/product-photos/BR-221-photo.jpg",
       "imageSource": "GitHub Pages (repo photo)",
-      "photoConfirmed": true
+      "photoConfirmed": true,
+      "notes": ""
     },
     {
       "id": "BR-222",
