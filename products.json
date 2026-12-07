@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-04T09:00:06.136Z",
+  "exportedAt": "2026-12-07T01:07:40.561Z",
   "count": 244,
   "driveHostedImages": 63,
   "products": [
@@ -351,10 +351,14 @@
       "colour": "Monochromatic White, Bold Black, Aesthetic Beige",
       "status": "Active",
       "sourceStatus": "Facebook post",
-      "imageUrl": "images/products/BR-113.jpg",
-      "imageSource": "Google Drive",
+      "imageUrl": "images/products/BR-113-1903ded5ac6277c71ca9.jpg",
+      "imageSource": "GitHub Pages",
       "photoConfirmed": true,
-      "driveFileId": "1y2WorZxCMszm3a7tg5PI45zZpugPANfn"
+      "driveFileId": "1y2WorZxCMszm3a7tg5PI45zZpugPANfn",
+      "notes": "",
+      "extraImageUrls": [],
+      "galleryCleared": false,
+      "lastGalleryEdit": "5f0ec903-f35a-47df-b0c3-05569f0b58b9"
     },
     {
       "id": "BR-114",
