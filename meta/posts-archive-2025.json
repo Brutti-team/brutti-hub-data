@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-08T09:27:09.219Z",
+  "exportedAt": "2026-12-08T22:57:33.984Z",
   "year": 2025,
-  "count": 1680,
+  "count": 1684,
   "byPlatform": {
-    "facebook": 837,
-    "instagram": 843
+    "facebook": 839,
+    "instagram": 845
   },
   "captionMaxChars": 220,
   "posts": [
@@ -26887,6 +26887,70 @@
       "saves": 0,
       "engagement": 8,
       "syncedAt": "2026-11-21T23:53:14.316Z"
+    },
+    {
+      "sourceId": "115551686985879_1404883401489526",
+      "platform": "facebook",
+      "createdTime": "2025-11-03T11:15:08+00:00",
+      "message": "Rural Social Enterprise Gathering,2025!🤩\n\nHari ni bukan boss & Miss saja yang turun padang di RSEG 2025 \n\nFar sama Mai pun ikut sekali, temankan boss sambil sama-sama belajar. \n\nBagi kami di Brutti, setiap peluang macam ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1404883401489526",
+      "format": "album",
+      "views": null,
+      "reach": null,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 7,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18047175503409791",
+      "platform": "instagram",
+      "createdTime": "2025-11-03T11:15:12+00:00",
+      "message": "Rural Social Enterprise Gathering,2025!🤩\n\nHari ni bukan boss & Miss saja yang turun padang di RSEG 2025 \n\nFar sama Mai pun ikut sekali, temankan boss sambil sama-sama belajar. \n\nBagi kami di Brutti, setiap peluang macam ",
+      "permalink": "https://www.instagram.com/p/DQl58SsE5g4/",
+      "format": "carousel_album",
+      "views": 1153,
+      "reach": 296,
+      "reactions": 20,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 22,
+      "syncedAt": "2026-11-21T23:53:13.163Z"
+    },
+    {
+      "sourceId": "115551686985879_1404933974817802",
+      "platform": "facebook",
+      "createdTime": "2025-11-03T12:23:21+00:00",
+      "message": "Brutti Sana Sini is back!😆\n\nkamu perasan ka kebelakangan ni BSS tiada posting langsung? \n\nKan? 🥹\n\nSebab Creative Team tengah plan a very good plan untuk kamu semua! \n\nSpecial untuk business owner yang mencari platform un",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1404933974817802",
+      "format": "photo",
+      "views": null,
+      "reach": null,
+      "reactions": 2,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "17927208042017072",
+      "platform": "instagram",
+      "createdTime": "2025-11-03T12:23:25+00:00",
+      "message": "Brutti Sana Sini is back!😆\n\nkamu perasan ka kebelakangan ni BSS tiada posting langsung? \n\nKan? 🥹\n\nSebab Creative Team tengah plan a very good plan untuk kamu semua! \n\nSpecial untuk business owner yang mencari platform un",
+      "permalink": "https://www.instagram.com/p/DQmBvwjk9df/",
+      "format": "image",
+      "views": 941,
+      "reach": 220,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 6,
+      "syncedAt": "2026-11-21T23:53:11.563Z"
     }
   ]
 }
