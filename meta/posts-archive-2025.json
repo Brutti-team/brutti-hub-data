@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-07T18:10:57.495Z",
+  "exportedAt": "2026-12-08T09:27:09.219Z",
   "year": 2025,
-  "count": 1676,
+  "count": 1680,
   "byPlatform": {
-    "facebook": 835,
-    "instagram": 841
+    "facebook": 837,
+    "instagram": 843
   },
   "captionMaxChars": 220,
   "posts": [
@@ -26823,6 +26823,70 @@
       "saves": null,
       "engagement": 1,
       "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18122962456512091",
+      "platform": "instagram",
+      "createdTime": "2025-11-03T00:52:05+00:00",
+      "message": "Clearances Sales up to 70% OFF!",
+      "permalink": "https://www.instagram.com/reel/DQkynGpE_I9/",
+      "format": "video",
+      "views": 222,
+      "reach": 163,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 3,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-21T23:53:15.367Z"
+    },
+    {
+      "sourceId": "115551686985879_1404501854861014",
+      "platform": "facebook",
+      "createdTime": "2025-11-03T01:00:09+00:00",
+      "message": "Clearances Sales!😍",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1404501854861014",
+      "format": "post",
+      "views": null,
+      "reach": null,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "115551686985879_1404709254840274",
+      "platform": "facebook",
+      "createdTime": "2025-11-03T06:37:00+00:00",
+      "message": "Special pieces for our dearest client~\n\nKalini kami ada special custom signage 🤭\n\nSemua ikut 100% design yang client mahu simple tapi ada class oh\n\nNampak classic betul kan? \n\nPieces ni hasil kerjasama Ming & Nicol dari ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1404709254840274",
+      "format": "album",
+      "views": null,
+      "reach": null,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "17971756601955062",
+      "platform": "instagram",
+      "createdTime": "2025-11-03T06:37:04+00:00",
+      "message": "Special pieces for our dearest client~\n\nKalini kami ada special custom signage 🤭\n\nSemua ikut 100% design yang client mahu simple tapi ada class oh\n\nNampak classic betul kan? \n\nPieces ni hasil kerjasama Ming & Nicol dari ",
+      "permalink": "https://www.instagram.com/p/DQlaHMbE9bJ/",
+      "format": "carousel_album",
+      "views": 1115,
+      "reach": 287,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 8,
+      "syncedAt": "2026-11-21T23:53:14.316Z"
     }
   ]
 }
