@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-09T01:50:31.984Z",
-  "count": 257,
+  "exportedAt": "2026-12-09T01:52:56.833Z",
+  "count": 258,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4459,6 +4459,21 @@
       "lastGalleryEdit": "a3564a4a-8ac1-457d-88c4-8287b8a6b506",
       "extraImageUrls": [],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-312",
+      "name": "Custom Motive Facade",
+      "category": "Setup & Decoration",
+      "material": "Plywood for backing  Laminate plywood for facade",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "fdd0d1fe-66a8-4bb1-8464-ec4bde9a2943"
     }
   ]
 }
