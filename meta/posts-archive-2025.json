@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-08T22:57:33.984Z",
+  "exportedAt": "2026-12-09T09:03:39.343Z",
   "year": 2025,
-  "count": 1684,
+  "count": 1687,
   "byPlatform": {
-    "facebook": 839,
-    "instagram": 845
+    "facebook": 840,
+    "instagram": 847
   },
   "captionMaxChars": 220,
   "posts": [
@@ -26951,6 +26951,54 @@
       "saves": 0,
       "engagement": 6,
       "syncedAt": "2026-11-21T23:53:11.563Z"
+    },
+    {
+      "sourceId": "115551686985879_1405420591435807",
+      "platform": "facebook",
+      "createdTime": "2025-11-04T00:47:42+00:00",
+      "message": "Lelong!!!🥰",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1405420591435807",
+      "format": "post",
+      "views": null,
+      "reach": null,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18085462916508383",
+      "platform": "instagram",
+      "createdTime": "2025-11-04T00:56:06+00:00",
+      "message": "Lelong!!🤭",
+      "permalink": "https://www.instagram.com/reel/DQnX28fE0g2/",
+      "format": "video",
+      "views": 147,
+      "reach": 112,
+      "reactions": 4,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 4,
+      "syncedAt": "2026-11-21T23:53:10.187Z"
+    },
+    {
+      "sourceId": "17978454440922528",
+      "platform": "instagram",
+      "createdTime": "2025-11-04T04:34:30+00:00",
+      "message": "Masih ingatkah dengan Projek Far East ni? 👀\n\nMin mahu throwback sikit sebab rasa rugi kalau kamu nda tinguk balik hasil ni \n\nmanatau ada yang lupa kan 😆\n\nRumah ni hampir semua kabinet dari bilik, ruang tamu sampai dapur,",
+      "permalink": "https://www.instagram.com/reel/DQnv7eUk8th/",
+      "format": "video",
+      "views": 284,
+      "reach": 248,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 6,
+      "syncedAt": "2026-11-21T23:53:09.181Z"
     }
   ]
 }

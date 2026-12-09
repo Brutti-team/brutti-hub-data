@@ -1,16 +1,84 @@
 {
-  "exportedAt": "2026-12-08T22:57:33.984Z",
-  "sourceUpdatedAt": "2026-12-08T22:57:33.984Z",
+  "exportedAt": "2026-12-09T09:03:39.343Z",
+  "sourceUpdatedAt": "2026-12-09T09:03:39.343Z",
   "windowDays": 400,
-  "cutoff": "2025-11-03T22:56:53.692Z",
+  "cutoff": "2025-11-04T09:03:03.001Z",
   "maxPerPlatform": 1500,
   "captionMaxChars": 220,
-  "count": 1735,
+  "count": 1736,
   "byPlatform": {
     "instagram": 864,
-    "facebook": 871
+    "facebook": 872
   },
   "posts": [
+    {
+      "sourceId": "17970915384206733",
+      "platform": "instagram",
+      "createdTime": "2026-12-09T09:00:17+00:00",
+      "message": "Dengan sedikit usaha dan kreativiti,  pallet boleh jadi sesuatu yang baru.\n\nThat’s what Brutti has been working on all this while.\n\nThrough our upcycling journey, we have repurposed over 67 tonnes of pallet wood, equival",
+      "permalink": "https://www.instagram.com/p/DguNQ-LnVHn/",
+      "format": "carousel_album",
+      "views": 9,
+      "reach": 0,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
+      "thumbnailUrl": "meta/thumbs/instagram-17970915384206733.webp"
+    },
+    {
+      "sourceId": "115551686985879_1780703447240851",
+      "platform": "facebook",
+      "createdTime": "2026-12-09T09:00:14+00:00",
+      "message": "Dengan sedikit usaha dan kreativiti,  pallet boleh jadi sesuatu yang baru.\n\nThat’s what Brutti has been working on all this while.\n\nThrough our upcycling journey, we have repurposed over 67 tonnes of pallet wood, equival",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1780703447240851",
+      "format": "album",
+      "views": 0,
+      "reach": 0,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
+      "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1780703447240851.webp"
+    },
+    {
+      "sourceId": "18134398868481296",
+      "platform": "instagram",
+      "createdTime": "2026-12-09T03:40:44+00:00",
+      "message": "A proud moment for Brutti! ❤\n\nKelmarin, Brutti telah menerima pengiktirafan khas daripada The Star di bawah kategori \"Organisation\" sebagai salah satu daripada 10 penerima anugerah yang diiktiraf atas usaha dan impak yan",
+      "permalink": "https://www.instagram.com/reel/DgtoqBCE0lW/",
+      "format": "video",
+      "views": 403,
+      "reach": 278,
+      "reactions": 23,
+      "comments": 1,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 27,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
+      "thumbnailUrl": "meta/thumbs/instagram-18134398868481296.webp"
+    },
+    {
+      "sourceId": "115551686985879_1780458177265378",
+      "platform": "facebook",
+      "createdTime": "2026-12-09T03:40:34+00:00",
+      "message": "A proud moment for Brutti! ❤\n\nKelmarin, Brutti telah menerima pengiktirafan khas daripada The Star di bawah kategori \"Organisation\" sebagai salah satu daripada 10 penerima anugerah yang diiktiraf atas usaha dan impak yan",
+      "permalink": "https://www.facebook.com/reel/2728348664287116/",
+      "format": "video",
+      "views": 74,
+      "reach": 62,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
+      "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1780458177265378.webp"
+    },
     {
       "sourceId": "18085711865418550",
       "platform": "instagram",
@@ -18,14 +86,14 @@
       "message": "Toolbox cutesy version 😍\n\nSenang kalau mau repair apa-apa bila ada your own toolbox kan hihiii\n\nPratical, very cutesy & ngam untuk pink lover! 🎀",
       "permalink": "https://www.instagram.com/reel/DgroiZXnMlc/",
       "format": "video",
-      "views": 195,
-      "reach": 161,
-      "reactions": 1,
+      "views": 229,
+      "reach": 187,
+      "reactions": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
-      "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 2,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18085711865418550.webp"
     },
     {
@@ -35,14 +103,14 @@
       "message": "Toolbox cutesy version 😍\n\nSenang kalau mau repair apa-apa bila ada your own toolbox kan hihiii\n\nPratical, very cutesy & ngam untuk pink lover! 🎀",
       "permalink": "https://www.facebook.com/reel/1477277540513240/",
       "format": "video",
-      "views": 75,
-      "reach": 68,
-      "reactions": 2,
+      "views": 106,
+      "reach": 87,
+      "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
-      "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 4,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1779472064030656.webp"
     },
     {
@@ -52,14 +120,14 @@
       "message": "Siapa sangka idea kecil yang bermula di belakang rumah masa PKP\n\nDan untuk penutup bagi tahun 2026 yang indah ini,\n\nBrutti dapat feature dalam The Edge Malaysia! ✨\n\nWe're so happy dan bersyukur sebab cerita kami pasal ub",
       "permalink": "https://www.instagram.com/p/DgrD1DAI6jX/",
       "format": "carousel_album",
-      "views": 348,
-      "reach": 153,
+      "views": 402,
+      "reach": 178,
       "reactions": 13,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17927498835226085.webp"
     },
     {
@@ -69,14 +137,14 @@
       "message": "Siapa sangka idea kecil yang bermula di belakang rumah masa PKP\n\nDan untuk penutup bagi tahun 2026 yang indah ini,\n\nBrutti dapat feature dalam The Edge Malaysia! ✨\n\nWe're so happy dan bersyukur sebab cerita kami pasal ub",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1779211264056736",
       "format": "album",
-      "views": 407,
-      "reach": 181,
-      "reactions": 7,
+      "views": 489,
+      "reach": 210,
+      "reactions": 8,
       "comments": 0,
       "shares": 3,
       "saves": null,
-      "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 11,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1779211264056736.webp"
     },
     {
@@ -86,14 +154,14 @@
       "message": "Pastry Rack for RND goes well! ✨\n\nDengan cat dan assemble ja,\n\nYou are giving furniture a second life!\n\nAda furniture yang kamu mau refurbish atau RND pun boleh ja k! 😉",
       "permalink": "https://www.instagram.com/reel/DgpDxyPgaP5/",
       "format": "video",
-      "views": 124,
-      "reach": 87,
+      "views": 126,
+      "reach": 92,
       "reactions": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117688784612014.webp"
     },
     {
@@ -103,14 +171,14 @@
       "message": "Pastry Rack for RND goes well! ✨\n\nDengan cat dan assemble ja,\n\nYou are giving furniture a second life!\n\nAda furniture yang kamu mau refurbish atau RND pun boleh ja k! 😉",
       "permalink": "https://www.facebook.com/reel/1542225721097441/",
       "format": "video",
-      "views": 137,
-      "reach": 114,
+      "views": 144,
+      "reach": 120,
       "reactions": 1,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1778203684157494.webp"
     },
     {
@@ -120,14 +188,14 @@
       "message": "Kadang di rumah ni cuma perlu satu rak yang ngam supaya untuk nampak lebih kemas ja\n\nIntroducing Ahtam XL, rak yang tinggi combination \"Beruti & Besi\"✨\n\nAhtam ni ngam di setiap sudut rumah bikin jadi display & most impor",
       "permalink": "https://www.instagram.com/p/DgofCTlps2N/",
       "format": "carousel_album",
-      "views": 177,
-      "reach": 80,
+      "views": 190,
+      "reach": 86,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18080204417780251.webp"
     },
     {
@@ -137,14 +205,14 @@
       "message": "Kadang di rumah ni cuma perlu satu rak yang ngam supaya untuk nampak lebih kemas ja\n\nIntroducing Ahtam XL, rak yang tinggi combination \"Beruti & Besi\"✨\n\nAhtam ni ngam di setiap sudut rumah bikin jadi display & most impor",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1777939890850540",
       "format": "album",
-      "views": 119,
-      "reach": 73,
-      "reactions": 3,
+      "views": 133,
+      "reach": 81,
+      "reactions": 4,
       "comments": 0,
       "shares": 1,
       "saves": null,
-      "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 5,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1777939890850540.webp"
     },
     {
@@ -154,14 +222,14 @@
       "message": "Dari malam ke subuh Team Artisan hustle refurbish kiosk Chunk & Dunk \n\nAND IT IS ALL WORTH IT to see all the smiles after hardwork!\n\nFor their upcoming big special event since Chunk & Dunk akan jadi sponsor untuk Konsert",
       "permalink": "https://www.instagram.com/p/DgmwCLZIv0H/",
       "format": "carousel_album",
-      "views": 2614,
-      "reach": 1085,
-      "reactions": 59,
+      "views": 2800,
+      "reach": 1148,
+      "reactions": 62,
       "comments": 0,
       "shares": 1,
       "saves": 0,
-      "engagement": 60,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 64,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18000274671026145.webp"
     },
     {
@@ -171,14 +239,14 @@
       "message": "Dari malam ke subuh Team Artisan hustle refurbish kiosk Chunk & Dunk \n\nAND IT IS ALL WORTH IT to see all the smiles after hardwork!\n\nFor their upcoming big special event since Chunk & Dunk akan jadi sponsor untuk Konsert",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1777075114270351",
       "format": "album",
-      "views": 3465,
-      "reach": 1905,
+      "views": 3531,
+      "reach": 1932,
       "reactions": 27,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 29,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1777075114270351.webp"
     },
     {
@@ -188,14 +256,14 @@
       "message": "Pastry rack for RND ✨\n\nDari proses mengecat sampailah assemble ni dibuat satu per satu dengan teliti \n\nTo ensure pastry rack ni fully ready untuk digunakan semula oleh client kami\n\nNice job Jo, our Junior Artisan!\n\nThank",
       "permalink": "https://www.instagram.com/p/Dgme2vSM38N/",
       "format": "carousel_album",
-      "views": 242,
-      "reach": 103,
+      "views": 251,
+      "reach": 108,
       "reactions": 4,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18139465390747169.webp"
     },
     {
@@ -205,14 +273,14 @@
       "message": "Pastry rack for RND ✨\n\nDari proses mengecat sampailah assemble ni dibuat satu per satu dengan teliti \n\nTo ensure pastry rack ni fully ready untuk digunakan semula oleh client kami\n\nNice job Jo, our Junior Artisan!\n\nThank",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1776939904283872",
       "format": "album",
-      "views": 352,
-      "reach": 188,
+      "views": 361,
+      "reach": 191,
       "reactions": 3,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1776939904283872.webp"
     },
     {
@@ -222,14 +290,14 @@
       "message": "Bila koleksi tudung atau sampin makin banyak ni masih juga nda cukup kan? 😞\n\nWith Tomodon, semua boleh disusun dalam satu tempat ja. Senang mau cari, easy to access bila-bila masa.\n\nThe best part bila ada 3 section tier",
       "permalink": "https://www.instagram.com/p/Dgl6PUrhOIT/",
       "format": "carousel_album",
-      "views": 122,
-      "reach": 57,
+      "views": 125,
+      "reach": 59,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18119230157597339.webp"
     },
     {
@@ -239,14 +307,14 @@
       "message": "Bila koleksi tudung atau sampin makin banyak ni masih juga nda cukup kan? 😞\n\nWith Tomodon, semua boleh disusun dalam satu tempat ja. Senang mau cari, easy to access bila-bila masa.\n\nThe best part bila ada 3 section tier",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1776672084310654",
       "format": "album",
-      "views": 151,
-      "reach": 94,
+      "views": 156,
+      "reach": 97,
       "reactions": 2,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1776672084310654.webp"
     },
     {
@@ -256,14 +324,14 @@
       "message": "Masih boleh dicari lagi janji furniture baru! 🤭",
       "permalink": "https://www.instagram.com/reel/DgkLRaulRJk/",
       "format": "video",
-      "views": 382,
-      "reach": 249,
+      "views": 388,
+      "reach": 254,
       "reactions": 3,
       "comments": 0,
       "shares": 0,
       "saves": 1,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18124303456956584.webp"
     },
     {
@@ -273,14 +341,14 @@
       "message": "Masih boleh dicari lagi janji furniture baru! 🤭",
       "permalink": "https://www.facebook.com/reel/1475836538094722/",
       "format": "video",
-      "views": 381,
-      "reach": 267,
+      "views": 386,
+      "reach": 269,
       "reactions": 4,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775832271061302.webp"
     },
     {
@@ -290,14 +358,14 @@
       "message": "Clearance Sale Extended! 🎉\n\nHarga bermula RM50 saja untuk piece yang masih ada.\n\nStok memang terhad jadi first come, first serve\n\nJangan lepaskan peluang ni sebelum habis ✨",
       "permalink": "https://www.instagram.com/p/Dgj6Ed4v-5T/",
       "format": "carousel_album",
-      "views": 420,
-      "reach": 179,
+      "views": 437,
+      "reach": 185,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123966652995634.webp"
     },
     {
@@ -307,14 +375,14 @@
       "message": "Clearance Sale Extended! 🎉\n\nHarga bermula RM50 saja untuk piece yang masih ada.\n\nStok memang terhad jadi first come, first serve\n\nJangan lepaskan peluang ni sebelum habis ✨",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1775709224406940",
       "format": "album",
-      "views": 218,
-      "reach": 110,
+      "views": 221,
+      "reach": 112,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775709224406940.webp"
     },
     {
@@ -324,14 +392,14 @@
       "message": "Beeline — Simple, Modern & Timeless. ✨\n\nA very simple & clean design backdrop yang lebih menarik! 😍\n\nNgam untuk studio & event since its a foldable wall panel jadi senang mau bawa pigi outdoor setup\n\nA little touch make",
       "permalink": "https://www.instagram.com/p/DgjVcRuCLJu/",
       "format": "image",
-      "views": 155,
-      "reach": 80,
+      "views": 161,
+      "reach": 84,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17982897087146648.webp"
     },
     {
@@ -341,14 +409,14 @@
       "message": "Beeline — Simple, Modern & Timeless. ✨\n\nA very simple & clean design backdrop yang lebih menarik! 😍\n\nNgam untuk studio & event since its a foldable wall panel jadi senang mau bawa pigi outdoor setup\n\nA little touch make",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1775457421098787",
       "format": "photo",
-      "views": 116,
-      "reach": 60,
+      "views": 118,
+      "reach": 62,
       "reactions": 2,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775457421098787.webp"
     },
     {
@@ -358,14 +426,14 @@
       "message": "Sisa kayu bukan sekadar sampah tapi boleh jadi sesuatu yang bernilai.❤\n\nInilah yang Team kami share di Booth Wood Waste during the SHE Week 2026 (Safety, Health, Environment) di SK Nexilis KKIP \n\nThank you SK Nexilis for",
       "permalink": "https://www.instagram.com/p/DghVTqDwtUQ/",
       "format": "carousel_album",
-      "views": 474,
-      "reach": 224,
+      "views": 477,
+      "reach": 226,
       "reactions": 12,
       "comments": 0,
       "shares": 2,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18360946912174009.webp"
     },
     {
@@ -375,14 +443,14 @@
       "message": "Sisa kayu bukan sekadar sampah tapi boleh jadi sesuatu yang bernilai.❤\n\nInilah yang Team kami share di Booth Wood Waste during the SHE Week 2026 (Safety, Health, Environment) di SK Nexilis KKIP \n\nTeam share dengan pekerj",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1774495644528298",
       "format": "album",
-      "views": 274,
-      "reach": 144,
+      "views": 275,
+      "reach": 145,
       "reactions": 6,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1774495644528298.webp"
     },
     {
@@ -392,14 +460,14 @@
       "message": "Introducing mini custom Ai-Cha Kiosk! ✨\n\nKonsep foldable macam Eunoia Kiosk tapi kali ni kita kasi custom ikut identiti brand Ai-Cha.\n\nClient request add on extra wavy roof dan special signage jadi lebih menarik\n\nSiap de",
       "permalink": "https://www.instagram.com/p/DggwpmbgzK-/",
       "format": "carousel_album",
-      "views": 363,
-      "reach": 146,
+      "views": 365,
+      "reach": 148,
       "reactions": 3,
       "comments": 0,
       "shares": 0,
       "saves": 1,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18614719390071611.webp"
     },
     {
@@ -409,14 +477,14 @@
       "message": "Introducing mini custom Ai-Cha Kiosk! ✨\n\nKonsep foldable macam Eunoia Kiosk tapi kali ni kita kasi custom ikut identiti brand Ai-Cha.\n\nClient request add on extra wavy roof dan special signage jadi lebih menarik\n\nSiap de",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1774255591218970",
       "format": "album",
-      "views": 240,
-      "reach": 115,
+      "views": 244,
+      "reach": 116,
       "reactions": 2,
       "comments": 0,
-      "shares": 4,
+      "shares": 5,
       "saves": null,
-      "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 7,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1774255591218970.webp"
     },
     {
@@ -426,14 +494,14 @@
       "message": "Custom Eunoia Kiosk, a portable setup for any occasion! 😍",
       "permalink": "https://www.instagram.com/reel/DgewjAjE7tD/",
       "format": "video",
-      "views": 492,
+      "views": 493,
       "reach": 334,
       "reactions": 11,
       "comments": 0,
       "shares": 0,
       "saves": 1,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18162225532445567.webp"
     },
     {
@@ -443,14 +511,14 @@
       "message": "Custom Eunoia Kiosk, a portable setup for any occasion! 😍",
       "permalink": "https://www.facebook.com/reel/1941762237262519/",
       "format": "video",
-      "views": 355,
-      "reach": 306,
+      "views": 356,
+      "reach": 307,
       "reactions": 4,
       "comments": 1,
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1773340474643815.webp"
     },
     {
@@ -460,14 +528,14 @@
       "message": "Massironi Book Shelf \n\nShelf ni dibikin custom dari satu idea gambar Pinterest ja\n\nReally amazed us personally sebab proses joinery (tanggam) ni perlu detailed supaya bentuk shelf jadi kukuh ✨\n\nA functional piece that br",
       "permalink": "https://www.instagram.com/p/DgeL2hHwIjJ/",
       "format": "image",
-      "views": 215,
-      "reach": 112,
+      "views": 216,
+      "reach": 113,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18505121554104469.webp"
     },
     {
@@ -477,14 +545,14 @@
       "message": "Massironi Book Shelf \n\nShelf ni dibikin custom dari satu idea gambar Pinterest ja\n\nReally amazed us personally sebab proses joinery (tanggam) ni perlu detailed supaya bentuk shelf jadi kukuh ✨\n\nA functional piece that br",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1773090524668810",
       "format": "photo",
-      "views": 130,
-      "reach": 84,
-      "reactions": 2,
+      "views": 133,
+      "reach": 85,
+      "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
-      "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 4,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1773090524668810.webp"
     },
     {
@@ -494,14 +562,14 @@
       "message": "CLEARANCE SALES EXTENDED! 😍\n\nGood news for you, Brutti jual readystock & its a limited custom furniture \n\nDengan harga bermula dari RM 50! \n\nHanya di Brutti ✨",
       "permalink": "https://www.facebook.com/reel/2363319417763595/",
       "format": "video",
-      "views": 298,
-      "reach": 249,
+      "views": 300,
+      "reach": 251,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1772196511424878.webp"
     },
     {
@@ -511,14 +579,14 @@
       "message": "CLEARANCE SALES EXTENDED! 😍\n\nGood news for you, Brutti jual readystock & its a limited custom furniture \n\nDengan harga bermula dari RM 50! \n\nHanya di Brutti ✨",
       "permalink": "https://www.instagram.com/reel/DgcUSS5E4sW/",
       "format": "video",
-      "views": 389,
-      "reach": 278,
+      "views": 392,
+      "reach": 279,
       "reactions": 0,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123477742752425.webp"
     },
     {
@@ -528,14 +596,14 @@
       "message": "38 Wall Panel & 14 Mihrab dalam 364 Jam?! ✨\n\nGenap sudah 2 tahun projek Panels Surau KKIA yang kami bikin di tahun 2024🥹\n\nProjek yang kami bikin untuk 14 surau termasuk lelaki & perempuan \n\nWalaupun 364 jam tu masa yang",
       "permalink": "https://www.instagram.com/p/DgbnDqxwK7C/",
       "format": "carousel_album",
-      "views": 284,
-      "reach": 127,
+      "views": 286,
+      "reach": 129,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18130926557485057.webp"
     },
     {
@@ -545,14 +613,14 @@
       "message": "38 Wall Panel & 14 Mihrab dalam 364 Jam?! ✨\n\nGenap sudah 2 tahun projek Panels Surau KKIA yang kami bikin di tahun 2024🥹\n\nProjek yang kami bikin untuk 14 surau termasuk lelaki & perempuan \n\nWalaupun 364 jam tu masa yang",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1771894654788397",
       "format": "album",
-      "views": 170,
-      "reach": 91,
-      "reactions": 3,
+      "views": 173,
+      "reach": 92,
+      "reactions": 4,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1771894654788397.webp"
     },
     {
@@ -562,14 +630,14 @@
       "message": "Playful Loft Bed for kids! ❤️\n\nImagine having vacation with the families \n\nDengan space yang menarik dengan design loft bed yang multifunctional! ✨\n\nWith sliding playground to create a comfortable space where rest, play ",
       "permalink": "https://www.instagram.com/p/DgZniB-l9jo/",
       "format": "carousel_album",
-      "views": 333,
-      "reach": 150,
+      "views": 337,
+      "reach": 151,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18232115782329579.webp"
     },
     {
@@ -579,14 +647,14 @@
       "message": "Playful Loft Bed for kids! ❤️\n\nImagine having vacation with the families \n\nDengan space yang menarik dengan design loft bed yang multifunctional! ✨\n\nWith sliding playground to create a comfortable space where rest, play ",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1770928408218355",
       "format": "album",
-      "views": 193,
-      "reach": 102,
-      "reactions": 2,
+      "views": 196,
+      "reach": 103,
+      "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
-      "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 4,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1770928408218355.webp"
     },
     {
@@ -596,14 +664,14 @@
       "message": "Hari ni kami mau welcoming our new interns dari PoliKK, Andreas & Alya!✨\n\nDiorang ni student DIploma Berasaskan Kayu (DBK)\n\nDuring the internship ni, diorang akan join Team as the Artisans & juga akan hasilkan karya yang",
       "permalink": "https://www.instagram.com/p/DgZCQ78ySnG/",
       "format": "carousel_album",
-      "views": 1542,
-      "reach": 596,
+      "views": 1544,
+      "reach": 597,
       "reactions": 30,
       "comments": 0,
       "shares": 3,
       "saves": 1,
       "engagement": 35,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18105003995385760.webp"
     },
     {
@@ -613,14 +681,14 @@
       "message": "Hari ni kami mau welcoming our new interns dari PoliKK, Andreas & Alya!✨\n\nDiorang ni student DIploma Berasaskan Kayu (DBK)\n\nDuring the internship ni, diorang akan join Team as the Artisans & juga akan hasilkan karya yang",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1770675708243625",
       "format": "album",
-      "views": 238,
-      "reach": 115,
+      "views": 239,
+      "reach": 116,
       "reactions": 9,
       "comments": 2,
       "shares": 1,
       "saves": null,
-      "engagement": 12,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 11,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1770675708243625.webp"
     },
     {
@@ -637,7 +705,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18121246484277583.webp"
     },
     {
@@ -647,14 +715,14 @@
       "message": "Maybe its a sign for you to custom your furniture?! 👀\n\nJumm Custom furniture with Brutti\n\nKarya Anak Bangsa ✨",
       "permalink": "https://www.facebook.com/reel/1807742217120509/",
       "format": "video",
-      "views": 348,
-      "reach": 258,
+      "views": 349,
+      "reach": 259,
       "reactions": 3,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1769717091672820.webp"
     },
     {
@@ -671,7 +739,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17918452527282055.webp"
     },
     {
@@ -681,14 +749,14 @@
       "message": "Bunk bed selebar 16 kaki dari from end to end? 😍\n\nAda yang dari lantai sampai ke siling with slide.\n\nMau custome warna? BOLEHHHHH ikut citarasa masing-masing!❤\n\nKalau kamurang, mau bunk bed gaya yang mana?",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1769487138362482",
       "format": "album",
-      "views": 194,
-      "reach": 127,
+      "views": 197,
+      "reach": 129,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1769487138362482.webp"
     },
     {
@@ -698,14 +766,14 @@
       "message": "Bila kau datang pigi Open Day niat mau tengok-tengok ja\n\nTapi balik bawa perabot baru 😆",
       "permalink": "https://www.instagram.com/reel/DgUvnteiWH5/",
       "format": "video",
-      "views": 288,
+      "views": 291,
       "reach": 196,
       "reactions": 5,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18187811794425102.webp"
     },
     {
@@ -715,14 +783,14 @@
       "message": "Bila kau datang pigi Open Day niat mau tengok-tengok ja\n\nTapi balik bawa perabot baru 😆",
       "permalink": "https://www.facebook.com/reel/3562801753900588/",
       "format": "video",
-      "views": 248,
-      "reach": 161,
+      "views": 250,
+      "reach": 162,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768705205107342.webp"
     },
     {
@@ -732,14 +800,14 @@
       "message": "Thank you so much for your support datang ke Brutti Open Day! 😍\n\nWe really appreciate it for your time\n\nBrutti pieces have found their new homes, may they become a favourite in yours ✨\n\nSee you again on next event Brutt",
       "permalink": "https://www.instagram.com/reel/DgUdYJiDO5i/",
       "format": "video",
-      "views": 442,
+      "views": 443,
       "reach": 307,
       "reactions": 14,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18583400608078538.webp"
     },
     {
@@ -749,14 +817,14 @@
       "message": "Thank you so much for your support datang ke Brutti Open Day! 😍\n�We really appreciate it for your time\n\nBrutti pieces have found their new homes, may they become a favourite in yours ✨\n�See you again on next event Brutt",
       "permalink": "https://www.facebook.com/reel/1449478504001736/",
       "format": "video",
-      "views": 404,
-      "reach": 317,
+      "views": 406,
+      "reach": 319,
       "reactions": 6,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768572845120578.webp"
     },
     {
@@ -773,7 +841,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17881860006562867.webp"
     },
     {
@@ -783,14 +851,14 @@
       "message": "Packing Memento with us! ❤️",
       "permalink": "https://www.facebook.com/reel/1385468853596247/",
       "format": "video",
-      "views": 132,
-      "reach": 108,
+      "views": 133,
+      "reach": 109,
       "reactions": 1,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768334281811101.webp"
     },
     {
@@ -800,14 +868,14 @@
       "message": "“It started small, it dreamed big..” ❤️\n\nSpecial thanks to UiTM Sabah Kampus Kota Kinabalu especially for Bachelor of Science in Tourism Management (Hons.) HM261 students\n\nFor inviting us, Mr. Lukman Awaluddin & Mdm. Sit",
       "permalink": "https://www.instagram.com/reel/DgR4ixoCp6U/",
       "format": "video",
-      "views": 1010,
-      "reach": 647,
-      "reactions": 42,
+      "views": 1011,
+      "reach": 649,
+      "reactions": 43,
       "comments": 1,
       "shares": 7,
       "saves": 2,
-      "engagement": 61,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 62,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18083961029385145.webp"
     },
     {
@@ -817,14 +885,14 @@
       "message": "“It started small, it dreamed big..” ❤️\n\nSpecial thanks to UiTM Sabah Kampus Kota Kinabalu especially for Bachelor of Science in Tourism Management (Hons.) HM261 students\n\nFor inviting us, Mr. Lukman Awaluddin & Mdm. Sit",
       "permalink": "https://www.facebook.com/reel/1622121572435421/",
       "format": "video",
-      "views": 251,
-      "reach": 188,
+      "views": 255,
+      "reach": 191,
       "reactions": 4,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767428455235017.webp"
     },
     {
@@ -834,14 +902,14 @@
       "message": "Hadiah sebagai kenangan yang lebih bermakna ?🤩\n\nMemento ini dibikin custom for our special client, Ekuiti Nasional Berhad (Ekuinas)\n\nFor the Iltizam Catalyst 2026 Programme \n\nCongratulations to all award recipients, you",
       "permalink": "https://www.instagram.com/p/DgRT4PxtMHB/",
       "format": "carousel_album",
-      "views": 439,
-      "reach": 176,
+      "views": 440,
+      "reach": 177,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18132074425910026.webp"
     },
     {
@@ -851,14 +919,14 @@
       "message": "Hadiah sebagai kenangan yang lebih bermakna ?🤩\n\nMemento ini dibikin custom for our special client, Ekuiti Nasional Berhad (Ekuinas)\n\nFor the Iltizam Catalyst 2026 Programme \n\nCongratulations to all award recipients, you",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1767184801926049",
       "format": "album",
-      "views": 267,
-      "reach": 146,
+      "views": 269,
+      "reach": 147,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767184801926049.webp"
     },
     {
@@ -869,13 +937,13 @@
       "permalink": "https://www.instagram.com/reel/DgQ6zZ-jAvN/",
       "format": "video",
       "views": 368,
-      "reach": 231,
+      "reach": 232,
       "reactions": 4,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17930048697206101.webp"
     },
     {
@@ -885,14 +953,14 @@
       "message": "Today is the day! Sudah sedia mau datang ke Brutti Open Day? 🎉\n\nJumpa kamurang jam 9:00 pagi ni!\n\nBawa family dan kawan-kawan sekali, kita kasi meriah kilang hari ni 😍\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 A",
       "permalink": "https://www.facebook.com/reel/1436164062020943/",
       "format": "video",
-      "views": 404,
-      "reach": 305,
+      "views": 405,
+      "reach": 306,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767020195275843.webp"
     },
     {
@@ -909,7 +977,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18063434888812635.webp"
     },
     {
@@ -919,14 +987,14 @@
       "message": "Rasa tidak semangat pula sejak kebelakangan ni 😣",
       "permalink": "https://www.facebook.com/reel/1153485943995311/",
       "format": "video",
-      "views": 154,
-      "reach": 118,
+      "views": 155,
+      "reach": 119,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1766217025356160.webp"
     },
     {
@@ -936,14 +1004,14 @@
       "message": "1 day left!\nBrutti Open Day is about to happen!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.instagram.com/p/DgOvFDPByD-/",
       "format": "image",
-      "views": 177,
-      "reach": 100,
+      "views": 178,
+      "reach": 101,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17934535434424436.webp"
     },
     {
@@ -953,14 +1021,14 @@
       "message": "1 day left!\nBrutti Open Day is about to happen!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1765968115381051",
       "format": "photo",
-      "views": 145,
-      "reach": 92,
+      "views": 146,
+      "reach": 93,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1765968115381051.webp"
     },
     {
@@ -977,7 +1045,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18149382547589438.webp"
     },
     {
@@ -987,14 +1055,14 @@
       "message": "Jum datang pigi Clearance Sales masa Brutti Open Day nanti! 😍\n\nHarga bermula dari RM50 dan stok adalah terhad\n\nFirst come, first served!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5,",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1765131088798087",
       "format": "album",
-      "views": 261,
-      "reach": 135,
+      "views": 263,
+      "reach": 136,
       "reactions": 1,
       "comments": 0,
-      "shares": 2,
+      "shares": 1,
       "saves": null,
-      "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 2,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1765131088798087.webp"
     },
     {
@@ -1004,14 +1072,14 @@
       "message": "Ada perabot rosak di rumah tapi sayang mau buang? 🥹\n\nJum bawa pigi Brutti Open Day untuk Repair Sama-Sama nanti! 😍\n\n📅 Tarikh: Sabtu, 28 November 2026�\n⏰ Masa: 9:00 AM – 2:00 PM�\n📍 Tempat: Kilang 5, Taman Industri Per",
       "permalink": "https://www.instagram.com/reel/DgMu97XiFtL/",
       "format": "video",
-      "views": 348,
-      "reach": 244,
+      "views": 351,
+      "reach": 245,
       "reactions": 5,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18103409915078374.webp"
     },
     {
@@ -1021,14 +1089,14 @@
       "message": "Ada perabot rosak di rumah tapi sayang mau buang? 🥹\n\nJum bawa pigi Brutti Open Day untuk Repair Sama-Sama nanti! 😍\n\n📅 Tarikh: Sabtu, 28 November 2026�\n⏰ Masa: 9:00 AM – 2:00 PM�\n📍 Tempat: Kilang 5, Taman Industri Per",
       "permalink": "https://www.facebook.com/reel/1078599958526998/",
       "format": "video",
-      "views": 355,
-      "reach": 272,
+      "views": 359,
+      "reach": 273,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1764995672144962.webp"
     },
     {
@@ -1038,14 +1106,14 @@
       "message": "2 days left! 😍\n�Banyak aktiviti menanti kamu ni untuk Brutti Open Day!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.instagram.com/reel/DgMKWu8nFjz/",
       "format": "video",
-      "views": 397,
-      "reach": 264,
+      "views": 398,
+      "reach": 267,
       "reactions": 6,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123964742058121.webp"
     },
     {
@@ -1055,14 +1123,14 @@
       "message": "2 days left! 😍\n�Banyak aktiviti menanti kamu ni untuk Brutti Open Day!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/reel/1145957934801651/",
       "format": "video",
-      "views": 340,
-      "reach": 287,
+      "views": 341,
+      "reach": 288,
       "reactions": 1,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1764756835502179.webp"
     },
     {
@@ -1079,7 +1147,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17985895401129009.webp"
     },
     {
@@ -1089,14 +1157,14 @@
       "message": "Custom floating table with 4 functions? \n\nCan be used as Prep counter, breakfast bar, meja kerja atau vanity area!😍\n\nDrawer push-to-open dan soft-close ✨\n\nProduct Details:\nSize: 2591mm W x 601mm D x 203mm H\nMaterials: B",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1763748822269647",
       "format": "photo",
-      "views": 154,
-      "reach": 85,
+      "views": 155,
+      "reach": 86,
       "reactions": 2,
       "comments": 0,
-      "shares": 2,
+      "shares": 1,
       "saves": null,
-      "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 3,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1763748822269647.webp"
     },
     {
@@ -1113,7 +1181,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17932730583426166.webp"
     },
     {
@@ -1123,14 +1191,14 @@
       "message": "3 days left! Jangan terlepas 😍\nSet reminder sekarang supaya kamurang ingat hari Sabtu ni!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1763513262293203",
       "format": "photo",
-      "views": 132,
-      "reach": 83,
+      "views": 133,
+      "reach": 84,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1763513262293203.webp"
     },
     {
@@ -1147,7 +1215,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17969227323212712.webp"
     },
     {
@@ -1157,14 +1225,14 @@
       "message": "Upcoming event di KKIP Timur?! 😆\n\nBrutti Open Day is coming soonnn & ada banyak aktiviti yang menarik menanti kamurang! \n\n🛒 Clearance Sales \nHarga bermula dari RM50 sahaja & stok terhad so first come, first served! 😍\n",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1762587952385734",
       "format": "album",
-      "views": 300,
-      "reach": 183,
+      "views": 301,
+      "reach": 184,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1762587952385734.webp"
     },
     {
@@ -1181,7 +1249,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18102443918455241.webp"
     },
     {
@@ -1191,14 +1259,14 @@
       "message": "4 days left! \n\nTinggal beberapa hari ja lagi 👀\n�Bah bawa kawan-kawan pigi Brutti Open Day okayy!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur",
       "permalink": "https://www.facebook.com/reel/1017950994665156/",
       "format": "video",
-      "views": 363,
-      "reach": 302,
+      "views": 364,
+      "reach": 303,
       "reactions": 4,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1762320999079096.webp"
     },
     {
@@ -1215,7 +1283,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18110478539205258.webp"
     },
     {
@@ -1225,14 +1293,14 @@
       "message": "Mau sudut gambar yang lain daripada yang lain? 😍\n\nPhoto booth kayu ni dibikin custom & mudah dibawa pigi mana-mana \n\nSesuai untuk majlis, event atau sudut kedai ✨\n\nProduct Details:\nSize: 60cm W x 45cm D x 185cm H\nMateri",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1761351975842665",
       "format": "album",
-      "views": 198,
-      "reach": 126,
+      "views": 200,
+      "reach": 127,
       "reactions": 1,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1761351975842665.webp"
     },
     {
@@ -1249,7 +1317,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18126746428931779.webp"
     },
     {
@@ -1259,14 +1327,14 @@
       "message": "5 days left! Sudah ada plan mau ikut? 👀\nBah bawa family atau kawan-kawan sekali okay!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1761116012532928",
       "format": "photo",
-      "views": 132,
-      "reach": 94,
+      "views": 134,
+      "reach": 95,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
-      "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 2,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1761116012532928.webp"
     },
     {
@@ -1283,7 +1351,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18107259170033367.webp"
     },
     {
@@ -1293,14 +1361,14 @@
       "message": "6 days left! 📆\n�Jumpa di kilang Brutti hujung bulan ni!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/reel/1169113985803142/",
       "format": "video",
-      "views": 619,
+      "views": 622,
       "reach": 473,
       "reactions": 7,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1760338289277367.webp"
     },
     {
@@ -1317,7 +1385,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18426518302152840.webp"
     },
     {
@@ -1327,14 +1395,14 @@
       "message": "Ruang tamu kecil tapi banyak mau display? 👀\n\nTV cabinet with drawers untuk barang fragile jadi lebih secure untuk display & jimat space\n\nKalau kamurang, apa yang paling mau diletak di TV cabinet macam ni? ✨\n\nProduct Det",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1760202405957622",
       "format": "album",
-      "views": 188,
-      "reach": 101,
+      "views": 192,
+      "reach": 102,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1760202405957622.webp"
     },
     {
@@ -1351,7 +1419,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 12,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18078327050772692.webp"
     },
     {
@@ -1361,14 +1429,14 @@
       "message": "Upcoming event di KKIP Timur?! 😆\n\nBrutti Open Day is coming soonnn & ada banyak aktiviti yang menarik menanti kamurang! \n\n🛒 Clearance Sales \nHarga bermula dari RM50 sahaja & stok terhad so first come, first served! 😍\n",
       "permalink": "https://www.facebook.com/reel/2146733205962472/",
       "format": "video",
-      "views": 191,
-      "reach": 149,
+      "views": 192,
+      "reach": 150,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759957575982105.webp"
     },
     {
@@ -1385,7 +1453,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18084748181411099.webp"
     },
     {
@@ -1395,14 +1463,14 @@
       "message": "Mau cari perabot with affordable price? 👀\n\nClearance Sales di Brutti Open Day, harga bermula RM50\n\nStok terhad jadi first come, first served!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kila",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1759168876060975",
       "format": "album",
-      "views": 332,
-      "reach": 171,
+      "views": 333,
+      "reach": 172,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759168876060975.webp"
     },
     {
@@ -1419,7 +1487,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18173389393467898.webp"
     },
     {
@@ -1429,14 +1497,14 @@
       "message": "POV bila disuruh \"terangkan\" Memento dekat client..😆\n\nMemento Pallet with Arcylic memang cantikkkk bikin jadi gift for any special occasions!✨",
       "permalink": "https://www.facebook.com/reel/2066252054032898/",
       "format": "video",
-      "views": 342,
-      "reach": 262,
+      "views": 343,
+      "reach": 263,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759037342740795.webp"
     },
     {
@@ -1453,7 +1521,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17915331660483861.webp"
     },
     {
@@ -1463,14 +1531,14 @@
       "message": "7 days left! Seminggu ja lagi ⏳\nJumpa kamurang di sana!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1758800216097841",
       "format": "photo",
-      "views": 121,
-      "reach": 83,
+      "views": 122,
+      "reach": 84,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1758800216097841.webp"
     },
     {
@@ -1487,7 +1555,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18054584873820995.webp"
     },
     {
@@ -1497,14 +1565,14 @@
       "message": "Shout out for DIY lovers! 🪵\n\nOff-cuts Brutti small box harga bermula RM20 sahaja.\n\nBoleh mix wood materials dan acrylic & isi sampai penuh!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang",
       "permalink": "https://www.facebook.com/reel/2333747877408121/",
       "format": "video",
-      "views": 337,
-      "reach": 261,
+      "views": 338,
+      "reach": 262,
       "reactions": 3,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1757841762860353.webp"
     },
     {
@@ -1521,7 +1589,7 @@
       "shares": 3,
       "saves": 1,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18175446067461074.webp"
     },
     {
@@ -1531,14 +1599,14 @@
       "message": "8 days left! \n\nMakin dekat sudah 🔥\n�Jumpa di Brutti Open Day! 😍\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/reel/1664947541842925/",
       "format": "video",
-      "views": 370,
-      "reach": 301,
+      "views": 372,
+      "reach": 302,
       "reactions": 7,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1757593016218561.webp"
     },
     {
@@ -1555,7 +1623,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18171350935481051.webp"
     },
     {
@@ -1565,14 +1633,14 @@
       "message": "Siapa sangka Brutti dapat lawatan seramai 16 orang all the way from Brunei ke kilang kami? 😍\n\nThank you BIBD Seeds sebab pilih Brutti untuk Exploration Trip kali ni.\n\nSo happy dapat share in detail pasal journey Brutti ",
       "permalink": "https://www.facebook.com/reel/1496941369166952/",
       "format": "video",
-      "views": 376,
-      "reach": 290,
+      "views": 377,
+      "reach": 291,
       "reactions": 7,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1756647219646474.webp"
     },
     {
@@ -1589,7 +1657,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18135997483685091.webp"
     },
     {
@@ -1599,14 +1667,14 @@
       "message": "9 days left! Sudah ada plan untuk hujung bulan ni? 😍\nBah jum datang pigi Brutti Open Day!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1756310006346862",
       "format": "photo",
-      "views": 174,
-      "reach": 117,
+      "views": 175,
+      "reach": 118,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1756310006346862.webp"
     },
     {
@@ -1616,14 +1684,14 @@
       "message": "",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1756227713021758",
       "format": "link",
-      "views": 100,
-      "reach": 82,
+      "views": 101,
+      "reach": 83,
       "reactions": 1,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00"
+      "syncedAt": "2026-12-09T09:03:03.001+00:00"
     },
     {
       "sourceId": "18347338300287898",
@@ -1639,7 +1707,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18347338300287898.webp"
     },
     {
@@ -1649,14 +1717,14 @@
       "message": "10 days left! \n\nKamurang sudah mark dalam kalendar ka? 👀\n�Jom datang ramai-ramai pigi Brutti Open Day!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot KKIP (KKIP",
       "permalink": "https://www.facebook.com/reel/1445355077770112/",
       "format": "video",
-      "views": 382,
-      "reach": 287,
+      "views": 385,
+      "reach": 290,
       "reactions": 3,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755359929775203.webp"
     },
     {
@@ -1673,7 +1741,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18132219865876322.webp"
     },
     {
@@ -1683,14 +1751,14 @@
       "message": "THIS MIGHT BE YOUR BIG CHANCE! 🪚\n\nJum join Basic Woodworking Workshop dengan Brutti\n\nApa yang kamurang akan buat guna off-cut wood Brutti?\n✅ Measure & Cutting\n✅ Sanding\n✅ Assemble\n✅ Engrave (Name or logo) - Optional\n\nNo",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1755256849785511",
       "format": "album",
-      "views": 109,
-      "reach": 75,
+      "views": 110,
+      "reach": 76,
       "reactions": 0,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755256849785511.webp"
     },
     {
@@ -1707,7 +1775,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 19,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18100353272396821.webp"
     },
     {
@@ -1717,14 +1785,14 @@
       "message": "Happy Birthday to our November babies, Shah, Naz & Wani! 🎂\n\nThank you for always give your best untuk Team.\n\nSemoga panjang umur, sihat selalu and dimurahkan rezeki.\n\nWishing you all the best this year! 🎉",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1755143546463508",
       "format": "photo",
-      "views": 263,
-      "reach": 132,
+      "views": 264,
+      "reach": 133,
       "reactions": 6,
       "comments": 1,
       "shares": 1,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755143546463508.webp"
     },
     {
@@ -1734,14 +1802,14 @@
       "message": "Shout out for DIY lovers! 🪵\n\nOff-cuts Brutti small box harga bermula RM20 sahaja.\n\nBoleh mix wood materials dan acrylic & isi sampai penuh!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang",
       "permalink": "https://www.instagram.com/reel/Df1jywGiJTb/",
       "format": "video",
-      "views": 775,
+      "views": 777,
       "reach": 428,
       "reactions": 18,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 18,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17930963541427609.webp"
     },
     {
@@ -1751,14 +1819,14 @@
       "message": "Shout out for DIY lovers! 🪵\n\nOff-cuts Brutti small box harga bermula RM20 sahaja.\n\nBoleh mix wood materials dan acrylic & isi sampai penuh!\n\n📅 Tarikh: Sabtu, 28 November 2026\n⏰ Masa: 9:00 AM – 2:00 PM\n📍 Tempat: Kilang",
       "permalink": "https://www.facebook.com/reel/3113224875514788/",
       "format": "video",
-      "views": 349,
-      "reach": 262,
+      "views": 350,
+      "reach": 263,
       "reactions": 3,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1754097163234813.webp"
     },
     {
@@ -1791,7 +1859,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17993847639080600.webp"
     },
     {
@@ -1801,14 +1869,14 @@
       "message": "Guna kayu pallet buat katil tapi kuat ka? 🤔\n\nBoleh bahhh! Perla Bed Frame ni kami bikin dari kayu pallet yang di-upcycle.\n\nPallet yang kami pilih asalnya angkat beban bertan-tan di kawasan industri.\n\nJadi kalau setakat ",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1753787073265822",
       "format": "photo",
-      "views": 2314,
+      "views": 2317,
       "reach": 1535,
       "reactions": 20,
       "comments": 2,
       "shares": null,
       "saves": null,
       "engagement": 22,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1753787073265822.webp"
     },
     {
@@ -1825,7 +1893,7 @@
       "shares": 1,
       "saves": 1,
       "engagement": 34,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18385594258238260.webp"
     },
     {
@@ -1835,14 +1903,14 @@
       "message": "Clearance Sales Brutti Open Day! ✨\n\nHarga setiap piece ada dalam gambar. \n\nStok terhad, first come, first served!\n\n📅 Tarikh: Sabtu, 28 November 2026�⏰ Masa: 9:00 AM – 2:00 PM�📍 Tempat: Kilang 5, Taman Industri Perabot ",
       "permalink": "https://www.facebook.com/reel/1826076245378705/",
       "format": "video",
-      "views": 497,
+      "views": 502,
       "reach": 328,
-      "reactions": 7,
+      "reactions": 8,
       "comments": 0,
       "shares": 2,
       "saves": null,
-      "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 10,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1752682670042929.webp"
     },
     {
@@ -1859,7 +1927,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18121598809953928.webp"
     },
     {
@@ -1869,14 +1937,14 @@
       "message": "Kitchen Island Storage ✨\n\nStorage kitchen island biasanya di depan atau belakang \n\nTapi versi ni lain sikit sebab storage ada di tepi with 3 tierssss \n\nBoleh tulak rapat ke dinding so ruang dapur pun jadi luas\n\nNgam ka u",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1752422596735603",
       "format": "photo",
-      "views": 361,
-      "reach": 220,
+      "views": 365,
+      "reach": 221,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1752422596735603.webp"
     },
     {
@@ -1893,7 +1961,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 24,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18080281307723133.webp"
     },
     {
@@ -1903,14 +1971,14 @@
       "message": "Furniture ada defects? skru longgar? Top nampak kasar? 🤔\n\nTeam boleh solve masalah kamurang! \n\nKami akan buat Repair Sama-Sama pada Brutti Open Dayyyy\n\n📅 28 Nov 2026\n⏰ 9:00 AM – 2:00 PM\n📍 Kilang 5, Taman Industri Pera",
       "permalink": "https://www.facebook.com/reel/1670091081154056/",
       "format": "video",
-      "views": 479,
-      "reach": 341,
+      "views": 480,
+      "reach": 342,
       "reactions": 4,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751488943495635.webp"
     },
     {
@@ -1927,7 +1995,7 @@
       "shares": 1,
       "saves": 1,
       "engagement": 19,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18436439986150544.webp"
     },
     {
@@ -1937,14 +2005,14 @@
       "message": "Sekecewa itu hatinya wahai nona.. 😔",
       "permalink": "https://www.facebook.com/reel/1019464627096323/",
       "format": "video",
-      "views": 388,
-      "reach": 301,
+      "views": 390,
+      "reach": 302,
       "reactions": 6,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751342526843610.webp"
     },
     {
@@ -1954,14 +2022,14 @@
       "message": "Kamurang tengah rancang apa aktiviti yang siok untuk hujung bulan ni? \n\nJum join Basic Woodworking Workshop Brutti! \n\nKamu boleh plih mau bikin Mini Plant Stand atau Wooden Tray 🤩\n\nDalam workshop tu kamurang akan belaja",
       "permalink": "https://www.instagram.com/p/Dfv1iuDDfmG/",
       "format": "carousel_album",
-      "views": 373,
-      "reach": 160,
+      "views": 374,
+      "reach": 161,
       "reactions": 3,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18181468243453215.webp"
     },
     {
@@ -1971,14 +2039,14 @@
       "message": "Kamurang tengah rancang apa aktiviti yang siok untuk hujung bulan ni? \n\nJum join Basic Woodworking Workshop Brutti! \n\nKamu boleh plih mau bikin Mini Plant Stand atau Wooden Tray 🤩\n\nDalam workshop tu kamurang akan belaja",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1751088026869060",
       "format": "album",
-      "views": 301,
-      "reach": 185,
+      "views": 304,
+      "reach": 186,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751088026869060.webp"
     },
     {
@@ -1989,13 +2057,13 @@
       "permalink": "https://www.instagram.com/reel/DfuHuaeDrP0/",
       "format": "video",
       "views": 341,
-      "reach": 228,
+      "reach": 229,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18085663253531196.webp"
     },
     {
@@ -2005,14 +2073,14 @@
       "message": "You need to learn to say \"No\" 🙅‍♀️\n\n& say yes for more! Satu kiosk tidak cukup? \n\nKami bikin dua sekali ✨",
       "permalink": "https://www.facebook.com/reel/1719599202924553/",
       "format": "video",
-      "views": 360,
-      "reach": 287,
+      "views": 361,
+      "reach": 288,
       "reactions": 5,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1750270276950835.webp"
     },
     {
@@ -2029,7 +2097,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 12,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18111175922627850.webp"
     },
     {
@@ -2039,14 +2107,14 @@
       "message": "Every pallet yang Team recycle bukan ja jadi produk baru tapi juga opportunity untuk anak muda dan komuniti kita. ✨\n\nSebanyak 10,340 kg dikumpul setakat ni untuk KitarKayu\n\nThankyouuuu SK Nexilis for the trust & collabor",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1750116063632923",
       "format": "photo",
-      "views": 1454,
-      "reach": 939,
+      "views": 1456,
+      "reach": 940,
       "reactions": 13,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1750116063632923.webp"
     },
     {
@@ -2063,7 +2131,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18111345953216830.webp"
     },
     {
@@ -2073,14 +2141,14 @@
       "message": "Memento ni dibikin dari kayu pallet!😍\n\nHasil kerja tangan artisan Brutti untuk SK Nexilis combination between pallet dan acrylic dengan wording hitam yang di-laser engrave.\n\nTerima kasih SK Nexilis sebab percaya Brutti ",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1749850876992775",
       "format": "album",
-      "views": 272,
-      "reach": 135,
+      "views": 274,
+      "reach": 136,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1749850876992775.webp"
     },
     {
@@ -2097,7 +2165,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18124252826285528.webp"
     },
     {
@@ -2107,14 +2175,14 @@
       "message": "Foldable Rack ✨\n\nKamu mau event setup yang simple ja \n\nTapi boleh bikin jadi display banyak barang?\n\nJum dapatkan di Clearance Sales Brutti Open Day nanti! 😍",
       "permalink": "https://www.facebook.com/reel/2181054596164758/",
       "format": "video",
-      "views": 573,
-      "reach": 443,
+      "views": 575,
+      "reach": 444,
       "reactions": 5,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1748781210433075.webp"
     },
     {
@@ -2131,7 +2199,7 @@
       "shares": 2,
       "saves": 1,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18119389084995472.webp"
     },
     {
@@ -2141,14 +2209,14 @@
       "message": "ADA EVENT APA 28 NOVEMBER NI ?! 🤔\n\nBrutti akan buat Open Day dan juga Clearance Salessss\n\nIni antara pieces yang akan dijual pada tuu\n\nHarga bermula dari RM50 dan harga setiap piece ada dalam gambar okayyy \n\nStok terhad",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1748486653795864",
       "format": "album",
-      "views": 327,
-      "reach": 166,
+      "views": 328,
+      "reach": 167,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1748486653795864.webp"
     },
     {
@@ -2165,7 +2233,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18185256796454684.webp"
     },
     {
@@ -2175,14 +2243,14 @@
       "message": "Have you ever dream of your own mini custom furniture? \n\nJummmm join Basic Woodworking Workshop hari ni! 😍\n\n🗓️ 28 November 2026\n⏰ 9:00 AM - 2:00 PM\n📍Kilang 5, Taman Industri Perabot (MTIB) KKIP Timur",
       "permalink": "https://www.facebook.com/reel/1812332036743728/",
       "format": "video",
-      "views": 429,
-      "reach": 330,
+      "views": 430,
+      "reach": 331,
       "reactions": 3,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1747488167229046.webp"
     },
     {
@@ -2199,7 +2267,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18163406863503128.webp"
     },
     {
@@ -2209,14 +2277,14 @@
       "message": "Our artisan Dhaz built both in one go for these custom kiosks! 😍\n\nKiosk yang dibikin ni berbeza request daripada client yang berbeza yaaa hihiii✨\n\nBut in Brutti, this kind of kiosk boleh guna untuk jadi setup, booth ata",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1747227067255156",
       "format": "album",
-      "views": 522,
-      "reach": 252,
+      "views": 523,
+      "reach": 253,
       "reactions": 3,
       "comments": 0,
-      "shares": 2,
+      "shares": 3,
       "saves": null,
-      "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "engagement": 6,
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1747227067255156.webp"
     },
     {
@@ -2233,7 +2301,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18027199121876363.webp"
     },
     {
@@ -2243,14 +2311,14 @@
       "message": "Harga clearance bermula dari RM50 & stok adalah terhad! 🤩\n\nFirst come, first served ❤️\n�Tarikh: 28 November 2026\nMasa: 9:00 AM - 2:00 PM\nTempat: Kilang 5, Taman Industri Perabot KKIP (KKIP Timur)",
       "permalink": "https://www.facebook.com/reel/1642325097374722/",
       "format": "video",
-      "views": 1226,
+      "views": 1227,
       "reach": 1014,
       "reactions": 8,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1746219177355945.webp"
     },
     {
@@ -2267,7 +2335,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17925886161216201.webp"
     },
     {
@@ -2277,14 +2345,14 @@
       "message": "BRUTTI OPEN DAY IS COMING SOON! ✨\n\nBasic Woodworking Workshop is open now\n\nKamurang boleh pilih mau bikin Mini Plant Stand atau Wooden Tray \n\nEarly Bird  fee cuma RM150 ja & slot adalah terhad \n\nBah jum register sekarang",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1745954130715783",
       "format": "album",
-      "views": 495,
-      "reach": 247,
+      "views": 496,
+      "reach": 248,
       "reactions": 9,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1745954130715783.webp"
     },
     {
@@ -2301,7 +2369,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18472958347143364.webp"
     },
     {
@@ -2311,14 +2379,14 @@
       "message": "Every mystery situation yang common jadi di office 🧐🤣",
       "permalink": "https://www.facebook.com/reel/1830189431453223/",
       "format": "video",
-      "views": 1772,
+      "views": 1773,
       "reach": 1236,
       "reactions": 13,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 13,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1744968080814388.webp"
     },
     {
@@ -2335,7 +2403,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17955262404339192.webp"
     },
     {
@@ -2345,14 +2413,14 @@
       "message": "CLEARANCE SALES BERMULA RM 50 SAHAJA ?! 😍\n\nYessss! Brutti akan buat Clearance Sales pada hujung bulan November ni hihii\n\nAkan ada banyak pieces lagi kami akan post so stay tuned ok! \n\nTarikh: 28 November 2026\nMasa: 9:00",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1744730587504804",
       "format": "album",
-      "views": 420,
-      "reach": 192,
+      "views": 421,
+      "reach": 193,
       "reactions": 4,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1744730587504804.webp"
     },
     {
@@ -2369,7 +2437,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 18,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17916613992517472.webp"
     },
     {
@@ -2379,14 +2447,14 @@
       "message": "Bah save the date & jumpa kamurang di\nKilang 5, Taman Industri Perabot (MTIB)\n\nJangan lupa bawa kawan-kawan & family\njuga ok!😍",
       "permalink": "https://www.facebook.com/reel/1125739226826610/",
       "format": "video",
-      "views": 298,
-      "reach": 231,
+      "views": 299,
+      "reach": 232,
       "reactions": 4,
       "comments": 0,
       "shares": 5,
       "saves": null,
       "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1743793117598551.webp"
     },
     {
@@ -2403,7 +2471,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18099368000429125.webp"
     },
     {
@@ -2413,14 +2481,14 @@
       "message": "Happy Deepavali everyone! ❤\n\nHopefully Deepavali kali ini bawa kegembiraan, kedamaian dan rezeki buat semua yang meraikan.\n\nHanya di Brutti! ✨",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1743548190956377",
       "format": "photo",
-      "views": 121,
-      "reach": 73,
+      "views": 122,
+      "reach": 74,
       "reactions": 1,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1743548190956377.webp"
     },
     {
@@ -2437,7 +2505,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18116243831171358.webp"
     },
     {
@@ -2447,14 +2515,14 @@
       "message": "Brutti Open Day is about to happen! 😍\n\nBrutti akan buat Clearance Sales dengan harga bermula dari RM 50! \n\nSo stay tuned dengan upcoming posting kami okay✨",
       "permalink": "https://www.facebook.com/reel/1389339506376023/",
       "format": "video",
-      "views": 301,
-      "reach": 218,
+      "views": 302,
+      "reach": 219,
       "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742702421040954.webp"
     },
     {
@@ -2471,7 +2539,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17997536084843285.webp"
     },
     {
@@ -2488,7 +2556,7 @@
       "shares": null,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742555271055669.webp"
     },
     {
@@ -2505,7 +2573,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18154992940555797.webp"
     },
     {
@@ -2522,7 +2590,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742300771081119.webp"
     },
     {
@@ -2539,7 +2607,7 @@
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741541564490373.webp"
     },
     {
@@ -2550,13 +2618,13 @@
       "permalink": "https://www.instagram.com/reel/Dfbz8LyDK0t/",
       "format": "video",
       "views": 329,
-      "reach": 227,
+      "reach": 228,
       "reactions": 6,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18031344191691802.webp"
     },
     {
@@ -2573,7 +2641,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741412687836594.webp"
     },
     {
@@ -2583,14 +2651,14 @@
       "message": "Pernah nampak wall panel lebih tinggi dari yang biasa? 😆\n\nCustom Wavy Panel lagi tinggi dari Team pernah bikin sebelum ni.\n\nBoleh bikin jadi backdrop photo, partition atau decoration waktu event hihiii ✨\n\nProduct Detail",
       "permalink": "https://www.instagram.com/p/DfbPMHSETM2/",
       "format": "carousel_album",
-      "views": 465,
-      "reach": 222,
+      "views": 466,
+      "reach": 224,
       "reactions": 6,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18375165745246465.webp"
     },
     {
@@ -2607,7 +2675,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741181324526397.webp"
     },
     {
@@ -2618,13 +2686,13 @@
       "permalink": "https://www.instagram.com/reel/DfZPILUDBFv/",
       "format": "video",
       "views": 415,
-      "reach": 296,
+      "reach": 298,
       "reactions": 5,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18099828650430082.webp"
     },
     {
@@ -2641,7 +2709,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1740225601288636.webp"
     },
     {
@@ -2658,7 +2726,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 11,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117736763027245.webp"
     },
     {
@@ -2675,7 +2743,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1739982671312929.webp"
     },
     {
@@ -2692,7 +2760,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17934814338413914.webp"
     },
     {
@@ -2709,7 +2777,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1739064491404747.webp"
     },
     {
@@ -2726,7 +2794,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 48,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17989658186884305.webp"
     },
     {
@@ -2743,7 +2811,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 17,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1738832401427956.webp"
     },
     {
@@ -2760,7 +2828,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18118817621118234.webp"
     },
     {
@@ -2777,7 +2845,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1737922998185563.webp"
     },
     {
@@ -2794,7 +2862,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18197794957385695.webp"
     },
     {
@@ -2811,7 +2879,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1737691651542031.webp"
     },
     {
@@ -2828,7 +2896,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117011069149330.webp"
     },
     {
@@ -2845,7 +2913,7 @@
       "shares": 9,
       "saves": null,
       "engagement": 14,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1736801731631023.webp"
     },
     {
@@ -2862,7 +2930,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18183723298429332.webp"
     },
     {
@@ -2879,7 +2947,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1736578941653302.webp"
     },
     {
@@ -2896,7 +2964,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18172012639466875.webp"
     },
     {
@@ -2913,7 +2981,7 @@
       "shares": null,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1735664001744796.webp"
     },
     {
@@ -2930,7 +2998,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18113660798579163.webp"
     },
     {
@@ -2947,7 +3015,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1735433878434475.webp"
     },
     {
@@ -2964,7 +3032,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 28,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18045589574832231.webp"
     },
     {
@@ -2981,7 +3049,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1734668618511001.webp"
     },
     {
@@ -2998,7 +3066,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18130154320841737.webp"
     },
     {
@@ -3015,7 +3083,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1734539241857272.webp"
     },
     {
@@ -3032,7 +3100,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 16,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18062848397567422.webp"
     },
     {
@@ -3049,7 +3117,7 @@
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1734338871877309.webp"
     },
     {
@@ -3066,7 +3134,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18118423820020657.webp"
     },
     {
@@ -3083,7 +3151,7 @@
       "shares": null,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1733519275292602.webp"
     },
     {
@@ -3100,7 +3168,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 9,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17911218177560247.webp"
     },
     {
@@ -3117,7 +3185,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 15,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1733391268638736.webp"
     },
     {
@@ -3134,7 +3202,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17959721820081476.webp"
     },
     {
@@ -3151,7 +3219,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1733156085328921.webp"
     },
     {
@@ -3168,7 +3236,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 16,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18130902514876673.webp"
     },
     {
@@ -3185,7 +3253,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1732135755430954.webp"
     },
     {
@@ -3202,7 +3270,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18122035154515905.webp"
     },
     {
@@ -3212,14 +3280,14 @@
       "message": "Minggu ni team jejaka Artisan siapkan installation mimbar dan mihrab untuk masjid baru di Kampung Padas Valley, Beaufort 🕌\n\nSatu perjalanan yang jauh untuk Team yang full hustle untuk make sure dapat siapkan sebelum har",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1731908378787025",
       "format": "album",
-      "views": 1059,
-      "reach": 524,
+      "views": 1061,
+      "reach": 525,
       "reactions": 8,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1731908378787025.webp"
     },
     {
@@ -3236,7 +3304,7 @@
       "shares": 3,
       "saves": 0,
       "engagement": 27,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18028928042699380.webp"
     },
     {
@@ -3253,7 +3321,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1730943725550157.webp"
     },
     {
@@ -3270,7 +3338,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18121356133917435.webp"
     },
     {
@@ -3287,7 +3355,7 @@
       "shares": null,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1730703502240846.webp"
     },
     {
@@ -3304,7 +3372,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 20,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17941596276379893.webp"
     },
     {
@@ -3321,7 +3389,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1729739785670551.webp"
     },
     {
@@ -3338,7 +3406,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17968327386195539.webp"
     },
     {
@@ -3355,7 +3423,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1729499982361198.webp"
     },
     {
@@ -3372,7 +3440,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 92,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18131809879832228.webp"
     },
     {
@@ -3389,7 +3457,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 99,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1728818975762632.webp"
     },
     {
@@ -3406,7 +3474,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18351492583267514.webp"
     },
     {
@@ -3423,7 +3491,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1728513135793216.webp"
     },
     {
@@ -3440,7 +3508,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18100935752534050.webp"
     },
     {
@@ -3457,7 +3525,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1728274292483767.webp"
     },
     {
@@ -3474,7 +3542,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1727360912575105.webp"
     },
     {
@@ -3491,7 +3559,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18066624599630851.webp"
     },
     {
@@ -3508,7 +3576,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 11,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18114272465139495.webp"
     },
     {
@@ -3525,7 +3593,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1727130609264802.webp"
     },
     {
@@ -3542,7 +3610,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18107891882252880.webp"
     },
     {
@@ -3559,7 +3627,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-08T22:56:53.692+00:00",
+      "syncedAt": "2026-12-09T09:03:03.001+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1726376502673546.webp"
     },
     {
@@ -27957,54 +28025,6 @@
       "saves": 1,
       "engagement": 10,
       "syncedAt": "2026-11-21T23:53:08.110Z"
-    },
-    {
-      "sourceId": "17978454440922528",
-      "platform": "instagram",
-      "createdTime": "2025-11-04T04:34:30+00:00",
-      "message": "Masih ingatkah dengan Projek Far East ni? 👀\n\nMin mahu throwback sikit sebab rasa rugi kalau kamu nda tinguk balik hasil ni \n\nmanatau ada yang lupa kan 😆\n\nRumah ni hampir semua kabinet dari bilik, ruang tamu sampai dapur,",
-      "permalink": "https://www.instagram.com/reel/DQnv7eUk8th/",
-      "format": "video",
-      "views": 284,
-      "reach": 248,
-      "reactions": 5,
-      "comments": 0,
-      "shares": 0,
-      "saves": 1,
-      "engagement": 6,
-      "syncedAt": "2026-11-21T23:53:09.181Z"
-    },
-    {
-      "sourceId": "18085462916508383",
-      "platform": "instagram",
-      "createdTime": "2025-11-04T00:56:06+00:00",
-      "message": "Lelong!!🤭",
-      "permalink": "https://www.instagram.com/reel/DQnX28fE0g2/",
-      "format": "video",
-      "views": 147,
-      "reach": 112,
-      "reactions": 4,
-      "comments": 0,
-      "shares": 0,
-      "saves": 0,
-      "engagement": 4,
-      "syncedAt": "2026-11-21T23:53:10.187Z"
-    },
-    {
-      "sourceId": "115551686985879_1405420591435807",
-      "platform": "facebook",
-      "createdTime": "2025-11-04T00:47:42+00:00",
-      "message": "Lelong!!!🥰",
-      "permalink": "https://www.facebook.com/1666440448667152/posts/1405420591435807",
-      "format": "post",
-      "views": null,
-      "reach": null,
-      "reactions": 1,
-      "comments": 0,
-      "shares": null,
-      "saves": null,
-      "engagement": 1,
-      "syncedAt": "2026-11-20T02:15:37.084Z"
     }
   ]
 }
