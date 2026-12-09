@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T01:50:26.750Z",
+  "exportedAt": "2026-12-09T01:50:31.984Z",
   "count": 257,
   "driveHostedImages": 63,
   "products": [
@@ -4452,11 +4452,13 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "",
-      "imageSource": "",
-      "photoConfirmed": false,
+      "imageUrl": "images/products/BR-311-dc79ed725927b7410db7.jpg",
+      "imageSource": "GitHub Pages",
+      "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "a3564a4a-8ac1-457d-88c4-8287b8a6b506"
+      "lastGalleryEdit": "a3564a4a-8ac1-457d-88c4-8287b8a6b506",
+      "extraImageUrls": [],
+      "galleryCleared": false
     }
   ]
 }
