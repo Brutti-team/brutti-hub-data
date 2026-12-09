@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T08:10:03.566Z",
-  "count": 256,
+  "exportedAt": "2026-12-09T01:50:26.750Z",
+  "count": 257,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4442,6 +4442,21 @@
         "images/products/BR-310-3-0f9f81dac8ea9e5f2f7e.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-311",
+      "name": "Mini Eunoia Kiosk Custom Kiosk Frame with Umbrella",
+      "category": "Kiosks",
+      "material": "Solid Plywood and Block Board with White Finishing",
+      "dimensions": "3ft W x 18inch D x 85cm H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "a3564a4a-8ac1-457d-88c4-8287b8a6b506"
     }
   ]
 }
