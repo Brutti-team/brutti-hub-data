@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-10T02:10:07.790Z",
+  "exportedAt": "2026-12-10T21:50:10.334Z",
   "year": 2025,
-  "count": 1692,
+  "count": 1696,
   "byPlatform": {
-    "facebook": 843,
-    "instagram": 849
+    "facebook": 845,
+    "instagram": 851
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27079,6 +27079,70 @@
       "saves": null,
       "engagement": 1,
       "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "115551686985879_1406667657977767",
+      "platform": "facebook",
+      "createdTime": "2025-11-05T10:02:04+00:00",
+      "message": "A wardrobe and a makeup table in one?!\n\nPretty women are definitely gonna love this! 😍 \n\nJust look at this 2-in-1 piece,\n\nplus it has open shelves perfect for displaying your bag collection gittuw~ 💅\n\nTotally a dream com",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1406667657977767",
+      "format": "album",
+      "views": null,
+      "reach": null,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18345604387164256",
+      "platform": "instagram",
+      "createdTime": "2025-11-05T10:02:07+00:00",
+      "message": "A wardrobe and a makeup table in one?!\n\nPretty women are definitely gonna love this! 😍 \n\nJust look at this 2-in-1 piece,\n\nplus it has open shelves perfect for displaying your bag collection gittuw~ 💅\n\nTotally a dream com",
+      "permalink": "https://www.instagram.com/p/DQq7Kxnk7M-/",
+      "format": "carousel_album",
+      "views": 942,
+      "reach": 235,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 3,
+      "syncedAt": "2026-11-21T23:53:06.183Z"
+    },
+    {
+      "sourceId": "115551686985879_1406738751303991",
+      "platform": "facebook",
+      "createdTime": "2025-11-05T11:29:19+00:00",
+      "message": "POV: Customer dipanggil... 👀\n\nRupanya panggilan memainkan peranan yang sangat penting! HAHAHAHA \n\nKalau ngam panggilan, auto borong semua pieces \n\nTapi kalau salah nah kau duluan, pieces tu yang pigi sama kau 🤣\n\nTapi tap",
+      "permalink": "https://www.facebook.com/reel/1229839415638317/",
+      "format": "video",
+      "views": null,
+      "reach": null,
+      "reactions": 11,
+      "comments": 1,
+      "shares": 1,
+      "saves": null,
+      "engagement": 13,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18348067354166326",
+      "platform": "instagram",
+      "createdTime": "2025-11-05T11:35:18+00:00",
+      "message": "POV: Customer dipanggil... 👀\n\nRupanya panggilan memainkan peranan yang sangat penting! HAHAHAHA \n\nKalau ngam panggilan, auto borong semua pieces \n\nTapi kalau salah nah kau duluan, pieces tu yang pigi sama kau 🤣\n\nTapi tap",
+      "permalink": "https://www.instagram.com/reel/DQrFJsPEzap/",
+      "format": "video",
+      "views": 658,
+      "reach": 480,
+      "reactions": 9,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 10,
+      "syncedAt": "2026-11-21T23:53:05.388Z"
     }
   ]
 }
