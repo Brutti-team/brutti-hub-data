@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-09T09:03:39.343Z",
+  "exportedAt": "2026-12-10T02:10:07.790Z",
   "year": 2025,
-  "count": 1687,
+  "count": 1692,
   "byPlatform": {
-    "facebook": 840,
-    "instagram": 847
+    "facebook": 843,
+    "instagram": 849
   },
   "captionMaxChars": 220,
   "posts": [
@@ -26999,6 +26999,86 @@
       "saves": 1,
       "engagement": 6,
       "syncedAt": "2026-11-21T23:53:09.181Z"
+    },
+    {
+      "sourceId": "18301525525266056",
+      "platform": "instagram",
+      "createdTime": "2025-11-04T11:00:21+00:00",
+      "message": "The Kitchen Zone 👩🏻‍🍳✨\n\nWelcome to the wet kitchen where white meets cream, \n\nand style meets function 😎\n\nRight at the center, we’ve got a sleek kitchen island with a stone top (classy kan~).\n\nEvery cabinet comes with so",
+      "permalink": "https://www.instagram.com/p/DQodCY6gTDG/",
+      "format": "carousel_album",
+      "views": 816,
+      "reach": 137,
+      "reactions": 8,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 10,
+      "syncedAt": "2026-11-21T23:53:08.110Z"
+    },
+    {
+      "sourceId": "115551686985879_1405783504732849",
+      "platform": "facebook",
+      "createdTime": "2025-11-04T11:00:32+00:00",
+      "message": "The Kitchen Zone 👩🏻‍🍳✨\n\nWelcome to the wet kitchen where white meets cream, \n\nand style meets function 😎\n\nRight at the center, we’ve got a sleek kitchen island with a stone top (classy kan~).\n\nEvery cabinet comes with so",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1405783504732849",
+      "format": "album",
+      "views": null,
+      "reach": null,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "115551686985879_1405546648089868",
+      "platform": "facebook",
+      "createdTime": "2025-11-04T12:25:41+00:00",
+      "message": "Masih ingatkah dengan Projek Far East ni? 👀\n\nMin mahu throwback sikit sebab rasa rugi kalau kamu nda tinguk balik hasil ni \n\nmanatau ada yang lupa kan 😆\n\nRumah ni hampir semua kabinet dari bilik, ruang tamu sampai dapur,",
+      "permalink": "https://www.facebook.com/reel/848902730829488/",
+      "format": "video",
+      "views": null,
+      "reach": null,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "17990979701853385",
+      "platform": "instagram",
+      "createdTime": "2025-11-05T00:51:54+00:00",
+      "message": "Hi guys! Kami tengah clearances sales 😍",
+      "permalink": "https://www.instagram.com/reel/DQp8K7Xk6IW/",
+      "format": "video",
+      "views": 337,
+      "reach": 275,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-21T23:53:07.175Z"
+    },
+    {
+      "sourceId": "115551686985879_1406334441344422",
+      "platform": "facebook",
+      "createdTime": "2025-11-05T01:01:32+00:00",
+      "message": "Hi guys! Kami tengah clearances sales 😍",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1406334441344422",
+      "format": "post",
+      "views": null,
+      "reach": null,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
     }
   ]
 }
