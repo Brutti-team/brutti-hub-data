@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T01:53:08.158Z",
+  "exportedAt": "2026-12-10T02:40:35.879Z",
   "count": 258,
   "driveHostedImages": 63,
   "products": [
@@ -721,7 +721,8 @@
       "driveFileId": "1nvA5qGKNwqb7orvrDRrUoe0s8X5w6B4M",
       "extraImageUrls": [
         "images/products/BR-050-2.jpg"
-      ]
+      ],
+      "notes": ""
     },
     {
       "id": "BR-051",
