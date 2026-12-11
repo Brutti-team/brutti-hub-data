@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-10T21:50:10.334Z",
+  "exportedAt": "2026-12-11T13:17:40.308Z",
   "year": 2025,
-  "count": 1696,
+  "count": 1702,
   "byPlatform": {
-    "facebook": 845,
-    "instagram": 851
+    "facebook": 848,
+    "instagram": 854
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27143,6 +27143,102 @@
       "saves": 0,
       "engagement": 10,
       "syncedAt": "2026-11-21T23:53:05.388Z"
+    },
+    {
+      "sourceId": "18191400757324134",
+      "platform": "instagram",
+      "createdTime": "2025-11-06T00:55:43+00:00",
+      "message": "Clearances Sales up 70% OFF!!",
+      "permalink": "https://www.instagram.com/reel/DQshZOVk4Pd/",
+      "format": "video",
+      "views": 250,
+      "reach": 182,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-21T23:53:04.571Z"
+    },
+    {
+      "sourceId": "115551686985879_1407289681248898",
+      "platform": "facebook",
+      "createdTime": "2025-11-06T01:04:37+00:00",
+      "message": "Kita lanjut clearances sales!😍",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1407289681248898",
+      "format": "post",
+      "views": null,
+      "reach": null,
+      "reactions": 2,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "115551686985879_1407611777883355",
+      "platform": "facebook",
+      "createdTime": "2025-11-06T10:21:56+00:00",
+      "message": "Study table + wardrobe combo? Say yes! 😍\n\nLast time we shared the makeup table\n\nnow it’s time for the study setup! ✨\n\nThis study table comes with both open and closed racks, \n\nperfect for organizing your books, files, or",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1407611777883355",
+      "format": "album",
+      "views": 258,
+      "reach": 156,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18026333777572560",
+      "platform": "instagram",
+      "createdTime": "2025-11-06T10:22:00+00:00",
+      "message": "Study table + wardrobe combo? Say yes! 😍\n\nLast time we shared the makeup table\n\nnow it’s time for the study setup! ✨\n\nThis study table comes with both open and closed racks, \n\nperfect for organizing your books, files, or",
+      "permalink": "https://www.instagram.com/p/DQtiPPHk1eb/",
+      "format": "carousel_album",
+      "views": 758,
+      "reach": 130,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 4,
+      "syncedAt": "2026-11-21T23:53:03.365Z"
+    },
+    {
+      "sourceId": "115551686985879_1407677651210101",
+      "platform": "facebook",
+      "createdTime": "2025-11-06T12:08:15+00:00",
+      "message": "Bila bershopping ikut bulan 😆\n\nAwal bulan, baru gaji semua pun rasa mahu beli, \n\nPertengahan bulan, mula pikir panjang, “beli ka tidak ni ah?”  😂\n\nAkhir bulan , jangan cakap la, duduk diam-diam di rumah ja, \n\nnanti gerig",
+      "permalink": "https://www.facebook.com/reel/807895868710812/",
+      "format": "video",
+      "views": 397,
+      "reach": 224,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "17912143254235247",
+      "platform": "instagram",
+      "createdTime": "2025-11-06T12:08:28+00:00",
+      "message": "Bila bershopping ikut bulan 😆\n\nAwal bulan, baru gaji semua pun rasa mahu beli, \n\nPertengahan bulan, mula pikir panjang, “beli ka tidak ni ah?” 😂\n\nAkhir bulan , jangan cakap la, duduk diam-diam di rumah ja, \n\nnanti gerigi",
+      "permalink": "https://www.instagram.com/reel/DQtuZxvk3Oq/",
+      "format": "video",
+      "views": 401,
+      "reach": 294,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 7,
+      "syncedAt": "2026-11-21T23:53:02.347Z"
     }
   ]
 }

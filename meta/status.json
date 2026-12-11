@@ -1,14 +1,14 @@
 {
-  "exportedAt": "2026-12-10T21:50:10.334Z",
-  "sourceUpdatedAt": "2026-12-10T21:50:10.334Z",
-  "syncedPostCount": 7381,
-  "recentPostCount": 1731,
+  "exportedAt": "2026-12-11T13:17:40.308Z",
+  "sourceUpdatedAt": "2026-12-11T13:17:40.308Z",
+  "syncedPostCount": 7385,
+  "recentPostCount": 1729,
   "recentOverflowArchived": 0,
   "facebook": {
-    "count": 3628
+    "count": 3630
   },
   "instagram": {
-    "count": 3753
+    "count": 3755
   },
   "archiveCounts": {
     "2020": 199,
@@ -16,10 +16,10 @@
     "2022": 925,
     "2023": 701,
     "2024": 1389,
-    "2025": 1696
+    "2025": 1702
   },
   "tokenStatus": "valid",
-  "tokenCheckedAt": "2026-12-10T21:50:10.334Z",
+  "tokenCheckedAt": "2026-12-11T13:17:40.308Z",
   "pageName": "Brutti",
   "unavailableMetrics": [],
   "newPostsThisRun": 4,
