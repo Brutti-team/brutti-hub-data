@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-11T03:58:47.780Z",
-  "count": 259,
+  "exportedAt": "2026-12-11T07:36:20.054Z",
+  "count": 260,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4500,6 +4500,21 @@
         "images/products/BR-313-3-81499fdc63514f4c8f97.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-314",
+      "name": "Ice Cream Kiosk 2.0",
+      "category": "Kiosks",
+      "material": "",
+      "dimensions": "",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "2fd9f0ec-febc-4e81-868e-8914ee4bbfd5"
     }
   ]
 }
