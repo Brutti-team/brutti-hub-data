@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-11T13:17:40.308Z",
+  "exportedAt": "2026-12-12T09:05:10.087Z",
   "year": 2025,
-  "count": 1702,
+  "count": 1704,
   "byPlatform": {
-    "facebook": 848,
-    "instagram": 854
+    "facebook": 849,
+    "instagram": 855
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27239,6 +27239,38 @@
       "saves": 0,
       "engagement": 7,
       "syncedAt": "2026-11-21T23:53:02.347Z"
+    },
+    {
+      "sourceId": "115551686985879_1408266591151207",
+      "platform": "facebook",
+      "createdTime": "2025-11-07T04:09:09+00:00",
+      "message": "Minimalist Wardrobe 🤍\n\nWho’s looking for minimalist wardrobe ideas? \n\nTake a look at this piece simple, yet it gives off that exclusive vibe ✨\n\nEverything was designed based on our client’s request\n\na warm white finish, ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1408266591151207",
+      "format": "album",
+      "views": 224,
+      "reach": 136,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18077252669163378",
+      "platform": "instagram",
+      "createdTime": "2025-11-07T04:09:14+00:00",
+      "message": "Minimalist Wardrobe 🤍\n\nWho’s looking for minimalist wardrobe ideas? \n\nTake a look at this piece simple, yet it gives off that exclusive vibe ✨\n\nEverything was designed based on our client’s request\n\na warm white finish, ",
+      "permalink": "https://www.instagram.com/p/DQvcX4zE942/",
+      "format": "carousel_album",
+      "views": 975,
+      "reach": 291,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 5,
+      "syncedAt": "2026-11-21T23:53:00.727Z"
     }
   ]
 }
