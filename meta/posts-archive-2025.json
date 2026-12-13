@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-12T09:05:10.087Z",
+  "exportedAt": "2026-12-13T03:45:28.697Z",
   "year": 2025,
-  "count": 1704,
+  "count": 1710,
   "byPlatform": {
-    "facebook": 849,
-    "instagram": 855
+    "facebook": 852,
+    "instagram": 858
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27271,6 +27271,102 @@
       "saves": 0,
       "engagement": 5,
       "syncedAt": "2026-11-21T23:53:00.727Z"
+    },
+    {
+      "sourceId": "115551686985879_1408470917797441",
+      "platform": "facebook",
+      "createdTime": "2025-11-07T10:08:44+00:00",
+      "message": "Fad, wakil alumni Politeknik?! 😱\n\nMinggu lepas, Fad dapat jemputan khas jadi wakil panel alumni Politeknik \n\nuntuk kos Diploma Berasaskan Kayu sempena Lawatan Penilaian Akreditasi Penuh.\n.\n.\nNervous jugala dia bilang bil",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1408470917797441",
+      "format": "album",
+      "views": 2702,
+      "reach": 1478,
+      "reactions": 15,
+      "comments": 0,
+      "shares": 2,
+      "saves": null,
+      "engagement": 17,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18092237755861451",
+      "platform": "instagram",
+      "createdTime": "2025-11-07T10:08:50+00:00",
+      "message": "Fad, wakil alumni Politeknik?! 😱\n\nMinggu lepas, Fad dapat jemputan khas jadi wakil panel alumni Politeknik \n\nuntuk kos Diploma Berasaskan Kayu sempena Lawatan Penilaian Akreditasi Penuh.\n.\n.\nNervous jugala dia bilang bil",
+      "permalink": "https://www.instagram.com/p/DQwFhnUE09c/",
+      "format": "carousel_album",
+      "views": 1199,
+      "reach": 287,
+      "reactions": 21,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 22,
+      "syncedAt": "2026-11-21T23:52:59.680Z"
+    },
+    {
+      "sourceId": "115551686985879_1408562084454991",
+      "platform": "facebook",
+      "createdTime": "2025-11-07T12:14:05+00:00",
+      "message": "“Siapa owner Brutti ni?” 😏\n\nAiseeeh, tanya-tanya kunun siapa owner~\n\nTapi btw kamu nampak ka background boss tu? 👀 \n\nSekarang team tengah hustle renovate showroom \n\nbiar nanti makin cool hasil karya anak bangsa, Brutti ✨",
+      "permalink": "https://www.facebook.com/reel/1324210222226522/",
+      "format": "video",
+      "views": 599,
+      "reach": 407,
+      "reactions": 15,
+      "comments": 2,
+      "shares": null,
+      "saves": null,
+      "engagement": 17,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18142959445446266",
+      "platform": "instagram",
+      "createdTime": "2025-11-07T12:16:02+00:00",
+      "message": "“Siapa owner Brutti ni?” 😏\n\nAiseeeh, tanya-tanya kunun siapa owner~\n\nTapi btw kamu nampak ka background boss tu? 👀 \n\nSekarang team tengah hustle renovate showroom \n\nbiar nanti makin cool hasil karya anak bangsa, Brutti ✨",
+      "permalink": "https://www.instagram.com/reel/DQwT2LEExki/",
+      "format": "video",
+      "views": 540,
+      "reach": 324,
+      "reactions": 13,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 13,
+      "syncedAt": "2026-11-21T23:52:58.690Z"
+    },
+    {
+      "sourceId": "115551686985879_1409047547739778",
+      "platform": "facebook",
+      "createdTime": "2025-11-08T00:49:28+00:00",
+      "message": "Jum shopping bersama kami!😍",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1409047547739778",
+      "format": "post",
+      "views": 231,
+      "reach": 153,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T02:15:37.084Z"
+    },
+    {
+      "sourceId": "18088612417914367",
+      "platform": "instagram",
+      "createdTime": "2025-11-08T01:07:59+00:00",
+      "message": "Jum shopping bersama kami!😍",
+      "permalink": "https://www.instagram.com/reel/DQxsZh1kxIF/",
+      "format": "video",
+      "views": 213,
+      "reach": 157,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-21T23:52:57.584Z"
     }
   ]
 }
