@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-13T03:45:28.697Z",
+  "exportedAt": "2026-12-13T20:47:15.131Z",
   "year": 2025,
-  "count": 1710,
+  "count": 1714,
   "byPlatform": {
-    "facebook": 852,
-    "instagram": 858
+    "facebook": 854,
+    "instagram": 860
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27367,6 +27367,70 @@
       "saves": 0,
       "engagement": 1,
       "syncedAt": "2026-11-21T23:52:57.584Z"
+    },
+    {
+      "sourceId": "115551686985879_1409169267727606",
+      "platform": "facebook",
+      "createdTime": "2025-11-08T04:18:57+00:00",
+      "message": "Kenapa Perlu Ada Custom Made Furniture? 😎\n\nNi antara pieces artisan kami buat tahun 2023 dulu \n\nclient request sambil tunjuk contoh dari Pinterest gituw 😍\n\nYang siok kalau custom made, kamu boleh minta ukuran ngam-ngam i",
+      "permalink": "https://www.facebook.com/reel/1160444745544026/",
+      "format": "video",
+      "views": 1139,
+      "reach": 959,
+      "reactions": 13,
+      "comments": 0,
+      "shares": 3,
+      "saves": null,
+      "engagement": 16,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17924873607157534",
+      "platform": "instagram",
+      "createdTime": "2025-11-08T04:22:41+00:00",
+      "message": "Kenapa Perlu Ada Custom Made Furniture? 😎\n\nNi antara pieces artisan kami buat tahun 2023 dulu \n\nclient request sambil tunjuk contoh dari Pinterest gituw 😍\n\nYang siok kalau custom made, kamu boleh minta ukuran ngam-ngam i",
+      "permalink": "https://www.instagram.com/reel/DQyCQTHEyES/",
+      "format": "video",
+      "views": 491,
+      "reach": 347,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-21T23:52:56.681Z"
+    },
+    {
+      "sourceId": "115551686985879_1409472354363964",
+      "platform": "facebook",
+      "createdTime": "2025-11-08T12:29:23+00:00",
+      "message": "Why Choose Custom-Made Furniture? \n\nHere’s one of our artisan pieces from 2023, created based on a client’s request and inspired by Pinterest ✨\n\nThe best part about custom-made furniture is that you can get the exact mea",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1409472354363964",
+      "format": "album",
+      "views": 493,
+      "reach": 283,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "1.85072797090678e+16",
+      "platform": "instagram",
+      "createdTime": "2025-11-08T12:29:28+00:00",
+      "message": "Why Choose Custom-Made Furniture? \n\nHere’s one of our artisan pieces from 2023, created based on a client’s request and inspired by Pinterest ✨\n\nThe best part about custom-made furniture is that you can get the exact mea",
+      "permalink": "https://www.instagram.com/p/DQy6akpE9Vi/",
+      "format": "carousel_album",
+      "views": 933,
+      "reach": 228,
+      "reactions": 4,
+      "comments": 0,
+      "shares": 1,
+      "saves": 2,
+      "engagement": 7,
+      "syncedAt": "2026-11-21T23:52:55.577Z"
     }
   ]
 }
