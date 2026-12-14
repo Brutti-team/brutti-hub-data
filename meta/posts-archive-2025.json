@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-13T20:47:15.131Z",
+  "exportedAt": "2026-12-14T11:59:08.364Z",
   "year": 2025,
-  "count": 1714,
+  "count": 1718,
   "byPlatform": {
-    "facebook": 854,
-    "instagram": 860
+    "facebook": 856,
+    "instagram": 862
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27431,6 +27431,70 @@
       "saves": 2,
       "engagement": 7,
       "syncedAt": "2026-11-21T23:52:55.577Z"
+    },
+    {
+      "sourceId": "115551686985879_1410074564303743",
+      "platform": "facebook",
+      "createdTime": "2025-11-09T04:12:17+00:00",
+      "message": "Selamat berhujung minggu semua~ \n\nBila ada orang tanya kerja kau, tapi pretanding semua ok. \n\nPadahal yang tahu ja tahu 🥹\n\nSemangat semuanya, semoga usaha kita mencari sesuap nasi membawa berkat. \n\nWalaupun sikit gila su",
+      "permalink": "https://www.facebook.com/reel/669661236002624/",
+      "format": "video",
+      "views": 1276,
+      "reach": 770,
+      "reactions": 29,
+      "comments": 4,
+      "shares": 2,
+      "saves": null,
+      "engagement": 35,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18067919309078047",
+      "platform": "instagram",
+      "createdTime": "2025-11-09T04:14:28+00:00",
+      "message": "Selamat berhujung minggu semua~ \n\nBila ada orang tanya kerja kau, tapi pretanding semua ok. \n\nPadahal yang tahu ja tahu 🥹\n\nSemangat semuanya, semoga usaha kita mencari sesuap nasi membawa berkat. \n\nWalaupun sikit gila su",
+      "permalink": "https://www.instagram.com/reel/DQ0mStzE39Q/",
+      "format": "video",
+      "views": 728,
+      "reach": 492,
+      "reactions": 13,
+      "comments": 2,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 16,
+      "syncedAt": "2026-11-20T23:54:40.473Z"
+    },
+    {
+      "sourceId": "115551686985879_1410296464281553",
+      "platform": "facebook",
+      "createdTime": "2025-11-09T10:14:26+00:00",
+      "message": "Game of the Week by Ming 🎮\n\nHari Jumaat lepas, si Ming lead game ni,\n\nsemua bahan dia buat sendiri, idea pun hasil inspiration dari TikTok, \n\naisehh kreatif betul! 😎\n\nNampak simple ja game ni, tapi sebenarnya susah juga ",
+      "permalink": "https://www.facebook.com/reel/618678451257987/",
+      "format": "video",
+      "views": 781,
+      "reach": 635,
+      "reactions": 11,
+      "comments": 1,
+      "shares": 1,
+      "saves": null,
+      "engagement": 13,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17946543183068488",
+      "platform": "instagram",
+      "createdTime": "2025-11-09T10:18:21+00:00",
+      "message": "Game of the Week by Ming 🎮\n\nHari Jumaat lepas, si Ming lead game ni,\n\nsemua bahan dia buat sendiri, idea pun hasil inspiration dari TikTok, \n\naisehh kreatif betul! 😎\n\nNampak simple ja game ni, tapi sebenarnya susah juga ",
+      "permalink": "https://www.instagram.com/reel/DQ1PvGrk0kn/",
+      "format": "video",
+      "views": 941,
+      "reach": 589,
+      "reactions": 5,
+      "comments": 3,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 8,
+      "syncedAt": "2026-11-20T23:54:39.729Z"
     }
   ]
 }
