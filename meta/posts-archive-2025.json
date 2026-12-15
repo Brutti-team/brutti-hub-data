@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-14T11:59:08.364Z",
+  "exportedAt": "2026-12-15T09:44:27.278Z",
   "year": 2025,
-  "count": 1718,
+  "count": 1722,
   "byPlatform": {
-    "facebook": 856,
-    "instagram": 862
+    "facebook": 858,
+    "instagram": 864
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27495,6 +27495,70 @@
       "saves": 0,
       "engagement": 8,
       "syncedAt": "2026-11-20T23:54:39.729Z"
+    },
+    {
+      "sourceId": "115551686985879_1410416937602839",
+      "platform": "facebook",
+      "createdTime": "2025-11-09T13:05:36+00:00",
+      "message": "It’s your turn, Far. 🚗💫\n\nPerjalanan ni bukan sekadar pasal kereta, \n\ntapi tentang keyakinan diri dan usaha yang nda pernah berhenti.\n\nDulu, setiap kali habis kerja risau\n\n'siapa yang akan ambil?', \n'berapa harga Grab?', ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1410416937602839",
+      "format": "album",
+      "views": 3183,
+      "reach": 1980,
+      "reactions": 26,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "engagement": 27,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18302468122249657",
+      "platform": "instagram",
+      "createdTime": "2025-11-09T13:06:45+00:00",
+      "message": "It’s your turn, Far. 🚗💫\n\nPerjalanan ni bukan sekadar pasal kereta, \n\ntapi tentang keyakinan diri dan usaha yang nda pernah berhenti.\n\nDulu, setiap kali habis kerja risau\n\n'siapa yang akan ambil?', \n'berapa harga Grab?', ",
+      "permalink": "https://www.instagram.com/p/DQ1jefbk6hx/",
+      "format": "carousel_album",
+      "views": 2858,
+      "reach": 937,
+      "reactions": 50,
+      "comments": 3,
+      "shares": 1,
+      "saves": 1,
+      "engagement": 55,
+      "syncedAt": "2026-11-20T23:54:39.065Z"
+    },
+    {
+      "sourceId": "115551686985879_1410979254213274",
+      "platform": "facebook",
+      "createdTime": "2025-11-10T03:51:18+00:00",
+      "message": "Sumandak! 💁‍♀️\n\nKalini artisan yang hasilkan pieces ni , Irwan.\n\nNama dalam ic pieces ni Sumandak 👀\n\nSi Sumandak ni merupakan single bed with single bed slider,\n\ndua lapis, jadi muat dua orang tapi nampak simple dan kema",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1410979254213274",
+      "format": "album",
+      "views": 408,
+      "reach": 234,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17973771638954923",
+      "platform": "instagram",
+      "createdTime": "2025-11-10T03:51:22+00:00",
+      "message": "Sumandak! 💁‍♀️\n\nKalini artisan yang hasilkan pieces ni , Irwan.\n\nNama dalam ic pieces ni Sumandak 👀\n\nSi Sumandak ni merupakan single bed with single bed slider,\n\ndua lapis, jadi muat dua orang tapi nampak simple dan kema",
+      "permalink": "https://www.instagram.com/p/DQ3ItrPkzae/",
+      "format": "carousel_album",
+      "views": 740,
+      "reach": 172,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:38.000Z"
     }
   ]
 }
