@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-16T05:30:16.618Z",
+  "exportedAt": "2026-12-16T16:37:33.561Z",
   "year": 2025,
-  "count": 1728,
+  "count": 1732,
   "byPlatform": {
-    "facebook": 861,
-    "instagram": 867
+    "facebook": 863,
+    "instagram": 869
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27655,6 +27655,70 @@
       "saves": 0,
       "engagement": 1,
       "syncedAt": "2026-11-20T23:54:35.146Z"
+    },
+    {
+      "sourceId": "115551686985879_1411988780778988",
+      "platform": "facebook",
+      "createdTime": "2025-11-11T06:09:06+00:00",
+      "message": "Siapa sini suka warna hitam angkat tangan! 🖤 ✋\n\nMari kita berkenal-kenal dengan Potimpakon Black Edition \n\nkitchen peninsula yang kecil-kecil cili padi! 🌶️ \n\nPotimpakon ni sesuai untuk dapur yang sempit \n\nataupun mahu ya",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1411988780778988",
+      "format": "album",
+      "views": 230,
+      "reach": 154,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17922577920082072",
+      "platform": "instagram",
+      "createdTime": "2025-11-11T06:09:10+00:00",
+      "message": "Siapa sini suka warna hitam angkat tangan! 🖤 ✋\n\nMari kita berkenal-kenal dengan Potimpakon Black Edition \n\nkitchen peninsula yang kecil-kecil cili padi! 🌶️ \n\nPotimpakon ni sesuai untuk dapur yang sempit \n\nataupun mahu ya",
+      "permalink": "https://www.instagram.com/p/DQ59RxlE1TY/",
+      "format": "carousel_album",
+      "views": 645,
+      "reach": 173,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:34.291Z"
+    },
+    {
+      "sourceId": "115551686985879_1412269384084261",
+      "platform": "facebook",
+      "createdTime": "2025-11-11T13:28:53+00:00",
+      "message": "Lawatan Khas di Kilang Brutti! 👀\n\nCiyeeeh, \n\nlawatan special untuk boss last week😎\n\nBoss sempat terima Tn. Nizar & Dr. Mawie datang kilang, \n\nterus tunjuk sikit upcoming pieces Brutti yang tengah fasa R&D. \n\nMin pun semp",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1412269384084261",
+      "format": "photo",
+      "views": 451,
+      "reach": 309,
+      "reactions": 7,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 7,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18094119640885573",
+      "platform": "instagram",
+      "createdTime": "2025-11-11T13:28:57+00:00",
+      "message": "Lawatan Khas di Kilang Brutti! 👀\n\nCiyeeeh, \n\nlawatan special untuk boss last week😎\n\nBoss sempat terima Tn. Nizar & Dr. Mawie datang kilang, \n\nterus tunjuk sikit upcoming pieces Brutti yang tengah fasa R&D. \n\nMin pun semp",
+      "permalink": "https://www.instagram.com/p/DQ6vmyaE7He/",
+      "format": "image",
+      "views": 820,
+      "reach": 269,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 7,
+      "syncedAt": "2026-11-20T23:54:33.358Z"
     }
   ]
 }
