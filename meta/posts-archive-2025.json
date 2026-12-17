@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-17T12:15:16.683Z",
+  "exportedAt": "2026-12-17T21:43:23.795Z",
   "year": 2025,
-  "count": 1737,
+  "count": 1738,
   "byPlatform": {
     "facebook": 866,
-    "instagram": 871
+    "instagram": 872
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27799,6 +27799,22 @@
       "saves": null,
       "engagement": 3,
       "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17867388912412372",
+      "platform": "instagram",
+      "createdTime": "2025-11-12T12:15:26+00:00",
+      "message": "Bila supervisor cuti 😅\n\nTapi ada kerja yang nda tahu macam mana mahu solve, \n\nso terpaksa la ikut instruction video call HAHAHA\n\nsebab sekarang protege sibuk buat 1 pieces yang belum pernah keluar, tengah R&D gitu. \n\nCan",
+      "permalink": "https://www.instagram.com/reel/DQ9Ly7tk6UD/",
+      "format": "video",
+      "views": 1083,
+      "reach": 734,
+      "reactions": 15,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 15,
+      "syncedAt": "2026-11-20T23:54:30.950Z"
     }
   ]
 }
