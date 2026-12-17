@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-16T16:37:33.561Z",
+  "exportedAt": "2026-12-17T04:17:52.663Z",
   "year": 2025,
-  "count": 1732,
+  "count": 1734,
   "byPlatform": {
-    "facebook": 863,
-    "instagram": 869
+    "facebook": 864,
+    "instagram": 870
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27719,6 +27719,38 @@
       "saves": 0,
       "engagement": 7,
       "syncedAt": "2026-11-20T23:54:33.358Z"
+    },
+    {
+      "sourceId": "18048210785669408",
+      "platform": "instagram",
+      "createdTime": "2025-11-12T00:40:57+00:00",
+      "message": "Pieces available for Clearances Sales!😁",
+      "permalink": "https://www.instagram.com/reel/DQ78e22E2SM/",
+      "format": "video",
+      "views": 193,
+      "reach": 136,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 0,
+      "syncedAt": "2026-11-20T23:54:32.558Z"
+    },
+    {
+      "sourceId": "115551686985879_1412689710708895",
+      "platform": "facebook",
+      "createdTime": "2025-11-12T00:49:16+00:00",
+      "message": "Pieces available for Clearances Sales!😁",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1412689710708895",
+      "format": "post",
+      "views": 169,
+      "reach": 111,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
