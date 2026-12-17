@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-17T04:17:52.663Z",
+  "exportedAt": "2026-12-17T12:15:16.683Z",
   "year": 2025,
-  "count": 1734,
+  "count": 1737,
   "byPlatform": {
-    "facebook": 864,
-    "instagram": 870
+    "facebook": 866,
+    "instagram": 871
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27750,6 +27750,54 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1412878727356660",
+      "platform": "facebook",
+      "createdTime": "2025-11-12T06:31:21+00:00",
+      "message": "Backdrop Tolungku\n\nArtisan? Machinist Ming laaa 😍\n\nClient order dua size Tolungku kecik & besar. \n\nKalau mahu buat deco atau backdrop bergambar, memang kiut! \n\nPastu yang lagi siok, pieces ni foldable,\n\nsenang angkut pig",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1412878727356660",
+      "format": "photo",
+      "views": 233,
+      "reach": 165,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18057442316642429",
+      "platform": "instagram",
+      "createdTime": "2025-11-12T06:31:24+00:00",
+      "message": "Backdrop Tolungku\n\nArtisan? Machinist Ming laaa 😍\n\nClient order dua size Tolungku kecik & besar. \n\nKalau mahu buat deco atau backdrop bergambar, memang kiut! \n\nPastu yang lagi siok, pieces ni foldable,\n\nsenang angkut pig",
+      "permalink": "https://www.instagram.com/p/DQ8knZTk59P/",
+      "format": "image",
+      "views": 541,
+      "reach": 93,
+      "reactions": 2,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:31.645Z"
+    },
+    {
+      "sourceId": "115551686985879_1413086040669262",
+      "platform": "facebook",
+      "createdTime": "2025-11-12T12:13:33+00:00",
+      "message": "Bila supervisor cuti 😅\n\nTapi ada kerja yang nda tahu macam mana mahu solve, \n\nso terpaksa la ikut instruction video call HAHAHA\n\nsebab sekarang protege sibuk buat 1 pieces yang belum pernah keluar, tengah R&D gitu. \n\nCan",
+      "permalink": "https://www.facebook.com/reel/1800258517290642/",
+      "format": "video",
+      "views": 697,
+      "reach": 507,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
       "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]

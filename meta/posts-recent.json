@@ -1,16 +1,50 @@
 {
-  "exportedAt": "2026-12-17T04:17:52.663Z",
-  "sourceUpdatedAt": "2026-12-17T04:17:52.663Z",
+  "exportedAt": "2026-12-17T12:15:16.683Z",
+  "sourceUpdatedAt": "2026-12-17T12:15:16.683Z",
   "windowDays": 400,
-  "cutoff": "2025-11-12T04:17:23.149Z",
+  "cutoff": "2025-11-12T12:14:43.408Z",
   "maxPerPlatform": 1500,
   "captionMaxChars": 220,
-  "count": 1724,
+  "count": 1723,
   "byPlatform": {
     "instagram": 858,
-    "facebook": 866
+    "facebook": 865
   },
   "posts": [
+    {
+      "sourceId": "18134436955842638",
+      "platform": "instagram",
+      "createdTime": "2026-12-17T09:00:51+00:00",
+      "message": "Oops kami kasi expose sikit la kan piece dari Brutti 🤭",
+      "permalink": "https://www.instagram.com/reel/DhCzpm1jEBK/",
+      "format": "video",
+      "views": 265,
+      "reach": 202,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 6,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
+      "thumbnailUrl": "meta/thumbs/instagram-18134436955842638.webp"
+    },
+    {
+      "sourceId": "115551686985879_1790652082912654",
+      "platform": "facebook",
+      "createdTime": "2026-12-17T09:00:42+00:00",
+      "message": "Oops kami kasi expose sikit la kan piece dari Brutti 🤭",
+      "permalink": "https://www.facebook.com/reel/1476485057393157/",
+      "format": "video",
+      "views": 125,
+      "reach": 95,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
+      "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1790652082912654.webp"
+    },
     {
       "sourceId": "18006995691010819",
       "platform": "instagram",
@@ -18,14 +52,14 @@
       "message": "Eunoia Kiosk 💙\n\nSenang mau bawa pigi outdoor event\n\nCombination white & blue colours yang fresh with round signage untuk logo. \n\nThank you Majlis Daerah Papar for trusting us!😍\n\nProduct details:\nSize: 4ft W x 2ft D x 8",
       "permalink": "https://www.instagram.com/p/DhCO-7-Sas_/",
       "format": "carousel_album",
-      "views": 46,
-      "reach": 15,
-      "reactions": 1,
+      "views": 216,
+      "reach": 98,
+      "reactions": 2,
       "comments": 0,
-      "shares": 0,
+      "shares": 1,
       "saves": 0,
-      "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "engagement": 3,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18006995691010819.webp"
     },
     {
@@ -35,14 +69,14 @@
       "message": "Eunoia Kiosk 💙\n\nSenang mau bawa pigi outdoor event\n\nCombination white & blue colours yang fresh with round signage untuk logo. \n\nThank you Majlis Daerah Papar for trusting us!😍\n\nProduct details:\nSize: 4ft W x 2ft D x 8",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1790423159602213",
       "format": "album",
-      "views": 1,
-      "reach": 1,
+      "views": 52,
+      "reach": 35,
       "reactions": 0,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1790423159602213.webp"
     },
     {
@@ -52,14 +86,14 @@
       "message": "❤️❤️❤️",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1790300942947768",
       "format": "link",
-      "views": 26,
-      "reach": 17,
-      "reactions": 0,
+      "views": 73,
+      "reach": 49,
+      "reactions": 2,
       "comments": 0,
       "shares": null,
       "saves": null,
-      "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00"
+      "engagement": 2,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00"
     },
     {
       "sourceId": "18000276639107427",
@@ -68,14 +102,14 @@
       "message": "Custom your furniture now with Brutti! ✨",
       "permalink": "https://www.instagram.com/reel/DhAO3AemhdS/",
       "format": "video",
-      "views": 285,
-      "reach": 212,
+      "views": 292,
+      "reach": 221,
       "reactions": 3,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18000276639107427.webp"
     },
     {
@@ -85,14 +119,14 @@
       "message": "Custom your furniture now with Brutti! ✨",
       "permalink": "https://www.facebook.com/reel/1906563270476082/",
       "format": "video",
-      "views": 280,
-      "reach": 227,
-      "reactions": 0,
+      "views": 303,
+      "reach": 240,
+      "reactions": 1,
       "comments": 0,
-      "shares": 1,
+      "shares": 2,
       "saves": null,
-      "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "engagement": 3,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1789481233029739.webp"
     },
     {
@@ -102,14 +136,14 @@
       "message": "Custom Sideboard has been delivered! \n\nSideboard yang dibikin guna pinewood & warna walnut with warm look🤎\n\nMemang ngam untuk simpan barang & bikin display di area dining room hihii \n\nProduct details:\nSize: 4ft W x 17in",
       "permalink": "https://www.instagram.com/p/Dg_qMBnhZoF/",
       "format": "carousel_album",
-      "views": 110,
-      "reach": 56,
+      "views": 122,
+      "reach": 61,
       "reactions": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18134976445859112.webp"
     },
     {
@@ -119,14 +153,14 @@
       "message": "Custom Sideboard has been delivered! \n\nSideboard yang dibikin guna pinewood & warna walnut with warm look🤎\n\nMemang ngam untuk simpan barang & bikin display di area dining room hihii \n\nProduct details:\nSize: 4ft W x 17in",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1789249876386208",
       "format": "album",
-      "views": 99,
-      "reach": 56,
+      "views": 112,
+      "reach": 65,
       "reactions": 3,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1789249876386208.webp"
     },
     {
@@ -143,7 +177,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17997500694119116.webp"
     },
     {
@@ -153,14 +187,14 @@
       "message": "Loft Bed for your little princess! 😍",
       "permalink": "https://www.facebook.com/reel/1948577379458052/",
       "format": "video",
-      "views": 156,
-      "reach": 127,
+      "views": 158,
+      "reach": 129,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1788250169819512.webp"
     },
     {
@@ -170,14 +204,14 @@
       "message": "Kelmarin Boss & Miss buat majlis kecilan dengan belanja Team makan-makan di Babaque Loklok Steamboat & Buffet. ✨\n\nMajlis untuk meraih rezeki yang Brutti dapat sepanjang tahun 2026 ni. \n\nSemoga rezeki kita makin murah, ur",
       "permalink": "https://www.instagram.com/p/Dg9FbcXHI0w/",
       "format": "carousel_album",
-      "views": 1033,
-      "reach": 484,
+      "views": 1054,
+      "reach": 489,
       "reactions": 27,
       "comments": 0,
       "shares": 2,
       "saves": 0,
       "engagement": 30,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18098350427194950.webp"
     },
     {
@@ -187,14 +221,14 @@
       "message": "Kelmarin Boss & Miss buat majlis kecilan dengan belanja Team makan-makan di Babaque Loklok Steamboat & Buffet. ✨\n\nMajlis untuk meraih rezeki yang Brutti dapat sepanjang tahun 2026 ni. \n\nSemoga rezeki kita makin murah, ur",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1788000389844490",
       "format": "album",
-      "views": 713,
-      "reach": 374,
+      "views": 720,
+      "reach": 377,
       "reactions": 8,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 9,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1788000389844490.webp"
     },
     {
@@ -204,14 +238,14 @@
       "message": "Custom Hot Wheels display!\n\nDesigned to keep every collection neat and beautifully showcased. ❤️\n\nThank you for trusting Brutti with your custom piece!✨",
       "permalink": "https://www.instagram.com/reel/Dg7ImexHANA/",
       "format": "video",
-      "views": 248,
-      "reach": 198,
+      "views": 250,
+      "reach": 200,
       "reactions": 4,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18186091879432942.webp"
     },
     {
@@ -221,14 +255,14 @@
       "message": "Custom Hot Wheels display!\n\nDesigned to keep every collection neat and beautifully showcased. ❤️\n\nThank you for trusting Brutti with your custom piece!✨",
       "permalink": "https://www.facebook.com/reel/4967706250129243/",
       "format": "video",
-      "views": 187,
-      "reach": 148,
+      "views": 190,
+      "reach": 150,
       "reactions": 6,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1786901236621072.webp"
     },
     {
@@ -238,14 +272,14 @@
       "message": "Hot Wheels collection pun deserve tempat display yang special kan! 😍\n\nCustom display ni bukan saja kasi koleksi jadi lebih kemas \n\nTapi lighting dalam bikin setiap model kereta jadi shining bila kasi display hihiii.\n\nBi",
       "permalink": "https://www.instagram.com/p/Dg6gmYgBaWS/",
       "format": "carousel_album",
-      "views": 400,
-      "reach": 168,
+      "views": 404,
+      "reach": 169,
       "reactions": 6,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18220732546358869.webp"
     },
     {
@@ -262,7 +296,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1786674436643752.webp"
     },
     {
@@ -272,14 +306,14 @@
       "message": "“A timeless gift, forever etched on wood” ❤️\n\nSimple & elegent engrave memento for youu\n\nBoleh custom ikut any design yang suitable as a gift ✨",
       "permalink": "https://www.instagram.com/reel/Dg4xsytia2L/",
       "format": "video",
-      "views": 468,
-      "reach": 322,
+      "views": 470,
+      "reach": 323,
       "reactions": 7,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18112490398944520.webp"
     },
     {
@@ -296,7 +330,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1785823076728888.webp"
     },
     {
@@ -307,13 +341,13 @@
       "permalink": "https://www.instagram.com/reel/Dg4gdymj_Uw/",
       "format": "video",
       "views": 285,
-      "reach": 197,
+      "reach": 198,
       "reactions": 4,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18398931781228014.webp"
     },
     {
@@ -330,7 +364,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1785683726742823.webp"
     },
     {
@@ -340,14 +374,14 @@
       "message": "Kabinet dengan classic look tapi still elegan?\n\nWalnut finishing ni ada charm dia sendiri 😍\n\nCabinet Display ni soundproof dengan soft closing door jadi buka tutup yang lebih smooth & tidak bising\n\nKaki cabinet pula dib",
       "permalink": "https://www.instagram.com/p/Dg37zSwQ2QN/",
       "format": "carousel_album",
-      "views": 155,
-      "reach": 85,
+      "views": 156,
+      "reach": 86,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18187626658441932.webp"
     },
     {
@@ -364,7 +398,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1785403523437510.webp"
     },
     {
@@ -375,13 +409,13 @@
       "permalink": "https://www.instagram.com/reel/Dg2M0GolMDj/",
       "format": "video",
       "views": 351,
-      "reach": 238,
+      "reach": 239,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18395958166226518.webp"
     },
     {
@@ -391,14 +425,14 @@
       "message": "Furniture harga dari serendah RM 50? \n\nSelagi stok masih ada! 🤭\n\nHanya di Brutti ✨",
       "permalink": "https://www.facebook.com/reel/2056671921696676/",
       "format": "video",
-      "views": 208,
-      "reach": 136,
+      "views": 209,
+      "reach": 137,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1784548170189712.webp"
     },
     {
@@ -415,7 +449,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123453121782456.webp"
     },
     {
@@ -432,7 +466,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1784421300202399.webp"
     },
     {
@@ -442,14 +476,14 @@
       "message": "Setiap ruang ada identiti tersendiri dan kali ni Brutti berpeluang jadi sebahagian daripada ruang di BERNAS. \n\nCustom Motive Facade combination vertical wooden slats dengan geometric patterns yang diinspirasikan daripada",
       "permalink": "https://www.instagram.com/p/Dg1XAlvzIam/",
       "format": "carousel_album",
-      "views": 189,
-      "reach": 71,
+      "views": 193,
+      "reach": 73,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18132384844850540.webp"
     },
     {
@@ -466,7 +500,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1784175606893635.webp"
     },
     {
@@ -476,14 +510,14 @@
       "message": "Info info Artisan kami tengah majokkk! 😤",
       "permalink": "https://www.instagram.com/reel/DgzW8zKidEt/",
       "format": "video",
-      "views": 1110,
-      "reach": 664,
+      "views": 1116,
+      "reach": 667,
       "reactions": 20,
       "comments": 0,
       "shares": 1,
       "saves": 1,
       "engagement": 22,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18165386836507329.webp"
     },
     {
@@ -500,7 +534,7 @@
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1783165960327933.webp"
     },
     {
@@ -510,14 +544,14 @@
       "message": "Something new for Le Doux Coffee! ☕\n\nMinggu ni memang straight posting pasal our hotselling Custom Mini Eunoia Kiosk \n\nTapi yang ni with personalised signage dengan identiti tersendiri.\n\nKiosk kicil begini memang ngam un",
       "permalink": "https://www.instagram.com/p/DgyyNd-zepP/",
       "format": "image",
-      "views": 373,
-      "reach": 200,
+      "views": 378,
+      "reach": 204,
       "reactions": 4,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18136156417687171.webp"
     },
     {
@@ -534,7 +568,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1782938767017319.webp"
     },
     {
@@ -551,7 +585,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18082021766755990.webp"
     },
     {
@@ -568,7 +602,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1781914403786422.webp"
     },
     {
@@ -578,14 +612,14 @@
       "message": "A little kiosk with its own character. ✨\n\nClient request Mini Eunoia Kiosk dengan frame siap ada LED light & juga hole untuk letak payung\n\nSaiz yang sangat compact & senang mau bawa pigi event, pop-up atau weekend market",
       "permalink": "https://www.instagram.com/p/DgwNallh0VN/",
       "format": "image",
-      "views": 256,
-      "reach": 137,
+      "views": 257,
+      "reach": 138,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17945432400390883.webp"
     },
     {
@@ -602,7 +636,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1781676717143524.webp"
     },
     {
@@ -612,14 +646,14 @@
       "message": "Dengan sedikit usaha dan kreativiti,  pallet boleh jadi sesuatu yang baru.\n\nThat’s what Brutti has been working on all this while.\n\nThrough our upcycling journey, we have repurposed over 67 tonnes of pallet wood, equival",
       "permalink": "https://www.instagram.com/p/DguNQ-LnVHn/",
       "format": "carousel_album",
-      "views": 669,
-      "reach": 280,
+      "views": 674,
+      "reach": 284,
       "reactions": 39,
       "comments": 6,
       "shares": 0,
       "saves": 0,
       "engagement": 45,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17970915384206733.webp"
     },
     {
@@ -629,14 +663,14 @@
       "message": "Dengan sedikit usaha dan kreativiti,  pallet boleh jadi sesuatu yang baru.\n\nThat’s what Brutti has been working on all this while.\n\nThrough our upcycling journey, we have repurposed over 67 tonnes of pallet wood, equival",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1780703447240851",
       "format": "album",
-      "views": 2848,
+      "views": 2850,
       "reach": 1670,
       "reactions": 66,
       "comments": 11,
       "shares": 1,
       "saves": null,
       "engagement": 78,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1780703447240851.webp"
     },
     {
@@ -653,7 +687,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 41,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18134398868481296.webp"
     },
     {
@@ -670,7 +704,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1780458177265378.webp"
     },
     {
@@ -687,7 +721,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18085711865418550.webp"
     },
     {
@@ -704,7 +738,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1779472064030656.webp"
     },
     {
@@ -714,14 +748,14 @@
       "message": "Siapa sangka idea kecil yang bermula di belakang rumah masa PKP\n\nDan untuk penutup bagi tahun 2026 yang indah ini,\n\nBrutti dapat feature dalam The Edge Malaysia! ✨\n\nWe're so happy dan bersyukur sebab cerita kami pasal ub",
       "permalink": "https://www.instagram.com/p/DgrD1DAI6jX/",
       "format": "carousel_album",
-      "views": 453,
+      "views": 454,
       "reach": 204,
       "reactions": 15,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 16,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17927498835226085.webp"
     },
     {
@@ -731,14 +765,14 @@
       "message": "Siapa sangka idea kecil yang bermula di belakang rumah masa PKP\n\nDan untuk penutup bagi tahun 2026 yang indah ini,\n\nBrutti dapat feature dalam The Edge Malaysia! ✨\n\nWe're so happy dan bersyukur sebab cerita kami pasal ub",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1779211264056736",
       "format": "album",
-      "views": 653,
-      "reach": 280,
+      "views": 654,
+      "reach": 281,
       "reactions": 8,
       "comments": 0,
       "shares": 3,
       "saves": null,
       "engagement": 11,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1779211264056736.webp"
     },
     {
@@ -748,14 +782,14 @@
       "message": "Pastry Rack for RND goes well! ✨\n\nDengan cat dan assemble ja,\n\nYou are giving furniture a second life!\n\nAda furniture yang kamu mau refurbish atau RND pun boleh ja k! 😉",
       "permalink": "https://www.instagram.com/reel/DgpDxyPgaP5/",
       "format": "video",
-      "views": 148,
-      "reach": 114,
+      "views": 149,
+      "reach": 116,
       "reactions": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117688784612014.webp"
     },
     {
@@ -772,7 +806,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1778203684157494.webp"
     },
     {
@@ -789,7 +823,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18080204417780251.webp"
     },
     {
@@ -806,7 +840,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1777939890850540.webp"
     },
     {
@@ -816,14 +850,14 @@
       "message": "Dari malam ke subuh Team Artisan hustle refurbish kiosk Chunk & Dunk \n\nAND IT IS ALL WORTH IT to see all the smiles after hardwork!\n\nFor their upcoming big special event since Chunk & Dunk akan jadi sponsor untuk Konsert",
       "permalink": "https://www.instagram.com/p/DgmwCLZIv0H/",
       "format": "carousel_album",
-      "views": 3577,
-      "reach": 1533,
-      "reactions": 77,
+      "views": 3586,
+      "reach": 1535,
+      "reactions": 78,
       "comments": 0,
       "shares": 1,
       "saves": 1,
-      "engagement": 80,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "engagement": 81,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18000274671026145.webp"
     },
     {
@@ -840,7 +874,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 29,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1777075114270351.webp"
     },
     {
@@ -857,7 +891,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18139465390747169.webp"
     },
     {
@@ -871,10 +905,10 @@
       "reach": 217,
       "reactions": 3,
       "comments": 0,
-      "shares": 1,
+      "shares": 2,
       "saves": null,
-      "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "engagement": 5,
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1776939904283872.webp"
     },
     {
@@ -891,7 +925,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18119230157597339.webp"
     },
     {
@@ -908,7 +942,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1776672084310654.webp"
     },
     {
@@ -925,7 +959,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18124303456956584.webp"
     },
     {
@@ -942,7 +976,7 @@
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775832271061302.webp"
     },
     {
@@ -952,14 +986,14 @@
       "message": "Clearance Sale Extended! 🎉\n\nHarga bermula RM50 saja untuk piece yang masih ada.\n\nStok memang terhad jadi first come, first serve\n\nJangan lepaskan peluang ni sebelum habis ✨",
       "permalink": "https://www.instagram.com/p/Dgj6Ed4v-5T/",
       "format": "carousel_album",
-      "views": 483,
+      "views": 487,
       "reach": 204,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123966652995634.webp"
     },
     {
@@ -976,7 +1010,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775709224406940.webp"
     },
     {
@@ -993,7 +1027,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17982897087146648.webp"
     },
     {
@@ -1010,7 +1044,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1775457421098787.webp"
     },
     {
@@ -1027,7 +1061,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18360946912174009.webp"
     },
     {
@@ -1037,14 +1071,14 @@
       "message": "Sisa kayu bukan sekadar sampah tapi boleh jadi sesuatu yang bernilai.❤\n\nInilah yang Team kami share di Booth Wood Waste during the SHE Week 2026 (Safety, Health, Environment) di SK Nexilis KKIP \n\nTeam share dengan pekerj",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1774495644528298",
       "format": "album",
-      "views": 311,
-      "reach": 164,
+      "views": 312,
+      "reach": 165,
       "reactions": 6,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1774495644528298.webp"
     },
     {
@@ -1061,7 +1095,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18614719390071611.webp"
     },
     {
@@ -1078,7 +1112,7 @@
       "shares": 4,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1774255591218970.webp"
     },
     {
@@ -1095,7 +1129,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 15,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18162225532445567.webp"
     },
     {
@@ -1112,7 +1146,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1773340474643815.webp"
     },
     {
@@ -1129,7 +1163,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18505121554104469.webp"
     },
     {
@@ -1146,7 +1180,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1773090524668810.webp"
     },
     {
@@ -1163,7 +1197,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1772196511424878.webp"
     },
     {
@@ -1180,7 +1214,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123477742752425.webp"
     },
     {
@@ -1197,7 +1231,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18130926557485057.webp"
     },
     {
@@ -1214,7 +1248,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1771894654788397.webp"
     },
     {
@@ -1231,7 +1265,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18232115782329579.webp"
     },
     {
@@ -1241,14 +1275,14 @@
       "message": "Playful Loft Bed for kids! ❤️\n\nImagine having vacation with the families \n\nDengan space yang menarik dengan design loft bed yang multifunctional! ✨\n\nWith sliding playground to create a comfortable space where rest, play ",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1770928408218355",
       "format": "album",
-      "views": 218,
+      "views": 219,
       "reach": 118,
       "reactions": 3,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1770928408218355.webp"
     },
     {
@@ -1265,7 +1299,7 @@
       "shares": 3,
       "saves": 1,
       "engagement": 37,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18105003995385760.webp"
     },
     {
@@ -1282,7 +1316,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 11,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1770675708243625.webp"
     },
     {
@@ -1299,7 +1333,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18121246484277583.webp"
     },
     {
@@ -1316,7 +1350,7 @@
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1769717091672820.webp"
     },
     {
@@ -1326,14 +1360,14 @@
       "message": "Bunk bed selebar 16 kaki dari from end to end? 😍\n\nAda yang dari lantai sampai ke siling with slide.\n\nMau custome warna? BOLEHHHHH ikut citarasa masing-masing!❤\n\nKalau kamurang, mau bunk bed gaya yang mana?",
       "permalink": "https://www.instagram.com/p/DgWdd_IBO4l/",
       "format": "carousel_album",
-      "views": 332,
-      "reach": 140,
+      "views": 333,
+      "reach": 141,
       "reactions": 2,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17918452527282055.webp"
     },
     {
@@ -1350,7 +1384,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1769487138362482.webp"
     },
     {
@@ -1360,14 +1394,14 @@
       "message": "Bila kau datang pigi Open Day niat mau tengok-tengok ja\n\nTapi balik bawa perabot baru 😆",
       "permalink": "https://www.instagram.com/reel/DgUvnteiWH5/",
       "format": "video",
-      "views": 318,
-      "reach": 215,
+      "views": 319,
+      "reach": 216,
       "reactions": 5,
       "comments": 0,
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18187811794425102.webp"
     },
     {
@@ -1384,7 +1418,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768705205107342.webp"
     },
     {
@@ -1401,7 +1435,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18583400608078538.webp"
     },
     {
@@ -1418,7 +1452,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768572845120578.webp"
     },
     {
@@ -1435,7 +1469,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17881860006562867.webp"
     },
     {
@@ -1452,7 +1486,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1768334281811101.webp"
     },
     {
@@ -1469,7 +1503,7 @@
       "shares": 7,
       "saves": 2,
       "engagement": 63,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18083961029385145.webp"
     },
     {
@@ -1479,14 +1513,14 @@
       "message": "“It started small, it dreamed big..” ❤️\n\nSpecial thanks to UiTM Sabah Kampus Kota Kinabalu especially for Bachelor of Science in Tourism Management (Hons.) HM261 students\n\nFor inviting us, Mr. Lukman Awaluddin & Mdm. Sit",
       "permalink": "https://www.facebook.com/reel/1622121572435421/",
       "format": "video",
-      "views": 281,
-      "reach": 211,
+      "views": 284,
+      "reach": 213,
       "reactions": 5,
       "comments": 0,
       "shares": 2,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767428455235017.webp"
     },
     {
@@ -1503,7 +1537,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18132074425910026.webp"
     },
     {
@@ -1520,7 +1554,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767184801926049.webp"
     },
     {
@@ -1537,7 +1571,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17930048697206101.webp"
     },
     {
@@ -1554,7 +1588,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1767020195275843.webp"
     },
     {
@@ -1571,7 +1605,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18063434888812635.webp"
     },
     {
@@ -1588,7 +1622,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1766217025356160.webp"
     },
     {
@@ -1605,7 +1639,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17934535434424436.webp"
     },
     {
@@ -1622,7 +1656,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1765968115381051.webp"
     },
     {
@@ -1639,7 +1673,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18149382547589438.webp"
     },
     {
@@ -1656,7 +1690,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1765131088798087.webp"
     },
     {
@@ -1673,7 +1707,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18103409915078374.webp"
     },
     {
@@ -1683,14 +1717,14 @@
       "message": "Ada perabot rosak di rumah tapi sayang mau buang? 🥹\n\nJum bawa pigi Brutti Open Day untuk Repair Sama-Sama nanti! 😍\n\n📅 Tarikh: Sabtu, 28 November 2026�\n⏰ Masa: 9:00 AM – 2:00 PM�\n📍 Tempat: Kilang 5, Taman Industri Per",
       "permalink": "https://www.facebook.com/reel/1078599958526998/",
       "format": "video",
-      "views": 369,
+      "views": 370,
       "reach": 281,
       "reactions": 2,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1764995672144962.webp"
     },
     {
@@ -1707,7 +1741,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18123964742058121.webp"
     },
     {
@@ -1724,7 +1758,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1764756835502179.webp"
     },
     {
@@ -1741,7 +1775,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17985895401129009.webp"
     },
     {
@@ -1758,7 +1792,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1763748822269647.webp"
     },
     {
@@ -1775,7 +1809,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17932730583426166.webp"
     },
     {
@@ -1792,7 +1826,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1763513262293203.webp"
     },
     {
@@ -1809,7 +1843,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17969227323212712.webp"
     },
     {
@@ -1826,7 +1860,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1762587952385734.webp"
     },
     {
@@ -1843,7 +1877,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18102443918455241.webp"
     },
     {
@@ -1860,7 +1894,7 @@
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1762320999079096.webp"
     },
     {
@@ -1877,7 +1911,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18110478539205258.webp"
     },
     {
@@ -1894,7 +1928,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1761351975842665.webp"
     },
     {
@@ -1911,7 +1945,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18126746428931779.webp"
     },
     {
@@ -1928,7 +1962,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1761116012532928.webp"
     },
     {
@@ -1945,7 +1979,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 8,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18107259170033367.webp"
     },
     {
@@ -1962,7 +1996,7 @@
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1760338289277367.webp"
     },
     {
@@ -1979,7 +2013,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18426518302152840.webp"
     },
     {
@@ -1996,7 +2030,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1760202405957622.webp"
     },
     {
@@ -2013,7 +2047,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 12,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18078327050772692.webp"
     },
     {
@@ -2030,7 +2064,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759957575982105.webp"
     },
     {
@@ -2047,7 +2081,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18084748181411099.webp"
     },
     {
@@ -2064,7 +2098,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759168876060975.webp"
     },
     {
@@ -2081,7 +2115,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18173389393467898.webp"
     },
     {
@@ -2098,7 +2132,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1759037342740795.webp"
     },
     {
@@ -2115,7 +2149,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17915331660483861.webp"
     },
     {
@@ -2132,7 +2166,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1758800216097841.webp"
     },
     {
@@ -2149,7 +2183,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18054584873820995.webp"
     },
     {
@@ -2166,7 +2200,7 @@
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1757841762860353.webp"
     },
     {
@@ -2183,7 +2217,7 @@
       "shares": 3,
       "saves": 1,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18175446067461074.webp"
     },
     {
@@ -2200,7 +2234,7 @@
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1757593016218561.webp"
     },
     {
@@ -2217,7 +2251,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18171350935481051.webp"
     },
     {
@@ -2234,7 +2268,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1756647219646474.webp"
     },
     {
@@ -2251,7 +2285,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18135997483685091.webp"
     },
     {
@@ -2268,7 +2302,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1756310006346862.webp"
     },
     {
@@ -2285,7 +2319,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00"
+      "syncedAt": "2026-12-17T12:14:43.408+00:00"
     },
     {
       "sourceId": "18347338300287898",
@@ -2301,7 +2335,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18347338300287898.webp"
     },
     {
@@ -2318,7 +2352,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755359929775203.webp"
     },
     {
@@ -2335,7 +2369,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18132219865876322.webp"
     },
     {
@@ -2352,7 +2386,7 @@
       "shares": null,
       "saves": null,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755256849785511.webp"
     },
     {
@@ -2369,7 +2403,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 19,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18100353272396821.webp"
     },
     {
@@ -2386,7 +2420,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 8,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1755143546463508.webp"
     },
     {
@@ -2403,7 +2437,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 18,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17930963541427609.webp"
     },
     {
@@ -2420,7 +2454,7 @@
       "shares": null,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1754097163234813.webp"
     },
     {
@@ -2453,7 +2487,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17993847639080600.webp"
     },
     {
@@ -2470,7 +2504,7 @@
       "shares": null,
       "saves": null,
       "engagement": 22,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1753787073265822.webp"
     },
     {
@@ -2487,7 +2521,7 @@
       "shares": 1,
       "saves": 1,
       "engagement": 34,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18385594258238260.webp"
     },
     {
@@ -2504,7 +2538,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1752682670042929.webp"
     },
     {
@@ -2521,7 +2555,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18121598809953928.webp"
     },
     {
@@ -2538,7 +2572,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1752422596735603.webp"
     },
     {
@@ -2555,7 +2589,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 24,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18080281307723133.webp"
     },
     {
@@ -2572,7 +2606,7 @@
       "shares": null,
       "saves": null,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751488943495635.webp"
     },
     {
@@ -2589,7 +2623,7 @@
       "shares": 1,
       "saves": 1,
       "engagement": 19,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18436439986150544.webp"
     },
     {
@@ -2606,7 +2640,7 @@
       "shares": null,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751342526843610.webp"
     },
     {
@@ -2623,7 +2657,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18181468243453215.webp"
     },
     {
@@ -2640,7 +2674,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1751088026869060.webp"
     },
     {
@@ -2657,7 +2691,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18085663253531196.webp"
     },
     {
@@ -2674,7 +2708,7 @@
       "shares": null,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1750270276950835.webp"
     },
     {
@@ -2691,7 +2725,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 12,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18111175922627850.webp"
     },
     {
@@ -2701,14 +2735,14 @@
       "message": "Every pallet yang Team recycle bukan ja jadi produk baru tapi juga opportunity untuk anak muda dan komuniti kita. ✨\n\nSebanyak 10,340 kg dikumpul setakat ni untuk KitarKayu\n\nThankyouuuu SK Nexilis for the trust & collabor",
       "permalink": "https://www.facebook.com/1666440448667152/posts/1750116063632923",
       "format": "photo",
-      "views": 1483,
-      "reach": 953,
+      "views": 1484,
+      "reach": 955,
       "reactions": 13,
       "comments": 0,
       "shares": 1,
       "saves": null,
       "engagement": 14,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1750116063632923.webp"
     },
     {
@@ -2725,7 +2759,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 9,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18111345953216830.webp"
     },
     {
@@ -2742,7 +2776,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1749850876992775.webp"
     },
     {
@@ -2759,7 +2793,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18124252826285528.webp"
     },
     {
@@ -2776,7 +2810,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1748781210433075.webp"
     },
     {
@@ -2793,7 +2827,7 @@
       "shares": 2,
       "saves": 1,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18119389084995472.webp"
     },
     {
@@ -2810,7 +2844,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1748486653795864.webp"
     },
     {
@@ -2827,7 +2861,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18185256796454684.webp"
     },
     {
@@ -2844,7 +2878,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1747488167229046.webp"
     },
     {
@@ -2861,7 +2895,7 @@
       "shares": 0,
       "saves": 1,
       "engagement": 9,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18163406863503128.webp"
     },
     {
@@ -2878,7 +2912,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1747227067255156.webp"
     },
     {
@@ -2895,7 +2929,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18027199121876363.webp"
     },
     {
@@ -2912,7 +2946,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1746219177355945.webp"
     },
     {
@@ -2929,7 +2963,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 14,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17925886161216201.webp"
     },
     {
@@ -2946,7 +2980,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 10,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1745954130715783.webp"
     },
     {
@@ -2963,7 +2997,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18472958347143364.webp"
     },
     {
@@ -2980,7 +3014,7 @@
       "shares": null,
       "saves": null,
       "engagement": 13,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1744968080814388.webp"
     },
     {
@@ -2997,7 +3031,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17955262404339192.webp"
     },
     {
@@ -3014,7 +3048,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1744730587504804.webp"
     },
     {
@@ -3031,7 +3065,7 @@
       "shares": 2,
       "saves": 0,
       "engagement": 18,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17916613992517472.webp"
     },
     {
@@ -3048,7 +3082,7 @@
       "shares": 5,
       "saves": null,
       "engagement": 9,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1743793117598551.webp"
     },
     {
@@ -3065,7 +3099,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 0,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18099368000429125.webp"
     },
     {
@@ -3082,7 +3116,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1743548190956377.webp"
     },
     {
@@ -3099,7 +3133,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18116243831171358.webp"
     },
     {
@@ -3116,7 +3150,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742702421040954.webp"
     },
     {
@@ -3133,7 +3167,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17997536084843285.webp"
     },
     {
@@ -3150,7 +3184,7 @@
       "shares": null,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742555271055669.webp"
     },
     {
@@ -3167,7 +3201,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18154992940555797.webp"
     },
     {
@@ -3184,7 +3218,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1742300771081119.webp"
     },
     {
@@ -3201,7 +3235,7 @@
       "shares": null,
       "saves": null,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741541564490373.webp"
     },
     {
@@ -3218,7 +3252,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18031344191691802.webp"
     },
     {
@@ -3235,7 +3269,7 @@
       "shares": null,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741412687836594.webp"
     },
     {
@@ -3252,7 +3286,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 7,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18375165745246465.webp"
     },
     {
@@ -3269,7 +3303,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1741181324526397.webp"
     },
     {
@@ -3286,7 +3320,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18099828650430082.webp"
     },
     {
@@ -3303,7 +3337,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1740225601288636.webp"
     },
     {
@@ -3320,7 +3354,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 11,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117736763027245.webp"
     },
     {
@@ -3337,7 +3371,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 6,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1739982671312929.webp"
     },
     {
@@ -3354,7 +3388,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 5,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17934814338413914.webp"
     },
     {
@@ -3371,7 +3405,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1739064491404747.webp"
     },
     {
@@ -3388,7 +3422,7 @@
       "shares": 1,
       "saves": 0,
       "engagement": 48,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-17989658186884305.webp"
     },
     {
@@ -3405,7 +3439,7 @@
       "shares": 2,
       "saves": null,
       "engagement": 17,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1738832401427956.webp"
     },
     {
@@ -3422,7 +3456,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 4,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18118817621118234.webp"
     },
     {
@@ -3439,7 +3473,7 @@
       "shares": null,
       "saves": null,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1737922998185563.webp"
     },
     {
@@ -3456,7 +3490,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 3,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18197794957385695.webp"
     },
     {
@@ -3473,7 +3507,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1737691651542031.webp"
     },
     {
@@ -3490,7 +3524,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18117011069149330.webp"
     },
     {
@@ -3507,7 +3541,7 @@
       "shares": 9,
       "saves": null,
       "engagement": 14,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1736801731631023.webp"
     },
     {
@@ -3524,7 +3558,7 @@
       "shares": 0,
       "saves": 0,
       "engagement": 2,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/instagram-18183723298429332.webp"
     },
     {
@@ -3541,7 +3575,7 @@
       "shares": 1,
       "saves": null,
       "engagement": 1,
-      "syncedAt": "2026-12-17T04:17:23.149+00:00",
+      "syncedAt": "2026-12-17T12:14:43.408+00:00",
       "thumbnailUrl": "meta/thumbs/facebook-115551686985879_1736578941653302.webp"
     },
     {
@@ -27819,54 +27853,6 @@
       "saves": 0,
       "engagement": 15,
       "syncedAt": "2026-11-20T23:54:30.950Z"
-    },
-    {
-      "sourceId": "115551686985879_1413086040669262",
-      "platform": "facebook",
-      "createdTime": "2025-11-12T12:13:33+00:00",
-      "message": "Bila supervisor cuti 😅\n\nTapi ada kerja yang nda tahu macam mana mahu solve, \n\nso terpaksa la ikut instruction video call HAHAHA\n\nsebab sekarang protege sibuk buat 1 pieces yang belum pernah keluar, tengah R&D gitu. \n\nCan",
-      "permalink": "https://www.facebook.com/reel/1800258517290642/",
-      "format": "video",
-      "views": 697,
-      "reach": 507,
-      "reactions": 3,
-      "comments": 0,
-      "shares": null,
-      "saves": null,
-      "engagement": 3,
-      "syncedAt": "2026-11-19T23:52:09.941Z"
-    },
-    {
-      "sourceId": "18057442316642429",
-      "platform": "instagram",
-      "createdTime": "2025-11-12T06:31:24+00:00",
-      "message": "Backdrop Tolungku\n\nArtisan? Machinist Ming laaa 😍\n\nClient order dua size Tolungku kecik & besar. \n\nKalau mahu buat deco atau backdrop bergambar, memang kiut! \n\nPastu yang lagi siok, pieces ni foldable,\n\nsenang angkut pig",
-      "permalink": "https://www.instagram.com/p/DQ8knZTk59P/",
-      "format": "image",
-      "views": 541,
-      "reach": 93,
-      "reactions": 2,
-      "comments": 1,
-      "shares": 0,
-      "saves": 0,
-      "engagement": 3,
-      "syncedAt": "2026-11-20T23:54:31.645Z"
-    },
-    {
-      "sourceId": "115551686985879_1412878727356660",
-      "platform": "facebook",
-      "createdTime": "2025-11-12T06:31:21+00:00",
-      "message": "Backdrop Tolungku\n\nArtisan? Machinist Ming laaa 😍\n\nClient order dua size Tolungku kecik & besar. \n\nKalau mahu buat deco atau backdrop bergambar, memang kiut! \n\nPastu yang lagi siok, pieces ni foldable,\n\nsenang angkut pig",
-      "permalink": "https://www.facebook.com/1666440448667152/posts/1412878727356660",
-      "format": "photo",
-      "views": 233,
-      "reach": 165,
-      "reactions": 1,
-      "comments": 0,
-      "shares": null,
-      "saves": null,
-      "engagement": 1,
-      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
