@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-17T21:43:23.795Z",
+  "exportedAt": "2026-12-18T11:53:41.415Z",
   "year": 2025,
-  "count": 1738,
+  "count": 1742,
   "byPlatform": {
-    "facebook": 866,
-    "instagram": 872
+    "facebook": 868,
+    "instagram": 874
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27815,6 +27815,70 @@
       "saves": 0,
       "engagement": 15,
       "syncedAt": "2026-11-20T23:54:30.950Z"
+    },
+    {
+      "sourceId": "115551686985879_1413663027278230",
+      "platform": "facebook",
+      "createdTime": "2025-11-13T04:02:37+00:00",
+      "message": "Clearances Sales!\n\nBa siapa jauh, mari dekat! \n\nYang dekat, jom beli cepat hahaha 😆\n\nKami masih lanjutkan Clearances Sales hingga 70% off!\n\nMasih ada few pieces yang kamu boleh buli pilih-pilih 😉\n\nHarga masih boleh nego,",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1413663027278230",
+      "format": "photo",
+      "views": 181,
+      "reach": 116,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18432470245100150",
+      "platform": "instagram",
+      "createdTime": "2025-11-13T04:02:40+00:00",
+      "message": "Clearances Sales!\n\nBa siapa jauh, mari dekat! \n\nYang dekat, jom beli cepat hahaha 😆\n\nKami masih lanjutkan Clearances Sales hingga 70% off!\n\nMasih ada few pieces yang kamu boleh buli pilih-pilih 😉\n\nHarga masih boleh nego,",
+      "permalink": "https://www.instagram.com/p/DQ-4Y7CE5gB/",
+      "format": "image",
+      "views": 594,
+      "reach": 120,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 0,
+      "syncedAt": "2026-11-20T23:54:30.069Z"
+    },
+    {
+      "sourceId": "115551686985879_1413840203927179",
+      "platform": "facebook",
+      "createdTime": "2025-11-13T09:25:36+00:00",
+      "message": "Brutti Clearance Sales Up to 70% OFF\n\nWe’ve extended our clearance sales as you guys wished! 😍\n\nCheck out the pieces that are still available 👀\n\nYou can book online, or if you prefer, \n\ncome visit our factory to have a l",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1413840203927179",
+      "format": "album",
+      "views": 295,
+      "reach": 157,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18539308648057833",
+      "platform": "instagram",
+      "createdTime": "2025-11-13T09:25:43+00:00",
+      "message": "Brutti Clearance Sales Up to 70% OFF\n\nWe’ve extended our clearance sales as you guys wished! 😍\n\nCheck out the pieces that are still available 👀\n\nYou can book online, or if you prefer, \n\ncome visit our factory to have a l",
+      "permalink": "https://www.instagram.com/p/DQ_dXKQE0yM/",
+      "format": "carousel_album",
+      "views": 591,
+      "reach": 102,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:54:29.344Z"
     }
   ]
 }
