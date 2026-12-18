@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-18T11:53:41.415Z",
+  "exportedAt": "2026-12-18T17:16:53.061Z",
   "year": 2025,
-  "count": 1742,
+  "count": 1744,
   "byPlatform": {
-    "facebook": 868,
-    "instagram": 874
+    "facebook": 869,
+    "instagram": 875
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27879,6 +27879,38 @@
       "saves": 0,
       "engagement": 2,
       "syncedAt": "2026-11-20T23:54:29.344Z"
+    },
+    {
+      "sourceId": "115551686985879_1413981950579671",
+      "platform": "facebook",
+      "createdTime": "2025-11-13T12:57:42+00:00",
+      "message": "Bila Protege Gen Z 😎\n\nKalau kerja sama Gen Z ni paling santai kena marah pun \n\nsempat lagi velocity bah 🤣\n\nAdidih~\n\nOh ya, macam min bilang, diorang tengah hustle siapkan \n\nnew pieces yang Brutti bakal keluarkan 🔥\n\nSudah",
+      "permalink": "https://www.facebook.com/reel/1476558730079430/",
+      "format": "video",
+      "views": 340,
+      "reach": 269,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18109101196609828",
+      "platform": "instagram",
+      "createdTime": "2025-11-13T12:59:51+00:00",
+      "message": "Bila Protege Gen Z 😎\n\nKalau kerja sama Gen Z ni paling santai kena marah pun \n\nsempat lagi velocity bah 🤣\n\nAdidih~\n\nOh ya, macam min bilang, diorang tengah hustle siapkan \n\nnew pieces yang Brutti bakal keluarkan 🔥\n\nSudah",
+      "permalink": "https://www.instagram.com/reel/DQ_1pEtE5y_/",
+      "format": "video",
+      "views": 442,
+      "reach": 288,
+      "reactions": 4,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 4,
+      "syncedAt": "2026-11-20T23:54:27.946Z"
     }
   ]
 }
