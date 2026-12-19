@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-19T11:23:34.540Z",
+  "exportedAt": "2026-12-19T16:26:13.374Z",
   "year": 2025,
-  "count": 1748,
+  "count": 1750,
   "byPlatform": {
-    "facebook": 871,
-    "instagram": 877
+    "facebook": 872,
+    "instagram": 878
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27975,6 +27975,38 @@
       "saves": 0,
       "engagement": 11,
       "syncedAt": "2026-11-20T23:54:25.569Z"
+    },
+    {
+      "sourceId": "115551686985879_1414788750498991",
+      "platform": "facebook",
+      "createdTime": "2025-11-14T12:04:49+00:00",
+      "message": "Tendang guna kain sarung?!\n\nMantap la Wan, apa ja kau nda boleh bikin oh hahahah \n\nSampai boleh tendang tinggi begitu \n\nsambil pakai kain sarung pun cun-cun!\n\nSampai pen pun bergerak sekali power betul 🤣\n\nNdak bah~\n\nBtw ",
+      "permalink": "https://www.facebook.com/reel/24980936091526776/",
+      "format": "video",
+      "views": 618,
+      "reach": 500,
+      "reactions": 4,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17885645106399767",
+      "platform": "instagram",
+      "createdTime": "2025-11-14T12:06:21+00:00",
+      "message": "Tendang guna kain sarung?!\n\nMantap la Wan, apa ja kau nda boleh bikin oh hahahah \n\nSampai boleh tendang tinggi begitu \n\nsambil pakai kain sarung pun cun-cun!\n\nSampai pen pun bergerak sekali power betul 🤣\n\nNdak bah~\n\nBtw ",
+      "permalink": "https://www.instagram.com/reel/DRCUYZ5EwTN/",
+      "format": "video",
+      "views": 591,
+      "reach": 402,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:24.557Z"
     }
   ]
 }
