@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-18T17:16:53.061Z",
+  "exportedAt": "2026-12-19T11:23:34.540Z",
   "year": 2025,
-  "count": 1744,
+  "count": 1748,
   "byPlatform": {
-    "facebook": 869,
-    "instagram": 875
+    "facebook": 871,
+    "instagram": 877
   },
   "captionMaxChars": 220,
   "posts": [
@@ -27911,6 +27911,70 @@
       "saves": 0,
       "engagement": 4,
       "syncedAt": "2026-11-20T23:54:27.946Z"
+    },
+    {
+      "sourceId": "115551686985879_1414540997190433",
+      "platform": "facebook",
+      "createdTime": "2025-11-14T04:40:26+00:00",
+      "message": "Special Gift dari Supervisor Ming \n\nuntuk Internnya, Nicol 🎁\n\nSi Ming ni stealth mode betul senyap-senyap dia buat, \n\nsekali Nicol datang kerja terus boom, surprise momento terus ✨\n\nJenis gift macam ni memang next level.",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1414540997190433",
+      "format": "album",
+      "views": 183,
+      "reach": 101,
+      "reactions": 2,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 2,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18081289598032444",
+      "platform": "instagram",
+      "createdTime": "2025-11-14T04:40:30+00:00",
+      "message": "Special Gift dari Supervisor Ming \n\nuntuk Internnya, Nicol 🎁\n\nSi Ming ni stealth mode betul senyap-senyap dia buat, \n\nsekali Nicol datang kerja terus boom, surprise momento terus ✨\n\nJenis gift macam ni memang next level.",
+      "permalink": "https://www.instagram.com/p/DRBhg9bk1Ar/",
+      "format": "carousel_album",
+      "views": 640,
+      "reach": 127,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T23:54:26.864Z"
+    },
+    {
+      "sourceId": "115551686985879_1414748600503006",
+      "platform": "facebook",
+      "createdTime": "2025-11-14T10:59:23+00:00",
+      "message": "Special Gift from Supervisor Ming\n\nfor his intern, Nicol 🎁✨\n\nMing, this guy went full sneaky mode.\n\nQuietly planned everything,\n\nthen the moment Nicol walked into work \n\nBOOM, surprise momento attack 😭💥\n\nGifts like this?",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1414748600503006",
+      "format": "photo",
+      "views": 186,
+      "reach": 126,
+      "reactions": 2,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 2,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17842346667619354",
+      "platform": "instagram",
+      "createdTime": "2025-11-14T10:59:27+00:00",
+      "message": "Special Gift from Supervisor Ming\n\nfor his intern, Nicol 🎁✨\n\nMing, this guy went full sneaky mode.\n\nQuietly planned everything,\n\nthen the moment Nicol walked into work \n\nBOOM, surprise momento attack 😭💥\n\nGifts like this?",
+      "permalink": "https://www.instagram.com/p/DRCM4aaE6D_/",
+      "format": "image",
+      "views": 730,
+      "reach": 179,
+      "reactions": 10,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 11,
+      "syncedAt": "2026-11-20T23:54:25.569Z"
     }
   ]
 }
