@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-20T03:15:44.964Z",
+  "exportedAt": "2026-12-20T11:30:07.626Z",
   "year": 2025,
-  "count": 1752,
+  "count": 1754,
   "byPlatform": {
-    "facebook": 873,
-    "instagram": 879
+    "facebook": 874,
+    "instagram": 880
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28039,6 +28039,38 @@
       "saves": 0,
       "engagement": 0,
       "syncedAt": "2026-11-20T23:54:23.755Z"
+    },
+    {
+      "sourceId": "115551686985879_1415532767091256",
+      "platform": "facebook",
+      "createdTime": "2025-11-15T10:18:31+00:00",
+      "message": "Kiosk Dumowongi ?!\n\nYa, kiosk Dumowongi tapi saiz dia ada gemuk sikiiiit dari biasa 😆\n\nKalini client request custom size\n\nbiar ngam untuk taruh barang-barang jualan diorang \n\nTapi macam biasa, foldable is a must.\n\nWalaup",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1415532767091256",
+      "format": "album",
+      "views": 214,
+      "reach": 138,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 2,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17939883093090240",
+      "platform": "instagram",
+      "createdTime": "2025-11-15T10:18:34+00:00",
+      "message": "Kiosk Dumowongi ?!\n\nYa, kiosk Dumowongi tapi saiz dia ada gemuk sikiiiit dari biasa 😆\n\nKalini client request custom size\n\nbiar ngam untuk taruh barang-barang jualan diorang \n\nTapi macam biasa, foldable is a must.\n\nWalaup",
+      "permalink": "https://www.instagram.com/p/DREtAA3k8Ks/",
+      "format": "carousel_album",
+      "views": 557,
+      "reach": 97,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T23:54:22.923Z"
     }
   ]
 }
