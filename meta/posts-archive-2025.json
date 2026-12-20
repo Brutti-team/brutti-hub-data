@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-20T11:30:07.626Z",
+  "exportedAt": "2026-12-20T16:40:26.257Z",
   "year": 2025,
-  "count": 1754,
+  "count": 1756,
   "byPlatform": {
-    "facebook": 874,
-    "instagram": 880
+    "facebook": 875,
+    "instagram": 881
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28071,6 +28071,38 @@
       "saves": 0,
       "engagement": 5,
       "syncedAt": "2026-11-20T23:54:22.923Z"
+    },
+    {
+      "sourceId": "115551686985879_1415583800419486",
+      "platform": "facebook",
+      "createdTime": "2025-11-15T11:44:33+00:00",
+      "message": "Kiosk Dumowongi?!\n\nYes, it’s still the Dumowongi kiosk\n\n just a little chubbier this time 😆\n\nThe client requested a custom size to fit \n\nall their products comfortably.\n\nBut as always, it’s fully foldable.\n\nEven at this ",
+      "permalink": "https://www.facebook.com/reel/692073927308925/",
+      "format": "video",
+      "views": 424,
+      "reach": 354,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18074145490993626",
+      "platform": "instagram",
+      "createdTime": "2025-11-15T11:46:46+00:00",
+      "message": "Kiosk Dumowongi?!\n\nYes, it’s still the Dumowongi kiosk\n\n just a little chubbier this time 😆\n\nThe client requested a custom size to fit \n\nall their products comfortably.\n\nBut as always, it’s fully foldable.\n\nEven at this ",
+      "permalink": "https://www.instagram.com/reel/DRE28mJk-Op/",
+      "format": "video",
+      "views": 438,
+      "reach": 330,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:21.710Z"
     }
   ]
 }
