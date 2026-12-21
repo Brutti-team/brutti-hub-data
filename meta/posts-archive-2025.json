@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-20T16:40:26.257Z",
+  "exportedAt": "2026-12-21T14:00:25.256Z",
   "year": 2025,
-  "count": 1756,
+  "count": 1762,
   "byPlatform": {
-    "facebook": 875,
-    "instagram": 881
+    "facebook": 878,
+    "instagram": 884
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28103,6 +28103,102 @@
       "saves": 0,
       "engagement": 3,
       "syncedAt": "2026-11-20T23:54:21.710Z"
+    },
+    {
+      "sourceId": "115551686985879_1416172017027331",
+      "platform": "facebook",
+      "createdTime": "2025-11-16T04:42:11+00:00",
+      "message": "Photobox 😍\n\nKamu ready ka mahu bergambar \n\n'Dalam Kutak' kami ni?\n\nYES OR YES 😆\n\nIni upcoming project dari team nantikan saja~ \n\nBox dia full dengan newspaper tu 🗞️✨\n\nNanti min share lagi details okeeeeii?\n\nStay tuned! 💛",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1416172017027331",
+      "format": "photo",
+      "views": 303,
+      "reach": 185,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18098667415750244",
+      "platform": "instagram",
+      "createdTime": "2025-11-16T04:42:14+00:00",
+      "message": "Photobox 😍\n\nKamu ready ka mahu bergambar \n\n'Dalam Kutak' kami ni?\n\nYES OR YES 😆\n\nIni upcoming project dari team nantikan saja~ \n\nBox dia full dengan newspaper tu 🗞️✨\n\nNanti min share lagi details okeeeeii?\n\nStay tuned! 💛",
+      "permalink": "https://www.instagram.com/p/DRGrTWXk8SJ/",
+      "format": "image",
+      "views": 744,
+      "reach": 198,
+      "reactions": 15,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 16,
+      "syncedAt": "2026-11-20T23:54:20.863Z"
+    },
+    {
+      "sourceId": "115551686985879_1416378457006687",
+      "platform": "facebook",
+      "createdTime": "2025-11-16T10:51:35+00:00",
+      "message": "Brutti Sana Sini is back!😆\n\nkamu perasan ka kebelakangan ni BSS tiada posting langsung? \n\nKan? 🥹\n\nSebab Creative Team tengah plan a very good plan untuk kamu semua! \n\nSpecial untuk business owner yang mencari platform un",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1416378457006687",
+      "format": "photo",
+      "views": 156,
+      "reach": 111,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18062501093186229",
+      "platform": "instagram",
+      "createdTime": "2025-11-16T10:51:38+00:00",
+      "message": "Brutti Sana Sini is back!😆\n\nkamu perasan ka kebelakangan ni BSS tiada posting langsung? \n\nKan? 🥹\n\nSebab Creative Team tengah plan a very good plan untuk kamu semua! \n\nSpecial untuk business owner yang mencari platform un",
+      "permalink": "https://www.instagram.com/p/DRHVk9Ok3xX/",
+      "format": "image",
+      "views": 589,
+      "reach": 119,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:54:20.185Z"
+    },
+    {
+      "sourceId": "115551686985879_1416406240337242",
+      "platform": "facebook",
+      "createdTime": "2025-11-16T11:35:55+00:00",
+      "message": "",
+      "permalink": "https://www.facebook.com/reel/2058156918277477/",
+      "format": "video",
+      "views": 304,
+      "reach": 268,
+      "reactions": 4,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18176464843363560",
+      "platform": "instagram",
+      "createdTime": "2025-11-16T11:39:03+00:00",
+      "message": "",
+      "permalink": "https://www.instagram.com/reel/DRHap01k5TE/",
+      "format": "video",
+      "views": 348,
+      "reach": 271,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:54:19.352Z"
     }
   ]
 }
