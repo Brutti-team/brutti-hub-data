@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-11T07:36:28.705Z",
-  "count": 260,
+  "exportedAt": "2026-12-21T01:56:29.837Z",
+  "count": 261,
   "driveHostedImages": 63,
   "products": [
     {
@@ -4520,6 +4520,21 @@
         "images/products/BR-314-3-b54bf36468d8b3e110d5.jpg"
       ],
       "galleryCleared": false
+    },
+    {
+      "id": "BR-315",
+      "name": "Mini Eunoia Kiosk",
+      "category": "Kiosks",
+      "material": "Solid Plywood and Block Board with Selected Finishing",
+      "dimensions": "3ft W x 18inch D x 85cm H",
+      "colour": "",
+      "status": "Active",
+      "sourceStatus": "Saved reference",
+      "imageUrl": "",
+      "imageSource": "",
+      "photoConfirmed": false,
+      "notes": "",
+      "lastGalleryEdit": "3a8b2e3c-74be-4eb9-8b19-117a5e6f9ea0"
     }
   ]
 }
