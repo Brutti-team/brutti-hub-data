@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21T01:56:38.271Z",
+  "exportedAt": "2026-12-21T02:00:58.043Z",
   "count": 261,
   "driveHostedImages": 63,
   "products": [
@@ -4534,10 +4534,8 @@
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "3a8b2e3c-74be-4eb9-8b19-117a5e6f9ea0",
-      "extraImageUrls": [
-        "images/products/BR-315-2-a1b64c04b35231144251.jpg"
-      ],
+      "lastGalleryEdit": "068537ed-ca5c-4fbe-b375-55a7b837d8ec",
+      "extraImageUrls": [],
       "galleryCleared": false
     }
   ]
