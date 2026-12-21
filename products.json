@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21T02:00:58.043Z",
+  "exportedAt": "2026-12-21T02:18:52.789Z",
   "count": 261,
   "driveHostedImages": 63,
   "products": [
@@ -4530,12 +4530,16 @@
       "colour": "",
       "status": "Active",
       "sourceStatus": "Saved reference",
-      "imageUrl": "images/products/BR-315-ff69cdf437e5c463de2e.jpg",
+      "imageUrl": "images/products/BR-315-c9153c8b3a830f736afe.jpg",
       "imageSource": "GitHub Pages",
       "photoConfirmed": true,
       "notes": "",
-      "lastGalleryEdit": "068537ed-ca5c-4fbe-b375-55a7b837d8ec",
-      "extraImageUrls": [],
+      "lastGalleryEdit": "1967ab2b-4ac0-4bfd-8465-19a1a80a2a37",
+      "extraImageUrls": [
+        "images/products/BR-315-2-4a03968a14741504eac8.jpg",
+        "images/products/BR-315-3-c51426735fe9885bcc86.jpg",
+        "images/products/BR-315-4-371d2ed9b03a46ef3d72.jpg"
+      ],
       "galleryCleared": false
     }
   ]
