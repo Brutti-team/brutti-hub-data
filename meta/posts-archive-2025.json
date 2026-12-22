@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-21T14:00:25.256Z",
+  "exportedAt": "2026-12-22T05:53:42.889Z",
   "year": 2025,
-  "count": 1762,
+  "count": 1766,
   "byPlatform": {
-    "facebook": 878,
-    "instagram": 884
+    "facebook": 880,
+    "instagram": 886
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28199,6 +28199,70 @@
       "saves": 0,
       "engagement": 2,
       "syncedAt": "2026-11-20T23:54:19.352Z"
+    },
+    {
+      "sourceId": "18083874611002588",
+      "platform": "instagram",
+      "createdTime": "2025-11-17T01:18:47+00:00",
+      "message": "Brutti Clearances Sales?!!😍",
+      "permalink": "https://www.instagram.com/reel/DRI4yldE7S_/",
+      "format": "video",
+      "views": 165,
+      "reach": 116,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:18.398Z"
+    },
+    {
+      "sourceId": "115551686985879_1416879280289938",
+      "platform": "facebook",
+      "createdTime": "2025-11-17T01:27:41+00:00",
+      "message": "Brutti Clearances Sales!!!😁",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1416879280289938",
+      "format": "post",
+      "views": 144,
+      "reach": 90,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1416988516945681",
+      "platform": "facebook",
+      "createdTime": "2025-11-17T04:57:24+00:00",
+      "message": "Anna's Journey 🤍\n\nNama ‘scientific’ si Anna ni,Bespoke Rack Open Concept Modular Closet.\n\nFuhh, panjang betul nama full dia, kalah nama dalam IC ouuu 😆\n\nBahagian tiang si Anna diperbuat daripada Steel Tube Hollow, kuat d",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1416988516945681",
+      "format": "album",
+      "views": 228,
+      "reach": 131,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17982887783764380",
+      "platform": "instagram",
+      "createdTime": "2025-11-17T04:57:29+00:00",
+      "message": "Anna's Journey 🤍\n\nNama ‘scientific’ si Anna ni,Bespoke Rack Open Concept Modular Closet.\n\nFuhh, panjang betul nama full dia, kalah nama dalam IC ouuu 😆\n\nBahagian tiang si Anna diperbuat daripada Steel Tube Hollow, kuat d",
+      "permalink": "https://www.instagram.com/p/DRJR2CJk_Pf/",
+      "format": "carousel_album",
+      "views": 605,
+      "reach": 106,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:54:17.155Z"
     }
   ]
 }
