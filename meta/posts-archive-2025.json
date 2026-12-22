@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-22T05:53:42.889Z",
+  "exportedAt": "2026-12-22T13:22:01.142Z",
   "year": 2025,
-  "count": 1766,
+  "count": 1770,
   "byPlatform": {
-    "facebook": 880,
-    "instagram": 886
+    "facebook": 882,
+    "instagram": 888
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28263,6 +28263,70 @@
       "saves": 0,
       "engagement": 2,
       "syncedAt": "2026-11-20T23:54:17.155Z"
+    },
+    {
+      "sourceId": "115551686985879_1417195953591604",
+      "platform": "facebook",
+      "createdTime": "2025-11-17T11:12:33+00:00",
+      "message": "“Thank you for the bench!”\n\nNampak simple kan? Tapi besar maknanya untuk kami satu team.\n\nBila client sendiri bilang thank you untuk custom furniture diorang, \n\nkami rasa segala usaha tu memang berbaloi. \n\nItu tandanya k",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1417195953591604",
+      "format": "album",
+      "views": 258,
+      "reach": 146,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17932640415111645",
+      "platform": "instagram",
+      "createdTime": "2025-11-17T11:12:37+00:00",
+      "message": "“Thank you for the bench!”\n\nNampak simple kan? Tapi besar maknanya untuk kami satu team.\n\nBila client sendiri bilang thank you untuk custom furniture diorang, \n\nkami rasa segala usaha tu memang berbaloi. \n\nItu tandanya k",
+      "permalink": "https://www.instagram.com/p/DRJ8xlhE924/",
+      "format": "carousel_album",
+      "views": 563,
+      "reach": 93,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:54:15.869Z"
+    },
+    {
+      "sourceId": "115551686985879_1417250906919442",
+      "platform": "facebook",
+      "createdTime": "2025-11-17T12:37:13+00:00",
+      "message": "Bila kau ambil video tapi tiba-tiba kena call~\n\nUinaaa, panjang betul tu tripod si Nicol, \n\nsampai time dia bercall pun ternaik tudung Syima! 🤣\n\nAdeii, ada-ada saja perangai diorang ni\n\nbikin ketawa sambil kerja ba hahah",
+      "permalink": "https://www.facebook.com/reel/1715173779162389/",
+      "format": "video",
+      "views": 276,
+      "reach": 220,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "1.7867216991421e+16",
+      "platform": "instagram",
+      "createdTime": "2025-11-17T12:45:18+00:00",
+      "message": "Bila kau ambil video tapi tiba-tiba kena call~\n\nUinaaa, panjang betul tu tripod si Nicol, \n\nsampai time dia bercall pun ternaik tudung Syima! 🤣\n\nAdeii, ada-ada saja perangai diorang ni\n\nbikin ketawa sambil kerja ba hahah",
+      "permalink": "https://www.instagram.com/reel/DRKHHWNE8XJ/",
+      "format": "video",
+      "views": 668,
+      "reach": 439,
+      "reactions": 12,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 13,
+      "syncedAt": "2026-11-20T23:54:14.848Z"
     }
   ]
 }
