@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-22T13:22:01.142Z",
+  "exportedAt": "2026-12-23T04:28:09.887Z",
   "year": 2025,
-  "count": 1770,
+  "count": 1772,
   "byPlatform": {
-    "facebook": 882,
-    "instagram": 888
+    "facebook": 883,
+    "instagram": 889
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28327,6 +28327,38 @@
       "saves": 1,
       "engagement": 13,
       "syncedAt": "2026-11-20T23:54:14.848Z"
+    },
+    {
+      "sourceId": "18544601182062490",
+      "platform": "instagram",
+      "createdTime": "2025-11-18T00:48:26+00:00",
+      "message": "Morning!😍",
+      "permalink": "https://www.instagram.com/reel/DRLaG8xkxTE/",
+      "format": "video",
+      "views": 219,
+      "reach": 170,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:13.966Z"
+    },
+    {
+      "sourceId": "115551686985879_1417688540209012",
+      "platform": "facebook",
+      "createdTime": "2025-11-18T00:56:38+00:00",
+      "message": "Clearances Sales up to 70% OFF!",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1417688540209012",
+      "format": "post",
+      "views": 134,
+      "reach": 88,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
