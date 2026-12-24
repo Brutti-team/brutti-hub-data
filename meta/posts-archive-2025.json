@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-23T12:59:20.343Z",
+  "exportedAt": "2026-12-24T04:34:49.396Z",
   "year": 2025,
-  "count": 1778,
+  "count": 1782,
   "byPlatform": {
-    "facebook": 886,
-    "instagram": 892
+    "facebook": 888,
+    "instagram": 894
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28455,6 +28455,70 @@
       "saves": 0,
       "engagement": 6,
       "syncedAt": "2026-11-20T23:54:10.646Z"
+    },
+    {
+      "sourceId": "115551686985879_1418604733450726",
+      "platform": "facebook",
+      "createdTime": "2025-11-19T00:48:08+00:00",
+      "message": "Meja Epoxy & Rak Pine?!😍",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1418604733450726",
+      "format": "post",
+      "views": 142,
+      "reach": 93,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18083065061014293",
+      "platform": "instagram",
+      "createdTime": "2025-11-19T00:54:53+00:00",
+      "message": "Meja Epoxy & Rak Pine?!😍",
+      "permalink": "https://www.instagram.com/reel/DRN_pSVk3J3/",
+      "format": "video",
+      "views": 159,
+      "reach": 131,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 0,
+      "syncedAt": "2026-11-20T23:54:09.834Z"
+    },
+    {
+      "sourceId": "115551686985879_1418701396774393",
+      "platform": "facebook",
+      "createdTime": "2025-11-19T04:02:20+00:00",
+      "message": "Rak Gantung? ✨\n\nYes sir~ \n\nNampak simple kan? Tapi bila builder cun bikin, terus naik level jadi exclusive. \n\nAiseh, begitu pula tu hahahaha\n\nFun fact , ni hasil karya artisan kami dari tahun 2022 lagi.\n\nSesuai betul dij",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1418701396774393",
+      "format": "photo",
+      "views": 159,
+      "reach": 103,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18100325638690424",
+      "platform": "instagram",
+      "createdTime": "2025-11-19T04:02:22+00:00",
+      "message": "Rak Gantung? ✨\n\nYes sir~ \n\nNampak simple kan? Tapi bila builder cun bikin, terus naik level jadi exclusive. \n\nAiseh, begitu pula tu hahahaha\n\nFun fact , ni hasil karya artisan kami dari tahun 2022 lagi.\n\nSesuai betul dij",
+      "permalink": "https://www.instagram.com/p/DROVIAZk2IB/",
+      "format": "image",
+      "views": 552,
+      "reach": 120,
+      "reactions": 3,
+      "comments": 2,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T23:54:09.147Z"
     }
   ]
 }
