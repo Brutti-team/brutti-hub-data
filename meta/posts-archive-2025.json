@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-24T04:34:49.396Z",
+  "exportedAt": "2026-12-24T13:05:56.147Z",
   "year": 2025,
-  "count": 1782,
+  "count": 1786,
   "byPlatform": {
-    "facebook": 888,
-    "instagram": 894
+    "facebook": 890,
+    "instagram": 896
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28519,6 +28519,70 @@
       "saves": 0,
       "engagement": 5,
       "syncedAt": "2026-11-20T23:54:09.147Z"
+    },
+    {
+      "sourceId": "115551686985879_1418917183419481",
+      "platform": "facebook",
+      "createdTime": "2025-11-19T10:02:37+00:00",
+      "message": "BRUTTI BINGO! 🎉\n\nJum main Brutti Bingo ni!\n\nTapi syarat dia, sekali kamu dapat 1 bingo,\n\nkamu kena beli item yang kena tu.\n\nJeng jeng jeng~ 👀\n\nCukup 1 bingo seja pun sudah kira pemenang tu.\n\nAwas kamu, jangan main-main!😂",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1418917183419481",
+      "format": "photo",
+      "views": 173,
+      "reach": 107,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17913040248249324",
+      "platform": "instagram",
+      "createdTime": "2025-11-19T10:02:41+00:00",
+      "message": "BRUTTI BINGO! 🎉\n\nJum main Brutti Bingo ni!\n\nTapi syarat dia, sekali kamu dapat 1 bingo,\n\nkamu kena beli item yang kena tu.\n\nJeng jeng jeng~ 👀\n\nCukup 1 bingo seja pun sudah kira pemenang tu.\n\nAwas kamu, jangan main-main!😂",
+      "permalink": "https://www.instagram.com/p/DRO-XClE_k0/",
+      "format": "image",
+      "views": 610,
+      "reach": 157,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:08.359Z"
+    },
+    {
+      "sourceId": "115551686985879_1418991990078667",
+      "platform": "facebook",
+      "createdTime": "2025-11-19T11:57:39+00:00",
+      "message": "Jangan tinguk atas! 👀\n\nNanti kamu kena racuuuun…\n\nRacun membeli pieces Clearance Sales \n\nkami yang masih berlangsung sampai sekarang.\n\nUp to 70% OFF ! 🔥\n\nBerminat? PM saja kami k.\n\nJangan risau, tiada limit hari tapi ite",
+      "permalink": "https://www.facebook.com/reel/867710985583564/",
+      "format": "video",
+      "views": 306,
+      "reach": 235,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18061375199201987",
+      "platform": "instagram",
+      "createdTime": "2025-11-19T12:02:09+00:00",
+      "message": "Jangan tinguk atas! 👀\n\nNanti kamu kena racuuuun…\n\nRacun membeli pieces Clearance Sales \n\nkami yang masih berlangsung sampai sekarang.\n\nUp to 70% OFF ! 🔥\n\nBerminat? PM saja kami k.\n\nJangan risau, tiada limit hari tapi ite",
+      "permalink": "https://www.instagram.com/reel/DRPLgrVE9Gx/",
+      "format": "video",
+      "views": 300,
+      "reach": 259,
+      "reactions": 3,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:07.047Z"
     }
   ]
 }
