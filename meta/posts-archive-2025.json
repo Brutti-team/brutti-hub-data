@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-25T04:14:37.290Z",
+  "exportedAt": "2026-12-25T12:57:16.834Z",
   "year": 2025,
-  "count": 1789,
+  "count": 1793,
   "byPlatform": {
-    "facebook": 891,
-    "instagram": 898
+    "facebook": 893,
+    "instagram": 900
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28631,6 +28631,70 @@
       "saves": 0,
       "engagement": 3,
       "syncedAt": "2026-11-20T23:54:05.568Z"
+    },
+    {
+      "sourceId": "115551686985879_1419705520007314",
+      "platform": "facebook",
+      "createdTime": "2025-11-20T10:13:32+00:00",
+      "message": "“The moment when you can finally have your dream furniture.”\n\nThere’s something special about having custom furniture in your home \n\nit fits your space, your style, and your daily life exactly the way you want it. \n\nNo m",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1419705520007314",
+      "format": "photo",
+      "views": 153,
+      "reach": 113,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18082798997086338",
+      "platform": "instagram",
+      "createdTime": "2025-11-20T10:13:34+00:00",
+      "message": "“The moment when you can finally have your dream furniture.”\n\nThere’s something special about having custom furniture in your home \n\nit fits your space, your style, and your daily life exactly the way you want it. \n\nNo m",
+      "permalink": "https://www.instagram.com/p/DRRkZtLk1PR/",
+      "format": "image",
+      "views": 717,
+      "reach": 197,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 6,
+      "syncedAt": "2026-11-20T23:54:04.546Z"
+    },
+    {
+      "sourceId": "115551686985879_1419774636667069",
+      "platform": "facebook",
+      "createdTime": "2025-11-20T11:57:22+00:00",
+      "message": "⚠️ WARNING! ⚠️\n\n“PLEASE NORMALISASIKAN CUSTOM FURNITURE DI RUMAH KAMU!”\n\nBukan apa ba, kami ni team custom furniture 🤣\n\nKamu mahu apa?\n\nWardrobe sampai capp syiling?\nKiosk yang lain dari orang lain?\nMija yang boleh exten",
+      "permalink": "https://www.facebook.com/reel/1890723491876902/",
+      "format": "video",
+      "views": 410,
+      "reach": 337,
+      "reactions": 4,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18083723189107306",
+      "platform": "instagram",
+      "createdTime": "2025-11-20T11:57:28+00:00",
+      "message": "⚠️ WARNING! ⚠️\n\n“PLEASE NORMALISASIKAN CUSTOM FURNITURE DI RUMAH KAMU!”\n\nBukan apa ba, kami ni team custom furniture 🤣\n\nKamu mahu apa?\n\nWardrobe sampai capp syiling?\nKiosk yang lain dari orang lain?\nMija yang boleh exten",
+      "permalink": "https://www.instagram.com/reel/DRRwQcvD07J/",
+      "format": "video",
+      "views": 239,
+      "reach": 171,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 0,
+      "syncedAt": "2026-11-20T23:54:03.848Z"
     }
   ]
 }
