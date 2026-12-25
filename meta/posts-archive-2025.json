@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-24T13:05:56.147Z",
+  "exportedAt": "2026-12-25T04:14:37.290Z",
   "year": 2025,
-  "count": 1786,
+  "count": 1789,
   "byPlatform": {
-    "facebook": 890,
-    "instagram": 896
+    "facebook": 891,
+    "instagram": 898
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28583,6 +28583,54 @@
       "saves": 0,
       "engagement": 3,
       "syncedAt": "2026-11-20T23:54:07.047Z"
+    },
+    {
+      "sourceId": "18544644973040748",
+      "platform": "instagram",
+      "createdTime": "2025-11-20T00:48:05+00:00",
+      "message": "Clearances Sales Rak Pine & Meja Epoxy!😎",
+      "permalink": "https://www.instagram.com/reel/DRQjpHcE9ej/",
+      "format": "video",
+      "views": 142,
+      "reach": 116,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:54:06.346Z"
+    },
+    {
+      "sourceId": "115551686985879_1419523046692228",
+      "platform": "facebook",
+      "createdTime": "2025-11-20T04:01:12+00:00",
+      "message": "Meet the Gondola!🥳\n\nThis one is the last unit no second, no third.\n\nWhen it comes to display choices, \n\nyou really need something eye-catching to attract buyers, right?\n\nThis gondola isn’t just good-looking~ \n\nit also co",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1419523046692228",
+      "format": "album",
+      "views": 210,
+      "reach": 127,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18083174596841673",
+      "platform": "instagram",
+      "createdTime": "2025-11-20T04:01:17+00:00",
+      "message": "Meet the Gondola!🥳\n\nThis one is the last unit no second, no third.\n\nWhen it comes to display choices, \n\nyou really need something eye-catching to attract buyers, right?\n\nThis gondola isn’t just good-looking~ \n\nit also co",
+      "permalink": "https://www.instagram.com/p/DRQ5y_Mk787/",
+      "format": "carousel_album",
+      "views": 501,
+      "reach": 74,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 3,
+      "syncedAt": "2026-11-20T23:54:05.568Z"
     }
   ]
 }
