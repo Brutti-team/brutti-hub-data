@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-26T04:12:35.032Z",
+  "exportedAt": "2026-12-26T12:17:50.154Z",
   "year": 2025,
-  "count": 1795,
+  "count": 1801,
   "byPlatform": {
-    "facebook": 894,
-    "instagram": 901
+    "facebook": 897,
+    "instagram": 904
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28727,6 +28727,102 @@
       "saves": 0,
       "engagement": 1,
       "syncedAt": "2026-11-20T23:54:02.919Z"
+    },
+    {
+      "sourceId": "18320637589170308",
+      "platform": "instagram",
+      "createdTime": "2025-11-21T07:06:59+00:00",
+      "message": "Mija Picnic?!🤨",
+      "permalink": "https://www.instagram.com/reel/DRTzz8dE5tG/",
+      "format": "video",
+      "views": 242,
+      "reach": 180,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:54:02.024Z"
+    },
+    {
+      "sourceId": "115551686985879_1420482936596239",
+      "platform": "facebook",
+      "createdTime": "2025-11-21T07:13:05+00:00",
+      "message": "Mija Picnic?!🤨",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1420482936596239",
+      "format": "post",
+      "views": 150,
+      "reach": 88,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1420581236586409",
+      "platform": "facebook",
+      "createdTime": "2025-11-21T09:59:01+00:00",
+      "message": "Inspiration vs Outcome: Barn Door Edition!\n\nPieces kali ini dikaryakan oleh Irwan ✨\n\nNampak simple kan? \n\nTapi kalau kamu tinguk betul-betul, susunan kayu tu sebenarnya ikut sudut berbeza. \n\nDetail kecil tapi bikin dia n",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1420581236586409",
+      "format": "album",
+      "views": 366,
+      "reach": 195,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 7,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18108311677622189",
+      "platform": "instagram",
+      "createdTime": "2025-11-21T09:59:05+00:00",
+      "message": "Inspiration vs Outcome: Barn Door Edition!\n\nPieces kali ini dikaryakan oleh Irwan ✨\n\nNampak simple kan? \n\nTapi kalau kamu tinguk betul-betul, susunan kayu tu sebenarnya ikut sudut berbeza. \n\nDetail kecil tapi bikin dia n",
+      "permalink": "https://www.instagram.com/p/DRUHihmE5NN/",
+      "format": "carousel_album",
+      "views": 705,
+      "reach": 179,
+      "reactions": 5,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 6,
+      "syncedAt": "2026-11-20T23:54:01.327Z"
+    },
+    {
+      "sourceId": "18084751493094419",
+      "platform": "instagram",
+      "createdTime": "2025-11-21T12:08:39+00:00",
+      "message": "Tips 101\n\nMacam mana mau kasi kena orang 👀 \n\nKamu rasa, lepas tinguk video ni sampai habis, \n\nSiapakah orang itu?\n\nKalau masih nda faham, memang kena ulang kali-kali \n\nsampai masuk dalam otak. 🤣\n\nOh ya! Min mau bagitahu,",
+      "permalink": "https://www.instagram.com/reel/DRUWU-3Ekwk/",
+      "format": "video",
+      "views": 3466,
+      "reach": 2494,
+      "reactions": 23,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 23,
+      "syncedAt": "2026-11-20T23:54:00.575Z"
+    },
+    {
+      "sourceId": "115551686985879_1420660629911803",
+      "platform": "facebook",
+      "createdTime": "2025-11-21T12:12:32+00:00",
+      "message": "Tips 101\n\nMacam mana mau kasi kena orang 👀 \n\nKamu rasa, lepas tinguk video ni sampai habis, \n\nSiapakah orang itu?\n\nKalau masih nda faham, memang kena ulang kali-kali \n\nsampai masuk dalam otak. 🤣\n\nOh ya! Min mau bagitahu,",
+      "permalink": "https://www.facebook.com/reel/842023154880265/",
+      "format": "video",
+      "views": 696,
+      "reach": 509,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
