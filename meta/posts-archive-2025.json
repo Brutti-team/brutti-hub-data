@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-25T12:57:16.834Z",
+  "exportedAt": "2026-12-26T04:12:35.032Z",
   "year": 2025,
-  "count": 1793,
+  "count": 1795,
   "byPlatform": {
-    "facebook": 893,
-    "instagram": 900
+    "facebook": 894,
+    "instagram": 901
   },
   "captionMaxChars": 220,
   "posts": [
@@ -28695,6 +28695,38 @@
       "saves": 0,
       "engagement": 0,
       "syncedAt": "2026-11-20T23:54:03.848Z"
+    },
+    {
+      "sourceId": "115551686985879_1420375476606985",
+      "platform": "facebook",
+      "createdTime": "2025-11-21T04:09:07+00:00",
+      "message": "Azam awal bulan vs hujung bulan 🤭\n\nSiapa lagi macam Syima ni?\n\nAwal bulan berazam mahu saving, mahu berjimat,\n\ntapi masuk hujung bulan, semua rasa mahu dibeli~ 😭\n\nLagi-lagi hujung bulan banyak clearances sales kan.\n\nTapi",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1420375476606985",
+      "format": "photo",
+      "views": 355,
+      "reach": 229,
+      "reactions": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 0,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18061946834202008",
+      "platform": "instagram",
+      "createdTime": "2025-11-21T04:09:10+00:00",
+      "message": "Azam awal bulan vs hujung bulan 🤭\n\nSiapa lagi macam Syima ni?\n\nAwal bulan berazam mahu saving, mahu berjimat,\n\ntapi masuk hujung bulan, semua rasa mahu dibeli~ 😭\n\nLagi-lagi hujung bulan banyak clearances sales kan.\n\nTapi",
+      "permalink": "https://www.instagram.com/p/DRTffmqk7gR/",
+      "format": "image",
+      "views": 558,
+      "reach": 105,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:54:02.919Z"
     }
   ]
 }
