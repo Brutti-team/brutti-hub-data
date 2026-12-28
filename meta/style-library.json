@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-28T04:19:21.102Z",
+  "exportedAt": "2026-12-28T15:22:34.219Z",
   "count": 50,
   "items": [
     {
@@ -130,24 +130,6 @@
     },
     {
       "rank": 8,
-      "platform": "instagram",
-      "format": "video",
-      "caption": "TERNGINGIS KERETA, TAPI SAKITNYA TUH SAMPAI DI HATI\n\nKereta si Far yang usia baru nda sampai 3 minggu, hari ni jadi 'mangsa' jalan raya Sabah yang pura-pura jadi macam permukaan bulan.\n\nMenjadi juga lah pura-pura dia tu,",
-      "reactions": 338,
-      "engagement": 422,
-      "createdTime": "2025-11-23T04:52:01+00:00",
-      "permalink": "https://www.instagram.com/reel/DRYt2MVE5W9/",
-      "styleSignals": {
-        "lineCount": 3,
-        "question": false,
-        "firstPerson": false,
-        "sabahanCasual": true,
-        "reflective": false,
-        "practical": false
-      }
-    },
-    {
-      "rank": 9,
       "platform": "facebook",
       "format": "album",
       "caption": "New achievement: UNLOCKED!\n\nOur biggest single project to date.\n\nBuilt-in bunk bed dengan proper tangga dan storage, with optional lighting package.\n\n. \n\nBunk bed ni kita secure terus pegi dinding, so memang tiada perger",
@@ -160,6 +142,24 @@
         "question": false,
         "firstPerson": true,
         "sabahanCasual": false,
+        "reflective": false,
+        "practical": false
+      }
+    },
+    {
+      "rank": 9,
+      "platform": "instagram",
+      "format": "video",
+      "caption": "TERNGINGIS KERETA, TAPI SAKITNYA TUH SAMPAI DI HATI\n\nKereta si Far yang usia baru nda sampai 3 minggu, hari ni jadi 'mangsa' jalan raya Sabah yang pura-pura jadi macam permukaan bulan.\n\nMenjadi juga lah pura-pura dia tu,",
+      "reactions": 338,
+      "engagement": 422,
+      "createdTime": "2025-11-23T04:52:01+00:00",
+      "permalink": "https://www.instagram.com/reel/DRYt2MVE5W9/",
+      "styleSignals": {
+        "lineCount": 3,
+        "question": false,
+        "firstPerson": false,
+        "sabahanCasual": true,
         "reflective": false,
         "practical": false
       }
