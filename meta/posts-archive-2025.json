@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-29T14:25:19.401Z",
+  "exportedAt": "2026-12-30T04:37:35.198Z",
   "year": 2025,
-  "count": 1821,
+  "count": 1823,
   "byPlatform": {
-    "facebook": 906,
-    "instagram": 915
+    "facebook": 907,
+    "instagram": 916
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29143,6 +29143,38 @@
       "saves": null,
       "engagement": 8,
       "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1423661982945001",
+      "platform": "facebook",
+      "createdTime": "2025-11-25T04:06:44+00:00",
+      "message": "Maps Kota Kinabalu?! 🗺️✨\n\nYes, si Nicol our machinist girl\n\nbaru siap satu masterpiece!\n\nMaps penuh Kota Kinabalu, fully engraved sampai detail setiap kawasan\n\nKlasik, timeless, and memang lain dari yang lain~ ✨\n\nKalau k",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1423661982945001",
+      "format": "album",
+      "views": 359,
+      "reach": 201,
+      "reactions": 5,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 5,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18091118920899321",
+      "platform": "instagram",
+      "createdTime": "2025-11-25T04:06:48+00:00",
+      "message": "Maps Kota Kinabalu?! 🗺️✨\n\nYes, si Nicol our machinist girl\n\nbaru siap satu masterpiece!\n\nMaps penuh Kota Kinabalu, fully engraved sampai detail setiap kawasan\n\nKlasik, timeless, and memang lain dari yang lain~ ✨\n\nKalau k",
+      "permalink": "https://www.instagram.com/p/DRdyZ3LEx7t/",
+      "format": "carousel_album",
+      "views": 767,
+      "reach": 197,
+      "reactions": 13,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 14,
+      "syncedAt": "2026-11-20T23:53:50.236Z"
     }
   ]
 }
