@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-30T04:37:35.198Z",
+  "exportedAt": "2026-12-30T13:32:40.460Z",
   "year": 2025,
-  "count": 1823,
+  "count": 1827,
   "byPlatform": {
-    "facebook": 907,
-    "instagram": 916
+    "facebook": 909,
+    "instagram": 918
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29175,6 +29175,70 @@
       "saves": 0,
       "engagement": 14,
       "syncedAt": "2026-11-20T23:53:50.236Z"
+    },
+    {
+      "sourceId": "115551686985879_1423729169604949",
+      "platform": "facebook",
+      "createdTime": "2025-11-25T06:12:24+00:00",
+      "message": "Brutti Sana Sini is back, guys! 😆 \n\nKamu perasan ka kebelakangan ni BSS sunyi sepi tiada posting?\n\nKan?🥹\n\nBukan hilang tapi Creative Team tengah rancangkan something \n\nBIG untuk kamu semua.\n\nSpecial untuk business owner ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1423729169604949",
+      "format": "photo",
+      "views": 248,
+      "reach": 143,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18330393280211143",
+      "platform": "instagram",
+      "createdTime": "2025-11-25T06:12:26+00:00",
+      "message": "Brutti Sana Sini is back, guys! 😆 \n\nKamu perasan ka kebelakangan ni BSS sunyi sepi tiada posting?\n\nKan?🥹\n\nBukan hilang tapi Creative Team tengah rancangkan something \n\nBIG untuk kamu semua.\n\nSpecial untuk business owner ",
+      "permalink": "https://www.instagram.com/p/DReAx60k68C/",
+      "format": "image",
+      "views": 500,
+      "reach": 96,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:53:49.212Z"
+    },
+    {
+      "sourceId": "18063107309568864",
+      "platform": "instagram",
+      "createdTime": "2025-11-25T11:13:25+00:00",
+      "message": "POV: Bila kamu kerja sampai bertahun-tahun\n\nsampai tembus ke zaman Mesozoic! 🦖\n\nAiyo, duluan lagi kerja di Brutti daripada Brutti wujud.\n\nAik? Macam mana tu?\n\njangan tanya timeline kami memang pelik sikit 🤣\n\nOhya, yang s",
+      "permalink": "https://www.instagram.com/reel/DRejMNxFTCt/",
+      "format": "video",
+      "views": 1338,
+      "reach": 969,
+      "reactions": 12,
+      "comments": 0,
+      "shares": 0,
+      "saves": 1,
+      "engagement": 13,
+      "syncedAt": "2026-11-20T23:53:48.247Z"
+    },
+    {
+      "sourceId": "115551686985879_1423898569588009",
+      "platform": "facebook",
+      "createdTime": "2025-11-25T11:13:52+00:00",
+      "message": "POV: Bila kamu kerja sampai bertahun-tahun\n\nsampai tembus ke zaman Mesozoic! 🦖\n\nAiyo, duluan lagi kerja di Brutti daripada Brutti wujud.\n\nAik? Macam mana tu?\n\njangan tanya timeline kami memang pelik sikit 🤣\n\nOhya, yang s",
+      "permalink": "https://www.facebook.com/reel/848066178195939/",
+      "format": "video",
+      "views": 568,
+      "reach": 408,
+      "reactions": 5,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "engagement": 6,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
