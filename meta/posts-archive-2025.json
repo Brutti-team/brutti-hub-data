@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-30T13:32:40.460Z",
+  "exportedAt": "2026-12-31T04:43:46.642Z",
   "year": 2025,
-  "count": 1827,
+  "count": 1829,
   "byPlatform": {
-    "facebook": 909,
-    "instagram": 918
+    "facebook": 910,
+    "instagram": 919
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29239,6 +29239,38 @@
       "saves": null,
       "engagement": 6,
       "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1424483632862836",
+      "platform": "facebook",
+      "createdTime": "2025-11-26T04:23:57+00:00",
+      "message": "Photobox by Brutti 💫\n\nFinally, selepas beberapa kali R&D, \nbeberapa kali ulang-buat, ulang-salah, ulang-belajar\nBrutti akhirnya ada Photobox sendiri.\n.\n.\nProses ni bukan pendek, bukan senang.\nLagi-lagi bila kami tiada pe",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1424483632862836",
+      "format": "album",
+      "views": 288,
+      "reach": 171,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17975841935793718",
+      "platform": "instagram",
+      "createdTime": "2025-11-26T04:24:02+00:00",
+      "message": "Photobox by Brutti 💫\n\nFinally, selepas beberapa kali R&D, \nbeberapa kali ulang-buat, ulang-salah, ulang-belajar\nBrutti akhirnya ada Photobox sendiri.\n.\n.\nProses ni bukan pendek, bukan senang.\nLagi-lagi bila kami tiada pe",
+      "permalink": "https://www.instagram.com/p/DRgZK2IkwEl/",
+      "format": "carousel_album",
+      "views": 667,
+      "reach": 205,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 7,
+      "syncedAt": "2026-11-20T23:53:47.417Z"
     }
   ]
 }
