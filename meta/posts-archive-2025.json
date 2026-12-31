@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-31T04:43:46.642Z",
+  "exportedAt": "2026-12-31T13:47:38.018Z",
   "year": 2025,
-  "count": 1829,
+  "count": 1833,
   "byPlatform": {
-    "facebook": 910,
-    "instagram": 919
+    "facebook": 912,
+    "instagram": 921
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29271,6 +29271,70 @@
       "saves": 0,
       "engagement": 7,
       "syncedAt": "2026-11-20T23:53:47.417Z"
+    },
+    {
+      "sourceId": "18489033805073488",
+      "platform": "instagram",
+      "createdTime": "2025-11-26T10:11:36+00:00",
+      "message": "Hasil Pertama: Dalam Kutak 📸📰\n\nPhotobox pertama kami,\n\ntema newspaper 😍\n\nKenapa newspaper?\n\nSebab sekali tinguk,  terus rasa jiwa Gen-Z meronta-ronta HAHAHAHA\n\nSimple, classy, aesthetic.\n\nyang jenis bila post di TikTok,\n",
+      "permalink": "https://www.instagram.com/reel/DRhA5bwCK2a/",
+      "format": "video",
+      "views": 475,
+      "reach": 378,
+      "reactions": 12,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 12,
+      "syncedAt": "2026-11-20T23:53:46.470Z"
+    },
+    {
+      "sourceId": "115551686985879_1424661772845022",
+      "platform": "facebook",
+      "createdTime": "2025-11-26T10:12:02+00:00",
+      "message": "Hasil Pertama: Dalam Kutak 📸📰\n\nPhotobox pertama kami,\n\ntema newspaper 😍\n\nKenapa newspaper?\n\nSebab sekali tinguk,  terus rasa jiwa Gen-Z meronta-ronta HAHAHAHA\n\nSimple, classy, aesthetic.\n\nyang jenis bila post di TikTok,\n",
+      "permalink": "https://www.facebook.com/reel/1344386713898323/",
+      "format": "video",
+      "views": 547,
+      "reach": 420,
+      "reactions": 3,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 3,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "115551686985879_1424743829503483",
+      "platform": "facebook",
+      "createdTime": "2025-11-26T12:18:17+00:00",
+      "message": "Clearances Sales!\n\nBa siapa jauh, mari dekat! \n\nYang dekat, jom beli cepat hahaha 😆\n\nKami masih lanjutkan Clearances Sales hingga 70% off!\n\nMasih ada few pieces yang kamu boleh buli pilih-pilih 😉\n\nHarga masih boleh nego,",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1424743829503483",
+      "format": "album",
+      "views": 1051,
+      "reach": 551,
+      "reactions": 6,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 7,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18060516500237584",
+      "platform": "instagram",
+      "createdTime": "2025-11-26T12:18:23+00:00",
+      "message": "Clearances Sales!\n\nBa siapa jauh, mari dekat! \n\nYang dekat, jom beli cepat hahaha 😆\n\nKami masih lanjutkan Clearances Sales hingga 70% off!\n\nMasih ada few pieces yang kamu boleh buli pilih-pilih 😉\n\nHarga masih boleh nego,",
+      "permalink": "https://www.instagram.com/p/DRhPdG8E81H/",
+      "format": "carousel_album",
+      "views": 800,
+      "reach": 230,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:53:45.822Z"
     }
   ]
 }
