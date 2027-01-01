@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2027-01-01T04:58:30.835Z",
+  "exportedAt": "2027-01-01T14:23:33.726Z",
   "year": 2025,
-  "count": 1835,
+  "count": 1838,
   "byPlatform": {
-    "facebook": 913,
-    "instagram": 922
+    "facebook": 914,
+    "instagram": 924
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29367,6 +29367,54 @@
       "saves": null,
       "engagement": 8,
       "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18045471581468452",
+      "platform": "instagram",
+      "createdTime": "2025-11-27T07:20:52+00:00",
+      "message": "Pieces Ready Stock!😍",
+      "permalink": "https://www.instagram.com/reel/DRjSLVdEyqp/",
+      "format": "video",
+      "views": 167,
+      "reach": 133,
+      "reactions": 3,
+      "comments": 1,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 4,
+      "syncedAt": "2026-11-20T23:53:43.246Z"
+    },
+    {
+      "sourceId": "115551686985879_1425520862759113",
+      "platform": "facebook",
+      "createdTime": "2025-11-27T12:03:23+00:00",
+      "message": "How to Take Care of Your Furniture, Guys!🫰🏻\n\nIf your furniture is solid wood, you must pamper it a bit.\n\nTreat it right, and who knows \n\nmaybe your grandkids will still be flexing it one day.\n\nkan?🤩\n\nScroll till the end ",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1425520862759113",
+      "format": "album",
+      "views": 234,
+      "reach": 146,
+      "reactions": 1,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 1,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "18108659125627571",
+      "platform": "instagram",
+      "createdTime": "2025-11-27T12:03:27+00:00",
+      "message": "How to Take Care of Your Furniture, Guys!🫰🏻\n\nIf your furniture is solid wood, you must pamper it a bit.\n\nTreat it right, and who knows \n\nmaybe your grandkids will still be flexing it one day.\n\nkan?🤩\n\nScroll till the end ",
+      "permalink": "https://www.instagram.com/p/DRjyioLE-_L/",
+      "format": "carousel_album",
+      "views": 597,
+      "reach": 126,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:53:42.327Z"
     }
   ]
 }
