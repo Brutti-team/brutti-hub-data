@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2026-12-31T13:47:38.018Z",
+  "exportedAt": "2027-01-01T04:58:30.835Z",
   "year": 2025,
-  "count": 1833,
+  "count": 1835,
   "byPlatform": {
-    "facebook": 912,
-    "instagram": 921
+    "facebook": 913,
+    "instagram": 922
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29335,6 +29335,38 @@
       "saves": 0,
       "engagement": 1,
       "syncedAt": "2026-11-20T23:53:45.822Z"
+    },
+    {
+      "sourceId": "18204173941316528",
+      "platform": "instagram",
+      "createdTime": "2025-11-27T04:07:14+00:00",
+      "message": "Ramai oh peminat Eunoia Kiosk 👀\n\nSejak hari pertama dia keluar terus viral, terus jadi rebutan.\n\nmacam artis baru naik nama ba ni kiosk kunun 😆\n\nSelalu min tunjuk cara pasang, kan?\n\nInikali min kasi tunjuk cara pulang pi",
+      "permalink": "https://www.instagram.com/reel/DRi8AApF_Yg/",
+      "format": "video",
+      "views": 479,
+      "reach": 398,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 1,
+      "saves": 0,
+      "engagement": 7,
+      "syncedAt": "2026-11-20T23:53:44.183Z"
+    },
+    {
+      "sourceId": "115551686985879_1425269659450900",
+      "platform": "facebook",
+      "createdTime": "2025-11-27T04:07:37+00:00",
+      "message": "Ramai oh peminat Eunoia Kiosk 👀\n\nSejak hari pertama dia keluar terus viral, terus jadi rebutan.\n\nmacam artis baru naik nama ba ni kiosk kunun 😆\n\nSelalu min tunjuk cara pasang, kan?\n\nInikali min kasi tunjuk cara pulang pi",
+      "permalink": "https://www.facebook.com/reel/1546171389659330/",
+      "format": "video",
+      "views": 641,
+      "reach": 497,
+      "reactions": 7,
+      "comments": 0,
+      "shares": 1,
+      "saves": null,
+      "engagement": 8,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
