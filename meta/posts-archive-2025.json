@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2027-01-02T04:31:08.810Z",
+  "exportedAt": "2027-01-02T12:54:50.865Z",
   "year": 2025,
-  "count": 1840,
+  "count": 1843,
   "byPlatform": {
-    "facebook": 915,
-    "instagram": 925
+    "facebook": 916,
+    "instagram": 927
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29447,6 +29447,54 @@
       "saves": 0,
       "engagement": 2,
       "syncedAt": "2026-11-20T23:53:41.059Z"
+    },
+    {
+      "sourceId": "18126982603503160",
+      "platform": "instagram",
+      "createdTime": "2025-11-28T07:12:04+00:00",
+      "message": "Photobox?!🫣",
+      "permalink": "https://www.instagram.com/reel/DRl197rEzaZ/",
+      "format": "video",
+      "views": 463,
+      "reach": 375,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 1,
+      "syncedAt": "2026-11-20T23:53:40.103Z"
+    },
+    {
+      "sourceId": "17942560221066268",
+      "platform": "instagram",
+      "createdTime": "2025-11-28T12:05:16+00:00",
+      "message": "Kamu tekan ja tu screen, terus si Nicol jalan laju-laju 🤭\n\nOh ya ba, untuk kamu-kamu business owner,\n\nni la tanda kamu beli signage macam yang si Nicol pegang tu \n\nuntuk branding company kamu 👀\n\nBoleh custom oh~\n\nboleh p",
+      "permalink": "https://www.instagram.com/reel/DRmXgA3Ee0b/",
+      "format": "video",
+      "views": 480,
+      "reach": 425,
+      "reactions": 5,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 5,
+      "syncedAt": "2026-11-20T23:53:39.101Z"
+    },
+    {
+      "sourceId": "115551686985879_1426312929346573",
+      "platform": "facebook",
+      "createdTime": "2025-11-28T12:05:16+00:00",
+      "message": "Kamu tekan ja tu screen, terus si Nicol jalan laju-laju 🤭\n\nOh ya ba, untuk kamu-kamu business owner,\n\nni la tanda kamu beli signage macam yang si Nicol pegang tu \n\nuntuk branding company kamu 👀\n\nBoleh custom oh~\n\nboleh p",
+      "permalink": "https://www.facebook.com/reel/1853154565410249/",
+      "format": "video",
+      "views": 511,
+      "reach": 400,
+      "reactions": 4,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
     }
   ]
 }
