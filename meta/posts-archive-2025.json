@@ -1,10 +1,10 @@
 {
-  "exportedAt": "2027-01-01T14:23:33.726Z",
+  "exportedAt": "2027-01-02T04:31:08.810Z",
   "year": 2025,
-  "count": 1838,
+  "count": 1840,
   "byPlatform": {
-    "facebook": 914,
-    "instagram": 924
+    "facebook": 915,
+    "instagram": 925
   },
   "captionMaxChars": 220,
   "posts": [
@@ -29415,6 +29415,38 @@
       "saves": 0,
       "engagement": 2,
       "syncedAt": "2026-11-20T23:53:42.327Z"
+    },
+    {
+      "sourceId": "115551686985879_1426069622704237",
+      "platform": "facebook",
+      "createdTime": "2025-11-28T04:20:01+00:00",
+      "message": "Pusma?\n\nNama pun sudah bunyi macam legend, \n\nmacam pernah dengar, tapi bila fikir balik\n\neh nda pun 😭😂\n\nTapi jangan risau gais,\n\nsi Mell sudah bikin prototype Pusma 🤭\n\nSenang sudah mahu explain sama client,\n\nnda payah bu",
+      "permalink": "https://www.facebook.com/1666440448667152/posts/1426069622704237",
+      "format": "album",
+      "views": 337,
+      "reach": 194,
+      "reactions": 4,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "engagement": 4,
+      "syncedAt": "2026-11-19T23:52:09.941Z"
+    },
+    {
+      "sourceId": "17981338118924211",
+      "platform": "instagram",
+      "createdTime": "2025-11-28T04:20:04+00:00",
+      "message": "Pusma?\n\nNama pun sudah bunyi macam legend, \n\nmacam pernah dengar, tapi bila fikir balik\n\neh nda pun 😭😂\n\nTapi jangan risau gais,\n\nsi Mell sudah bikin prototype Pusma 🤭\n\nSenang sudah mahu explain sama client,\n\nnda payah bu",
+      "permalink": "https://www.instagram.com/p/DRliTm0E2Aa/",
+      "format": "carousel_album",
+      "views": 587,
+      "reach": 95,
+      "reactions": 2,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "engagement": 2,
+      "syncedAt": "2026-11-20T23:53:41.059Z"
     }
   ]
 }
